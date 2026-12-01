@@ -1,0 +1,68 @@
+{
+  "name": "Devkund",
+  "nameOd": "ଦେବକୁଣ୍ଡ",
+  "kind": "Waterfall, pools and temple",
+  "summary": "Devkund (Debakunda), 'the divine pool', is a waterfall and a chain of five pools on the edge of Similipal National Park in Mayurbhanj, near Udala, with a temple of the goddess Ambika above the lowest fall.",
+  "sections": [
+    {
+      "heading": "The five kunds",
+      "body": "Debakunda is a pool formed by the water of an adjacent waterfall, and the name joins deba, a deity, with kunda, a pool. It is the lowest of five pools on Bhimashan hill: going up, they are Debakunda, Devikunda, Bhudarkunda, Tailakunda and Haridrakunda. Incredible India describes the site as a waterfall cascading into a natural pool, with five sacred kunds and a small temple.\n\nThe area lies at the outer edge of Similipal National Park; lichens of the family Parmeliaceae grow here and orchids deeper in the forest."
+    },
+    {
+      "heading": "The Ambika temple",
+      "body": "Beside Devikunda, at the top of the lowest waterfall, stands a temple of the goddess Ambika. The idol is described as a naturally formed sleeping figure on the rock, and the goddesses Lalita, Kurukulla and Bhoga-malini are also worshipped. The site is linked with Rajkumar Prafulla Chandra Bhanja Deo of the Mayurbhanj royal family, who stayed at Devkund during British rule, studied the place and built the temple. Odisha Tourism notes that vehicles go up to the base of the hill, from where visitors trek to the temple, beyond which the waterfall rises."
+    },
+    {
+      "heading": "Getting there",
+      "body": "Devkund is in the Udala area of Mayurbhanj. The district administration puts it about 60 km from Baripada and 85 km from Balasore; other sources give 25 to 50 km from Udala. There is no mobile network beyond the forest barrier. A 2018 report noted that entry closes in the early afternoon and that elephants visit the waterfall at night, so visitors should set out early and leave in daylight."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Pools",
+      "value": "Debakunda, Devikunda, Bhudarkunda, Tailakunda, Haridrakunda"
+    },
+    {
+      "label": "Temple",
+      "value": "Goddess Ambika"
+    },
+    {
+      "label": "Near",
+      "value": "Udala, Mayurbhanj"
+    },
+    {
+      "label": "From Baripada",
+      "value": "About 60 km (district administration)"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Devkund",
+      "url": "https://mayurbhanj.odisha.gov.in/en/tourism/tourist-places/devkund",
+      "publisher": "Mayurbhanj district administration"
+    },
+    {
+      "title": "Devkund",
+      "url": "https://www.incredibleindia.gov.in/en/odisha/mayurbhanj/devkund",
+      "publisher": "Incredible India, Ministry of Tourism"
+    },
+    {
+      "title": "Tiger Trails & Royalty (brochure)",
+      "url": "https://odishatourism.gov.in/content/dam/tourism/odishatourismbrochures/TigerTrails%26Royalty.pdf",
+      "publisher": "Odisha Tourism"
+    },
+    {
+      "title": "A taste of nature's bounty at Devkund waterfall (1 August 2018)",
+      "url": "https://odishabytes.com/?p=33190",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "Debakunda",
+      "url": "https://en.wikipedia.org/wiki/Debakunda",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "district": "mayurbhanj",
+  "slug": "devkund",
+  "updated": "2026-12-01"
+}

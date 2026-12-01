@@ -1,5 +1,81 @@
 [
  {
+  "district": "mayurbhanj",
+  "slug": "devkund",
+  "name": "Devkund",
+  "nameOd": "ଦେବକୁଣ୍ଡ",
+  "kind": "Waterfall, pools and temple",
+  "status": "published",
+  "source": "team",
+  "rev": "2026-12-01.1"
+ },
+ {
+  "district": "mayurbhanj",
+  "slug": "kala-dam",
+  "name": "Kala Dam (Kalo Dam)",
+  "nameOd": "କାଳୋ ଡ୍ୟାମ",
+  "kind": "Dam and reservoir",
+  "status": "published",
+  "source": "team",
+  "rev": "2026-12-01.1",
+  "lat": 21.5243,
+  "lon": 86.4567
+ },
+ {
+  "district": "balangir",
+  "slug": "harishankar",
+  "name": "Harishankar",
+  "nameOd": "ହରିଶଙ୍କର",
+  "kind": "Pilgrimage place and waterfall",
+  "status": "published",
+  "source": "team",
+  "rev": "2026-12-01.1"
+ },
+ {
+  "district": "bargarh",
+  "slug": "gandhamardan-hills",
+  "name": "Gandhamardan Hills",
+  "nameOd": "ଗନ୍ଧମାର୍ଦନ",
+  "kind": "Hill range",
+  "status": "published",
+  "source": "team",
+  "rev": "2026-12-01.1",
+  "lat": 20.8739,
+  "lon": 82.8428
+ },
+ {
+  "district": "kendujhar",
+  "slug": "hadgarh-dam",
+  "name": "Hadgarh Dam (Salandi Dam)",
+  "nameOd": "ହାଡ଼ଗଡ଼ ଡ୍ୟାମ",
+  "kind": "Dam and reservoir",
+  "status": "published",
+  "source": "team",
+  "rev": "2026-12-01.1"
+ },
+ {
+  "district": "balasore",
+  "slug": "panchalingeswar",
+  "name": "Panchalingeswar",
+  "nameOd": "ପଞ୍ଚଲିଙ୍ଗେଶ୍ୱର",
+  "kind": "Hill shrine",
+  "status": "published",
+  "source": "team",
+  "rev": "2026-12-01.1",
+  "lat": 21.4288,
+  "lon": 86.7291
+ },
+ {
+  "district": "balasore",
+  "slug": "dublagadi-beach",
+  "name": "Dublagadi Beach",
+  "nameOd": "ଦୁବଲାଗଡ଼ି ବେଳାଭୂମି",
+  "kind": "Beach",
+  "status": "published",
+  "source": "team",
+  "rev": "2026-12-01.1"
+ },
+ {
   "district": "khordha",
   "slug": "ekamra-kanan",
   "name": "Ekamra Kanan",
@@ -119,18 +195,6 @@
   "lon": 85.7667,
   "source": "wikidata",
   "sourceRef": "Q5070917"
- },
- {
-  "district": "bargarh",
-  "slug": "gandhamardhan-hills",
-  "name": "Gandhamardhan hills",
-  "status": "candidate",
-  "nameOd": "ଗନ୍ଧମାର୍ଦନ",
-  "kind": "Mountain",
-  "lat": 20.8739,
-  "lon": 82.8428,
-  "source": "wikidata",
-  "sourceRef": "Q5520650"
  },
  {
   "district": "dhenkanal",
@@ -479,17 +543,6 @@
   "lon": 83.0626,
   "source": "wikidata",
   "sourceRef": "Q6372473"
- },
- {
-  "district": "balasore",
-  "slug": "kala-dam",
-  "name": "Kala Dam",
-  "status": "candidate",
-  "kind": "Dam",
-  "lat": 21.5243,
-  "lon": 86.4567,
-  "source": "wikidata",
-  "sourceRef": "Q107132426"
  },
  {
   "district": "kendujhar",
@@ -1559,14 +1612,6 @@
   "name": "Sunabeda Plateau",
   "status": "candidate",
   "kind": "Plateau",
-  "source": "team"
- },
- {
-  "district": "balangir",
-  "slug": "harishankar",
-  "name": "Harishankar",
-  "status": "candidate",
-  "kind": "Hill and waterfall",
   "source": "team"
  },
  {

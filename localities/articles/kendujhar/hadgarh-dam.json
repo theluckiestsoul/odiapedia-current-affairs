@@ -1,0 +1,68 @@
+{
+  "name": "Hadgarh Dam (Salandi Dam)",
+  "nameOd": "ହାଡ଼ଗଡ଼ ଡ୍ୟାମ",
+  "kind": "Dam and reservoir",
+  "summary": "Hadgarh (Hadagada) Dam is the Salandi river dam at Hadagarh in Hatadihi block of Keonjhar, in the Anandapur subdivision. Built from 1970, it irrigates farmland in Bhadrak and Balasore and, set among forested hills, draws picnickers from four districts.",
+  "sections": [
+    {
+      "heading": "The dam",
+      "body": "The state government notified the Hadagada dam across the Salandi river in 1965, and construction began in 1970. The reservoir lies in the Anandapur subdivision of Keonjhar district, about 35 km from Anandapur, in Hatadihi block, with high hills around it. Officially it is the Salandi dam of the Hadgarh medium irrigation project.\n\nThe dam's main purpose is irrigation for Bhadrak and Balasore districts as well as Keonjhar. In the Lok Sabha, the Bhadrak MP once described the project as irrigating more than one lakh acres in the kharif season and 20,000 acres in rabi, and asked for experts to check its safety because of stone quarrying nearby. In 2017 an automated system for releasing water, costing about ₹40 crore and funded by the World Bank, was installed at the dam."
+    },
+    {
+      "heading": "People displaced by the dam",
+      "body": "The reservoir submerged villages, and more than fifty years later newspapers continued to report that families displaced by the project had not all been resettled. Some still live in forest villages across the water without proper roads or electricity, and boats are their only way of crossing the Salandi."
+    },
+    {
+      "heading": "A picnic spot",
+      "body": "The Keonjhar district administration describes the reservoir, with its mountains and flowing streams, as a place for picnickers through the year, and the dam draws visitors from Keonjhar, Mayurbhanj, Balasore and Bhadrak. Visitors walk along the dam and picnic on the riverbank below it.\n\nIn June 2024 two students from Bhadrak drowned while bathing near the dam's zero point, an area under the Forest department, and the Irrigation department then locked the dam to visitors until further orders. Villagers of Dalki, Pitanau, Mallipashi and Ratnamara on the far side, who use the dam road, objected because the closure added about 3 km to their journey through the forest, and local sarpanches asked for it to reopen. Check locally whether the dam is open before you go."
+    }
+  ],
+  "facts": [
+    {
+      "label": "River",
+      "value": "Salandi"
+    },
+    {
+      "label": "Block",
+      "value": "Hatadihi, Anandapur subdivision"
+    },
+    {
+      "label": "Notified",
+      "value": "1965; construction from 1970"
+    },
+    {
+      "label": "From Anandapur",
+      "value": "About 35 km"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hadagarh Reservoir",
+      "url": "https://kendujhar.odisha.gov.in/en/tourism/tourist-places/hadagarh-reservoir",
+      "publisher": "Keonjhar district administration"
+    },
+    {
+      "title": "54 years on, oustees await rehabilitation",
+      "url": "https://www.orissapost.com/54-years-on-oustees-await-rehabilitation",
+      "publisher": "OrissaPOST"
+    },
+    {
+      "title": "Hadagarh dam locked for tourists (2 July 2024)",
+      "url": "https://www.orissapost.com/hadagarh-dam-locked-for-tourists/amp/",
+      "publisher": "OrissaPOST"
+    },
+    {
+      "title": "Automation system in Salandi dam (20 December 2017)",
+      "url": "https://www.orissapost.com/automation-system-in-salandi-dam",
+      "publisher": "OrissaPOST"
+    },
+    {
+      "title": "Need to ensure the safety of dam under Hadagarh Medium Irrigation Project",
+      "url": "https://eparlib.sansad.in/bitstream/123456789/741118/1/7385.pdf",
+      "publisher": "Lok Sabha debates"
+    }
+  ],
+  "district": "kendujhar",
+  "slug": "hadgarh-dam",
+  "updated": "2026-12-01"
+}
