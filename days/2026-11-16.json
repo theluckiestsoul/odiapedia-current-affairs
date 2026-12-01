@@ -1,0 +1,237 @@
+{
+ "day": "2026-11-16",
+ "items": [
+  {
+   "scope": "odisha",
+   "category": "Housing",
+   "headline": {
+    "en": "Five lakh PMAY-G houses for Odisha",
+    "od": "ଓଡ଼ିଶା ପାଇଁ ପିଏମଏୱାଇ-ଜି ଅଧୀନରେ ୫ ଲକ୍ଷ ଘର"
+   },
+   "what": {
+    "en": "At a state-level programme in Balangir on 14 November 2026, Union Rural Development Minister Shivraj Singh Chouhan announced five lakh pucca houses for poor families in Odisha under PMAY-G. He also said 29 lakh women in Odisha have become Lakhpati Didis, beating the state's target of 27 lakh a year early, and that Odisha would get about ₹4,000 crore this year under the Viksit Bharat–G RAM G scheme.",
+    "od": "୧୪ ନଭେମ୍ବର ୨୦୨୬ରେ ବଲାଙ୍ଗୀରରେ ରାଜ୍ୟସ୍ତରୀୟ କାର୍ଯ୍ୟକ୍ରମରେ କେନ୍ଦ୍ର ଗ୍ରାମ୍ୟ ଉନ୍ନୟନ ମନ୍ତ୍ରୀ ଶିବରାଜ ସିଂ ଚୌହାନ ପିଏମଏୱାଇ-ଜି ଅଧୀନରେ ଓଡ଼ିଶାର ଗରିବ ପରିବାର ପାଇଁ ୫ ଲକ୍ଷ ପକ୍କା ଘର ଘୋଷଣା କଲେ । ସେ କହିଲେ ଓଡ଼ିଶାରେ ୨୯ ଲକ୍ଷ ମହିଳା ଲକ୍ଷପତି ଦିଦି ହୋଇଛନ୍ତି, ଯାହା ୨୭ ଲକ୍ଷ ଲକ୍ଷ୍ୟକୁ ଏକ ବର୍ଷ ଆଗରୁ ଟପିଛି, ଏବଂ ଏ ବର୍ଷ ବିକଶିତ ଭାରତ–ଜି ରାମ ଜି ଯୋଜନାରେ ଓଡ଼ିଶା ପ୍ରାୟ ୪,୦୦୦ କୋଟି ଟଙ୍କା ପାଇବ ।"
+   },
+   "why": {
+    "en": "Central schemes in Odisha with their numbers are asked in OSSSC and OSSC papers.",
+    "od": "ଓଡ଼ିଶାରେ କେନ୍ଦ୍ର ଯୋଜନାର ସଂଖ୍ୟା ଓଏସଏସଏସସି ଓ ଓଏସଏସସିରେ ପଚରାଯାଏ ।"
+   },
+   "facts": [
+    {
+     "en": "PMAY-G: 5 lakh houses for Odisha, announced at Balangir",
+     "od": "ପିଏମଏୱାଇ-ଜି: ଓଡ଼ିଶା ପାଇଁ ୫ ଲକ୍ଷ ଘର, ବଲାଙ୍ଗୀରରେ ଘୋଷଣା"
+    },
+    {
+     "en": "Lakhpati Didis in Odisha: 29 lakh (target 27 lakh)",
+     "od": "ଓଡ଼ିଶାରେ ଲକ୍ଷପତି ଦିଦି: ୨୯ ଲକ୍ଷ (ଲକ୍ଷ୍ୟ ୨୭ ଲକ୍ଷ)"
+    },
+    {
+     "en": "Viksit Bharat–G RAM G: about ₹4,000 crore for Odisha; ₹25-50 lakh a year per panchayat",
+     "od": "ବିକଶିତ ଭାରତ–ଜି ରାମ ଜି: ଓଡ଼ିଶା ପାଇଁ ପ୍ରାୟ ୪,୦୦୦ କୋଟି; ପଞ୍ଚାୟତ ପିଛା ବର୍ଷକୁ ୨୫-୫୦ ଲକ୍ଷ"
+    }
+   ],
+   "image": null,
+   "source": {
+    "title": "PIB, Ministry of Rural Development",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2336269"
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "How many Lakhpati Didis has Odisha reached, crossing its target a year early?",
+      "od": "ଲକ୍ଷ୍ୟକୁ ଏକ ବର୍ଷ ଆଗରୁ ଟପି ଓଡ଼ିଶା କେତେ ଲକ୍ଷପତି ଦିଦିରେ ପହଞ୍ଚିଛି ?"
+     },
+     "options": {
+      "en": [
+       "21 lakh",
+       "25 lakh",
+       "27 lakh",
+       "29 lakh"
+      ],
+      "od": [
+       "୨୧ ଲକ୍ଷ",
+       "୨୫ ଲକ୍ଷ",
+       "୨୭ ଲକ୍ଷ",
+       "୨୯ ଲକ୍ଷ"
+      ]
+     },
+     "answer": 3,
+     "why": {
+      "en": "The target was 27 lakh; Odisha reached 29 lakh.",
+      "od": "ଲକ୍ଷ୍ୟ ୨୭ ଲକ୍ଷ ଥିଲା; ଓଡ଼ିଶା ୨୯ ଲକ୍ଷରେ ପହଞ୍ଚିଲା ।"
+     }
+    },
+    {
+     "q": {
+      "en": "Where did the Union Minister announce five lakh PMAY-G houses for Odisha in November 2026?",
+      "od": "ନଭେମ୍ବର ୨୦୨୬ରେ କେନ୍ଦ୍ରମନ୍ତ୍ରୀ ଓଡ଼ିଶା ପାଇଁ ୫ ଲକ୍ଷ ପିଏମଏୱାଇ-ଜି ଘର କେଉଁଠି ଘୋଷଣା କଲେ ?"
+     },
+     "options": {
+      "en": [
+       "Bhubaneswar",
+       "Balangir",
+       "Kalahandi",
+       "Koraput"
+      ],
+      "od": [
+       "ଭୁବନେଶ୍ୱର",
+       "ବଲାଙ୍ଗୀର",
+       "କଳାହାଣ୍ଡି",
+       "କୋରାପୁଟ"
+      ]
+     },
+     "answer": 1,
+     "why": {
+      "en": "The announcement was made at a state-level programme in Balangir.",
+      "od": "ବଲାଙ୍ଗୀରରେ ରାଜ୍ୟସ୍ତରୀୟ କାର୍ଯ୍ୟକ୍ରମରେ ଘୋଷଣା ହେଲା ।"
+     }
+    }
+   ]
+  },
+  {
+   "scope": "odisha",
+   "category": "Tribal welfare",
+   "headline": {
+    "en": "Janjatiya Gaurav Divas: ₹161 crore projects for Malkangiri",
+    "od": "ଜନଜାତୀୟ ଗୌରବ ଦିବସ: ମାଲକାନଗିରି ପାଇଁ ୧୬୧ କୋଟିର ପ୍ରକଳ୍ପ"
+   },
+   "what": {
+    "en": "At the state-level Janjatiya Gaurav Divas in Malkangiri on 15 November 2026, the 151st birth anniversary of Bhagwan Birsa Munda, Chief Minister Mohan Charan Majhi announced projects worth ₹161 crore for the district: 28 hostels built for ₹55 crore were inaugurated and foundation stones were laid for 35 projects worth ₹106 crore. He also said Mukhyamantri Janajati Jeevika Mission 2.0 will cover nearly 8 lakh tribal and PVTG families in 134 blocks of 19 districts over five years.",
+    "od": "୧୫ ନଭେମ୍ବର ୨୦୨୬ରେ ଭଗବାନ ବିରସା ମୁଣ୍ଡାଙ୍କ ୧୫୧ତମ ଜୟନ୍ତୀରେ ମାଲକାନଗିରିରେ ରାଜ୍ୟସ୍ତରୀୟ ଜନଜାତୀୟ ଗୌରବ ଦିବସରେ ମୁଖ୍ୟମନ୍ତ୍ରୀ ମୋହନ ଚରଣ ମାଝୀ ଜିଲ୍ଲା ପାଇଁ ୧୬୧ କୋଟି ଟଙ୍କାର ପ୍ରକଳ୍ପ ଘୋଷଣା କଲେ: ୫୫ କୋଟି ଟଙ୍କାରେ ନିର୍ମିତ ୨୮ଟି ଛାତ୍ରାବାସ ଉଦଘାଟନ ଓ ୧୦୬ କୋଟି ଟଙ୍କାର ୩୫ଟି ପ୍ରକଳ୍ପର ଶିଳାନ୍ୟାସ । ସେ କହିଲେ ମୁଖ୍ୟମନ୍ତ୍ରୀ ଜନଜାତି ଜୀବିକା ମିଶନ ୨.୦ ପାଞ୍ଚ ବର୍ଷରେ ୧୯ ଜିଲ୍ଲାର ୧୩୪ ବ୍ଲକରେ ପ୍ରାୟ ୮ ଲକ୍ଷ ଆଦିବାସୀ ଓ ପିଭିଟିଜି ପରିବାରକୁ ସାମିଲ କରିବ ।"
+   },
+   "why": {
+    "en": "Janjatiya Gaurav Divas (15 November) and tribal schemes are standard GK topics.",
+    "od": "ଜନଜାତୀୟ ଗୌରବ ଦିବସ (୧୫ ନଭେମ୍ବର) ଓ ଆଦିବାସୀ ଯୋଜନା ଜିକେର ସାଧାରଣ ବିଷୟ ।"
+   },
+   "facts": [
+    {
+     "en": "Janjatiya Gaurav Divas: 15 November, Birsa Munda's birth anniversary",
+     "od": "ଜନଜାତୀୟ ଗୌରବ ଦିବସ: ୧୫ ନଭେମ୍ବର, ବିରସା ମୁଣ୍ଡାଙ୍କ ଜୟନ୍ତୀ"
+    },
+    {
+     "en": "₹161 crore: 28 hostels (₹55 crore) + 35 projects (₹106 crore)",
+     "od": "୧୬୧ କୋଟି: ୨୮ ଛାତ୍ରାବାସ (୫୫ କୋଟି) + ୩୫ ପ୍ରକଳ୍ପ (୧୦୬ କୋଟି)"
+    },
+    {
+     "en": "Janajati Jeevika Mission 2.0: ~8 lakh families, 134 blocks, 19 districts",
+     "od": "ଜନଜାତି ଜୀବିକା ମିଶନ ୨.୦: ~୮ ଲକ୍ଷ ପରିବାର, ୧୩୪ ବ୍ଲକ, ୧୯ ଜିଲ୍ଲା"
+    }
+   ],
+   "image": null,
+   "source": {
+    "title": "Chief Minister's Office, Odisha",
+    "url": "https://cm.odisha.gov.in/en/latest-news/state-level-janjatiya-gaurav-divas-celebrated-malkangiri-chief-minister-emphasises"
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "Janjatiya Gaurav Divas is observed on the birth anniversary of",
+      "od": "ଜନଜାତୀୟ ଗୌରବ ଦିବସ କାହାଙ୍କ ଜୟନ୍ତୀରେ ପାଳନ କରାଯାଏ ?"
+     },
+     "options": {
+      "en": [
+       "Laxman Nayak",
+       "Birsa Munda",
+       "Chakra Bisoi",
+       "Sidhu Murmu"
+      ],
+      "od": [
+       "ଲକ୍ଷ୍ମଣ ନାୟକ",
+       "ବିରସା ମୁଣ୍ଡା",
+       "ଚକ୍ର ବିଶୋୟୀ",
+       "ସିଧୁ ମୁର୍ମୁ"
+      ]
+     },
+     "answer": 1,
+     "why": {
+      "en": "It marks the birth anniversary of Bhagwan Birsa Munda on 15 November.",
+      "od": "୧୫ ନଭେମ୍ବରରେ ଭଗବାନ ବିରସା ମୁଣ୍ଡାଙ୍କ ଜୟନ୍ତୀରେ ପାଳିତ ।"
+     }
+    },
+    {
+     "q": {
+      "en": "Where was Odisha's state-level Janjatiya Gaurav Divas 2026 held?",
+      "od": "ଓଡ଼ିଶାର ରାଜ୍ୟସ୍ତରୀୟ ଜନଜାତୀୟ ଗୌରବ ଦିବସ ୨୦୨୬ କେଉଁଠି ହେଲା ?"
+     },
+     "options": {
+      "en": [
+       "Koraput",
+       "Mayurbhanj",
+       "Malkangiri",
+       "Rayagada"
+      ],
+      "od": [
+       "କୋରାପୁଟ",
+       "ମୟୂରଭଞ୍ଜ",
+       "ମାଲକାନଗିରି",
+       "ରାୟଗଡ଼ା"
+      ]
+     },
+     "answer": 2,
+     "why": {
+      "en": "It was held in Malkangiri.",
+      "od": "ଏହା ମାଲକାନଗିରିରେ ହେଲା ।"
+     }
+    }
+   ]
+  },
+  {
+   "scope": "national",
+   "category": "Sports",
+   "headline": {
+    "en": "India win the Men's U-19 Asia Cup 2026, beating Pakistan",
+    "od": "ପାକିସ୍ତାନକୁ ହରାଇ ଭାରତ ପୁରୁଷ ଅଣ୍ଡର-୧୯ ଏସିଆ କପ ୨୦୨୬ ଜିତିଲା"
+   },
+   "what": {
+    "en": "India beat Pakistan by one wicket in the final at Al Amerat, Oman, on 14 November 2026, chasing 338 off the last ball. It is India's ninth U-19 Asia Cup title. Mohit Ulva hit the winning boundary; captain Lakshya Raichandani scored 80.",
+    "od": "୧୪ ନଭେମ୍ବର ୨୦୨୬ରେ ଓମାନର ଅଲ ଅମେରାତରେ ଫାଇନାଲରେ ଭାରତ ପାକିସ୍ତାନକୁ ଏକ ୱିକେଟରେ ହରାଇଲା, ଶେଷ ବଲରେ ୩୩୮ ରନ ଲକ୍ଷ୍ୟ ପୂରଣ କଲା । ଏହା ଭାରତର ନବମ ଅଣ୍ଡର-୧୯ ଏସିଆ କପ । ମୋହିତ ଉଲଭା ବିଜୟୀ ଚୌକା ମାରିଲେ; ଅଧିନାୟକ ଲକ୍ଷ୍ୟ ରାୟଚନ୍ଦାନୀ ୮୦ ରନ କଲେ ।"
+   },
+   "why": {
+    "en": "Sports winners, venues and records are a regular part of current-affairs sections.",
+    "od": "ଖେଳ ବିଜେତା, ସ୍ଥାନ ଓ ରେକର୍ଡ ସାମ୍ପ୍ରତିକ ଘଟଣା ବିଭାଗରେ ନିୟମିତ ଆସେ ।"
+   },
+   "facts": [
+    {
+     "en": "Venue: Al Amerat, Oman; India's 9th title",
+     "od": "ସ୍ଥାନ: ଅଲ ଅମେରାତ, ଓମାନ; ଭାରତର ୯ମ ଟାଇଟଲ"
+    },
+    {
+     "en": "Captain: Lakshya Raichandani",
+     "od": "ଅଧିନାୟକ: ଲକ୍ଷ୍ୟ ରାୟଚନ୍ଦାନୀ"
+    }
+   ],
+   "image": null,
+   "source": {
+    "title": "Outlook India",
+    "url": "https://www.outlookindia.com/sports/cricket/india-vs-pakistan-u-19-asia-cup-2026-final-match-report"
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "Where was the final of the Men's U-19 Asia Cup 2026 played?",
+      "od": "ପୁରୁଷ ଅଣ୍ଡର-୧୯ ଏସିଆ କପ ୨୦୨୬ର ଫାଇନାଲ କେଉଁଠି ଖେଳାଯାଇଥିଲା ?"
+     },
+     "options": {
+      "en": [
+       "Dubai, UAE",
+       "Al Amerat, Oman",
+       "Colombo, Sri Lanka",
+       "Doha, Qatar"
+      ],
+      "od": [
+       "ଦୁବାଇ, ୟୁଏଇ",
+       "ଅଲ ଅମେରାତ, ଓମାନ",
+       "କଲମ୍ବୋ, ଶ୍ରୀଲଙ୍କା",
+       "ଦୋହା, କତାର"
+      ]
+     },
+     "answer": 1,
+     "why": {
+      "en": "The final was at Al Amerat in Oman.",
+      "od": "ଫାଇନାଲ ଓମାନର ଅଲ ଅମେରାତରେ ହୋଇଥିଲା ।"
+     }
+    }
+   ]
+  }
+ ]
+}

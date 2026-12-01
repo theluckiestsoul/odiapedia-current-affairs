@@ -1,0 +1,88 @@
+{
+ "day": "2026-11-27",
+ "items": [
+  {
+   "scope": "national",
+   "category": "Polity",
+   "headline": {
+    "en": "Constitution Day: Odisha Assembly reads the Preamble",
+    "od": "ସମ୍ବିଧାନ ଦିବସ: ଓଡ଼ିଶା ବିଧାନସଭାରେ ପ୍ରସ୍ତାବନା ପାଠ"
+   },
+   "what": {
+    "en": "On Constitution Day, 26 November 2026, Chief Minister Mohan Charan Majhi, Speaker Surama Padhy, the Deputy Speaker and members of the Odisha Legislative Assembly recited the Preamble to the Constitution of India at the Assembly premises. Constitution Day marks the adoption of the Constitution on 26 November 1949.",
+    "od": "ସମ୍ବିଧାନ ଦିବସ, ୨୬ ନଭେମ୍ବର ୨୦୨୬ରେ ମୁଖ୍ୟମନ୍ତ୍ରୀ ମୋହନ ଚରଣ ମାଝୀ, ବାଚସ୍ପତି ସୁରମା ପାଢ଼ୀ, ଉପବାଚସ୍ପତି ଓ ଓଡ଼ିଶା ବିଧାନସଭା ସଦସ୍ୟମାନେ ବିଧାନସଭା ପରିସରରେ ଭାରତୀୟ ସମ୍ବିଧାନର ପ୍ରସ୍ତାବନା ପାଠ କଲେ । ୨୬ ନଭେମ୍ବର ୧୯୪୯ରେ ସମ୍ବିଧାନ ଗୃହୀତ ହେବାକୁ ସମ୍ବିଧାନ ଦିବସ ପାଳନ କରାଯାଏ ।"
+   },
+   "why": {
+    "en": "Constitution Day and the dates of adoption and commencement are asked every year.",
+    "od": "ସମ୍ବିଧାନ ଦିବସ ଓ ଗ୍ରହଣ-ଲାଗୁ ତାରିଖ ପ୍ରତିବର୍ଷ ପଚରାଯାଏ ।"
+   },
+   "facts": [
+    {
+     "en": "Constitution adopted: 26 November 1949; came into force: 26 January 1950",
+     "od": "ସମ୍ବିଧାନ ଗୃହୀତ: ୨୬ ନଭେମ୍ବର ୧୯୪୯; ଲାଗୁ: ୨୬ ଜାନୁଆରୀ ୧୯୫୦"
+    },
+    {
+     "en": "Odisha Assembly Speaker: Surama Padhy",
+     "od": "ଓଡ଼ିଶା ବିଧାନସଭା ବାଚସ୍ପତି: ସୁରମା ପାଢ଼ୀ"
+    }
+   ],
+   "image": null,
+   "source": {
+    "title": "Chief Minister's Office, Odisha",
+    "url": "https://cm.odisha.gov.in/en/latest-news/speaker-surama-padhy-administers-constitution-pledge-odisha-assembly-constitution-day"
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "Constitution Day in India marks the date on which the Constitution was",
+      "od": "ଭାରତରେ ସମ୍ବିଧାନ ଦିବସ କେଉଁ ଦିନକୁ ମନେ ପକାଏ ?"
+     },
+     "options": {
+      "en": [
+       "Signed by the President",
+       "Adopted by the Constituent Assembly",
+       "First amended",
+       "Translated into Hindi"
+      ],
+      "od": [
+       "ରାଷ୍ଟ୍ରପତିଙ୍କ ସ୍ୱାକ୍ଷର",
+       "ସମ୍ବିଧାନ ସଭାରେ ଗୃହୀତ",
+       "ପ୍ରଥମ ସଂଶୋଧନ",
+       "ହିନ୍ଦୀ ଅନୁବାଦ"
+      ]
+     },
+     "answer": 1,
+     "why": {
+      "en": "It was adopted on 26 November 1949.",
+      "od": "୨୬ ନଭେମ୍ବର ୧୯୪୯ରେ ଗୃହୀତ ହୋଇଥିଲା ।"
+     }
+    },
+    {
+     "q": {
+      "en": "Who is the Speaker of the Odisha Legislative Assembly?",
+      "od": "ଓଡ଼ିଶା ବିଧାନସଭାର ବାଚସ୍ପତି କିଏ ?"
+     },
+     "options": {
+      "en": [
+       "Surama Padhy",
+       "Pramila Mallik",
+       "Bikram Keshari Arukha",
+       "Prafulla Samal"
+      ],
+      "od": [
+       "ସୁରମା ପାଢ଼ୀ",
+       "ପ୍ରମିଳା ମଲ୍ଲିକ",
+       "ବିକ୍ରମ କେଶରୀ ଆରୁଖ",
+       "ପ୍ରଫୁଲ୍ଲ ସାମଲ"
+      ]
+     },
+     "answer": 0,
+     "why": {
+      "en": "Surama Padhy.",
+      "od": "ସୁରମା ପାଢ଼ୀ ।"
+     }
+    }
+   ]
+  }
+ ]
+}

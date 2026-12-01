@@ -1,0 +1,295 @@
+{
+ "day": "2026-11-17",
+ "items": [
+  {
+   "scope": "odisha",
+   "category": "Industry",
+   "headline": {
+    "en": "NALCO to commission India's first gallium recovery plant at Damanjodi",
+    "od": "ଦାମନଯୋଡ଼ିରେ ଭାରତର ପ୍ରଥମ ଗାଲିୟମ ପୁନରୁଦ୍ଧାର କାରଖାନା ଆରମ୍ଭ କରିବ ନାଲକୋ"
+   },
+   "what": {
+    "en": "National Aluminium Company (NALCO) said it will commission India's first gallium recovery plant in November 2026. The pilot plant at its Damanjodi refinery complex in Koraput district is built with Bhabha Atomic Research Centre (BARC) and the Heavy Water Board (HWB). Gallium is a critical mineral used in semiconductors, and India now imports it.",
+    "od": "ନ୍ୟାସନାଲ ଆଲୁମିନିୟମ କମ୍ପାନୀ (ନାଲକୋ) କହିଛି ଯେ ନଭେମ୍ବର ୨୦୨୬ରେ ଭାରତର ପ୍ରଥମ ଗାଲିୟମ ପୁନରୁଦ୍ଧାର କାରଖାନା ଆରମ୍ଭ ହେବ । କୋରାପୁଟ ଜିଲ୍ଲାର ଦାମନଯୋଡ଼ି ରିଫାଇନାରୀ ପରିସରରେ ଏହି ପାଇଲଟ କାରଖାନା ଭାବା ପରମାଣୁ ଗବେଷଣା କେନ୍ଦ୍ର (ବାର୍କ) ଓ ହେଭି ୱାଟର ବୋର୍ଡ ସହ ମିଶି ତିଆରି ହୋଇଛି । ଗାଲିୟମ ସେମିକଣ୍ଡକ୍ଟରରେ ବ୍ୟବହୃତ ଏକ ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ଖଣିଜ, ଯାହା ଭାରତ ଏବେ ଆମଦାନି କରେ ।"
+   },
+   "why": {
+    "en": "Critical minerals and Odisha's PSUs (NALCO, Damanjodi) are common in OPSC and OSSC GK.",
+    "od": "ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ଖଣିଜ ଓ ଓଡ଼ିଶାର ରାଷ୍ଟ୍ରାୟତ୍ତ ସଂସ୍ଥା (ନାଲକୋ, ଦାମନଯୋଡ଼ି) ଓପିଏସସି ଓ ଓଏସଏସସି ଜିକେରେ ଆସେ ।"
+   },
+   "facts": [
+    {
+     "en": "Place: Damanjodi alumina refinery, Koraput district",
+     "od": "ସ୍ଥାନ: ଦାମନଯୋଡ଼ି ଆଲୁମିନା ରିଫାଇନାରୀ, କୋରାପୁଟ ଜିଲ୍ଲା"
+    },
+    {
+     "en": "Partners: BARC and Heavy Water Board (Department of Atomic Energy)",
+     "od": "ସହଯୋଗୀ: ବାର୍କ ଓ ହେଭି ୱାଟର ବୋର୍ଡ (ପରମାଣୁ ଶକ୍ତି ବିଭାଗ)"
+    },
+    {
+     "en": "Gallium is recovered from the alumina refining process liquor",
+     "od": "ଆଲୁମିନା ପରିଶୋଧନର ତରଳରୁ ଗାଲିୟମ ବାହାର କରାଯାଏ"
+    }
+   ],
+   "image": null,
+   "source": {
+    "title": "Business Standard",
+    "url": "https://business-standard.com/s/2gAmb2B"
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "India's first gallium recovery plant is being set up by NALCO at",
+      "od": "ନାଲକୋର ଭାରତର ପ୍ରଥମ ଗାଲିୟମ ପୁନରୁଦ୍ଧାର କାରଖାନା କେଉଁଠି ?"
+     },
+     "options": {
+      "en": [
+       "Angul smelter",
+       "Damanjodi refinery, Koraput",
+       "Paradip port",
+       "Rourkela"
+      ],
+      "od": [
+       "ଅନୁଗୁଳ ସ୍ମେଲଟର",
+       "ଦାମନଯୋଡ଼ି ରିଫାଇନାରୀ, କୋରାପୁଟ",
+       "ପାରାଦୀପ ବନ୍ଦର",
+       "ରାଉରକେଲା"
+      ]
+     },
+     "answer": 1,
+     "why": {
+      "en": "The pilot plant is at NALCO's Damanjodi refinery complex in Koraput.",
+      "od": "ପାଇଲଟ କାରଖାନାଟି କୋରାପୁଟର ଦାମନଯୋଡ଼ିରେ ।"
+     }
+    },
+    {
+     "q": {
+      "en": "Which organisations are NALCO's partners for the gallium plant?",
+      "od": "ଗାଲିୟମ କାରଖାନାରେ ନାଲକୋର ସହଯୋଗୀ କିଏ ?"
+     },
+     "options": {
+      "en": [
+       "ISRO and DRDO",
+       "BARC and Heavy Water Board",
+       "IIT Bhubaneswar and CSIR-IMMT",
+       "NTPC and Coal India"
+      ],
+      "od": [
+       "ଇସ୍ରୋ ଓ ଡିଆରଡିଓ",
+       "ବାର୍କ ଓ ହେଭି ୱାଟର ବୋର୍ଡ",
+       "ଆଇଆଇଟି ଭୁବନେଶ୍ୱର ଓ ସିଏସଆଇଆର-ଆଇଏମଏମଟି",
+       "ଏନଟିପିସି ଓ କୋଲ ଇଣ୍ଡିଆ"
+      ]
+     },
+     "answer": 1,
+     "why": {
+      "en": "It is built with BARC and the Heavy Water Board.",
+      "od": "ବାର୍କ ଓ ହେଭି ୱାଟର ବୋର୍ଡ ସହ ତିଆରି ।"
+     }
+    }
+   ]
+  },
+  {
+   "scope": "national",
+   "category": "Sports",
+   "headline": {
+    "en": "National Sports Awards 2025: no Khel Ratna; Lalremsiami is Mizoram's first Arjuna awardee",
+    "od": "ଜାତୀୟ କ୍ରୀଡ଼ା ପୁରସ୍କାର ୨୦୨୫: ଖେଳରତ୍ନ ନାହିଁ; ମିଜୋରାମର ପ୍ରଥମ ଅର୍ଜୁନ ପୁରସ୍କାର ଲାଲରେମସିଆମି"
+   },
+   "what": {
+    "en": "President Droupadi Murmu presented the National Sports Awards 2025 at Rashtrapati Bhavan on 13 November 2026. Hockey player Lalremsiami Hmar became the first sportsperson from Mizoram to receive the Arjuna Award. No one was named for the Major Dhyan Chand Khel Ratna, the first time since 2014.",
+    "od": "୧୩ ନଭେମ୍ବର ୨୦୨୬ରେ ରାଷ୍ଟ୍ରପତି ଦ୍ରୌପଦୀ ମୁର୍ମୁ ରାଷ୍ଟ୍ରପତି ଭବନରେ ଜାତୀୟ କ୍ରୀଡ଼ା ପୁରସ୍କାର ୨୦୨୫ ପ୍ରଦାନ କଲେ । ହକି ଖେଳାଳି ଲାଲରେମସିଆମି ହମାର ଅର୍ଜୁନ ପୁରସ୍କାର ପାଇବା ମିଜୋରାମର ପ୍ରଥମ ଖେଳାଳି ହେଲେ । ମେଜର ଧ୍ୟାନଚାନ୍ଦ ଖେଳରତ୍ନ ପାଇଁ କାହାକୁ ବଛାଯାଇନଥିଲା, ଯାହା ୨୦୧୪ ପରେ ପ୍ରଥମ ଥର ।"
+   },
+   "why": {
+    "en": "Award winners and 'first from a state' facts are standard sports questions.",
+    "od": "ପୁରସ୍କାର ବିଜେତା ଓ 'ରାଜ୍ୟର ପ୍ରଥମ' ତଥ୍ୟ ଖେଳ ପ୍ରଶ୍ନରେ ସାଧାରଣ ।"
+   },
+   "facts": [
+    {
+     "en": "Presented on 13 November 2026 at Rashtrapati Bhavan",
+     "od": "୧୩ ନଭେମ୍ବର ୨୦୨୬ରେ ରାଷ୍ଟ୍ରପତି ଭବନରେ ପ୍ରଦାନ"
+    },
+    {
+     "en": "Khel Ratna: no recipient (first time since 2014)",
+     "od": "ଖେଳରତ୍ନ: କେହି ନାହାନ୍ତି (୨୦୧୪ ପରେ ପ୍ରଥମ ଥର)"
+    },
+    {
+     "en": "Lalremsiami Hmar (hockey): Mizoram's first Arjuna Award",
+     "od": "ଲାଲରେମସିଆମି ହମାର (ହକି): ମିଜୋରାମର ପ୍ରଥମ ଅର୍ଜୁନ ପୁରସ୍କାର"
+    }
+   ],
+   "image": null,
+   "source": {
+    "title": "The Sentinel",
+    "url": "https://www.sentinelassam.com/north-east-india-news/mizoram-news/lalremsiami-hmar-becomes-mizorams-first-arjuna-award-winner"
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "Who became the first sportsperson from Mizoram to receive the Arjuna Award?",
+      "od": "ଅର୍ଜୁନ ପୁରସ୍କାର ପାଇବା ମିଜୋରାମର ପ୍ରଥମ ଖେଳାଳି କିଏ ?"
+     },
+     "options": {
+      "en": [
+       "Jeremy Lalrinnunga",
+       "Lalremsiami Hmar",
+       "Lalthuammawia Ralte",
+       "Mary Kom"
+      ],
+      "od": [
+       "ଜେରେମି ଲାଲରିନୁଙ୍ଗା",
+       "ଲାଲରେମସିଆମି ହମାର",
+       "ଲାଲଥୁଆମାୱିଆ ରାଲତେ",
+       "ମେରି କମ"
+      ]
+     },
+     "answer": 1,
+     "why": {
+      "en": "Hockey player Lalremsiami Hmar.",
+      "od": "ହକି ଖେଳାଳି ଲାଲରେମସିଆମି ହମାର ।"
+     }
+    },
+    {
+     "q": {
+      "en": "For the National Sports Awards 2025, how many athletes received the Khel Ratna?",
+      "od": "ଜାତୀୟ କ୍ରୀଡ଼ା ପୁରସ୍କାର ୨୦୨୫ରେ କେତେ ଜଣ ଖେଳରତ୍ନ ପାଇଲେ ?"
+     },
+     "options": {
+      "en": [
+       "None",
+       "One",
+       "Two",
+       "Four"
+      ],
+      "od": [
+       "କେହି ନୁହଁନ୍ତି",
+       "ଜଣେ",
+       "ଦୁଇ ଜଣ",
+       "ଚାରି ଜଣ"
+      ]
+     },
+     "answer": 0,
+     "why": {
+      "en": "No one was named, the first such year since 2014.",
+      "od": "କାହାକୁ ବଛାଯାଇନଥିଲା, ୨୦୧୪ ପରେ ପ୍ରଥମ ଥର ।"
+     }
+    }
+   ]
+  },
+  {
+   "scope": "national",
+   "category": "Sports",
+   "headline": {
+    "en": "MS Dhoni retires from the IPL, becomes CSK team mentor",
+    "od": "ଆଇପିଏଲରୁ ଅବସର ନେଲେ ଏମଏସ ଧୋନି, ସିଏସକେର ମେଣ୍ଟର ହେବେ"
+   },
+   "what": {
+    "en": "Chennai Super Kings announced on 17 November 2026 that MS Dhoni has retired as a player from the Indian Premier League and will be the franchise's Team Mentor from the 2027 season. Dhoni captained CSK to five IPL titles.",
+    "od": "୧୭ ନଭେମ୍ବର ୨୦୨୬ରେ ଚେନ୍ନାଇ ସୁପର କିଙ୍ଗସ ଘୋଷଣା କଲା ଯେ ଏମଏସ ଧୋନି ଖେଳାଳି ଭାବେ ଇଣ୍ଡିଆନ ପ୍ରିମିୟର ଲିଗରୁ ଅବସର ନେଇଛନ୍ତି ଓ ୨୦୨୭ ସିଜନରୁ ଦଳର ମେଣ୍ଟର ହେବେ । ଧୋନିଙ୍କ ଅଧିନାୟକତ୍ୱରେ ସିଏସକେ ପାଞ୍ଚ ଥର ଆଇପିଏଲ ଜିତିଥିଲା ।"
+   },
+   "why": {
+    "en": "Retirements and new roles of famous players are common one-liners.",
+    "od": "ପ୍ରସିଦ୍ଧ ଖେଳାଳିଙ୍କ ଅବସର ଓ ନୂଆ ଦାୟିତ୍ୱ ପ୍ରଶ୍ନରେ ଆସେ ।"
+   },
+   "facts": [
+    {
+     "en": "Announced by CSK on 17 November 2026",
+     "od": "୧୭ ନଭେମ୍ବର ୨୦୨୬ରେ ସିଏସକେ ଘୋଷଣା କଲା"
+    },
+    {
+     "en": "New role: CSK Team Mentor from IPL 2027",
+     "od": "ନୂଆ ଦାୟିତ୍ୱ: ଆଇପିଏଲ ୨୦୨୭ରୁ ସିଏସକେ ମେଣ୍ଟର"
+    }
+   ],
+   "image": null,
+   "source": {
+    "title": "The News Minute",
+    "url": "https://www.thenewsminute.com/tamil-nadu/ms-dhoni-retires-from-ipl-will-mentor-chennai-super-kings-ahead-of-2027-season"
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "What role will MS Dhoni take at Chennai Super Kings from 2027?",
+      "od": "୨୦୨୭ରୁ ଚେନ୍ନାଇ ସୁପର କିଙ୍ଗସରେ ଏମଏସ ଧୋନିଙ୍କ ଦାୟିତ୍ୱ କଣ ?"
+     },
+     "options": {
+      "en": [
+       "Head coach",
+       "Team Mentor",
+       "Captain",
+       "Batting coach"
+      ],
+      "od": [
+       "ମୁଖ୍ୟ କୋଚ",
+       "ଦଳ ମେଣ୍ଟର",
+       "ଅଧିନାୟକ",
+       "ବ୍ୟାଟିଂ କୋଚ"
+      ]
+     },
+     "answer": 1,
+     "why": {
+      "en": "CSK named him Team Mentor from the 2027 season.",
+      "od": "ସିଏସକେ ତାଙ୍କୁ ୨୦୨୭ରୁ ମେଣ୍ଟର କଲା ।"
+     }
+    }
+   ]
+  },
+  {
+   "scope": "national",
+   "category": "Sports",
+   "headline": {
+    "en": "Vaibhav Sooryavanshi becomes the youngest captain in men's T20 cricket",
+    "od": "ପୁରୁଷ ଟି-୨୦ କ୍ରିକେଟର ସର୍ବକନିଷ୍ଠ ଅଧିନାୟକ ବୈଭବ ସୂର୍ଯ୍ୟବଂଶୀ"
+   },
+   "what": {
+    "en": "At 15 years and 232 days, Vaibhav Sooryavanshi became the youngest captain in men's T20 history when he led Bihar against Saurashtra in the Syed Mushtaq Ali Trophy at Holkar Stadium, Indore, on 14 November 2026.",
+    "od": "୧୪ ନଭେମ୍ବର ୨୦୨୬ରେ ଇନ୍ଦୋରର ହୋଲକର ଷ୍ଟାଡିୟମରେ ସୈୟଦ ମୁସ୍ତାକ ଅଲି ଟ୍ରଫିରେ ସୌରାଷ୍ଟ୍ର ବିରୋଧରେ ବିହାରର ନେତୃତ୍ୱ ନେଇ ୧୫ ବର୍ଷ ୨୩୨ ଦିନ ବୟସରେ ବୈଭବ ସୂର୍ଯ୍ୟବଂଶୀ ପୁରୁଷ ଟି-୨୦ ଇତିହାସର ସର୍ବକନିଷ୍ଠ ଅଧିନାୟକ ହେଲେ ।"
+   },
+   "why": {
+    "en": "Records and 'youngest' facts are frequently asked.",
+    "od": "ରେକର୍ଡ ଓ 'ସର୍ବକନିଷ୍ଠ' ତଥ୍ୟ ବାରମ୍ବାର ପଚରାଯାଏ ।"
+   },
+   "facts": [
+    {
+     "en": "Age: 15 years 232 days; team: Bihar",
+     "od": "ବୟସ: ୧୫ ବର୍ଷ ୨୩୨ ଦିନ; ଦଳ: ବିହାର"
+    },
+    {
+     "en": "Tournament: Syed Mushtaq Ali Trophy (domestic T20)",
+     "od": "ପ୍ରତିଯୋଗିତା: ସୈୟଦ ମୁସ୍ତାକ ଅଲି ଟ୍ରଫି (ଘରୋଇ ଟି-୨୦)"
+    }
+   ],
+   "image": null,
+   "source": {
+    "title": "Outlook India",
+    "url": "https://www.outlookindia.com/sports/cricket/vaibhav-sooryavanshi-youngest-captain-mens-t20-syed-mushtaq-ali-trophy-2026-bihar"
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "Vaibhav Sooryavanshi became the youngest men's T20 captain while leading which team?",
+      "od": "ବୈଭବ ସୂର୍ଯ୍ୟବଂଶୀ କେଉଁ ଦଳର ନେତୃତ୍ୱ ନେଇ ସର୍ବକନିଷ୍ଠ ଟି-୨୦ ଅଧିନାୟକ ହେଲେ ?"
+     },
+     "options": {
+      "en": [
+       "Jharkhand",
+       "Odisha",
+       "Bihar",
+       "India A"
+      ],
+      "od": [
+       "ଝାଡ଼ଖଣ୍ଡ",
+       "ଓଡ଼ିଶା",
+       "ବିହାର",
+       "ଇଣ୍ଡିଆ ଏ"
+      ]
+     },
+     "answer": 2,
+     "why": {
+      "en": "He led Bihar against Saurashtra.",
+      "od": "ସେ ସୌରାଷ୍ଟ୍ର ବିରୋଧରେ ବିହାରର ନେତୃତ୍ୱ ନେଲେ ।"
+     }
+    }
+   ]
+  }
+ ]
+}

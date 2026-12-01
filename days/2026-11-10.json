@@ -1,0 +1,303 @@
+{
+ "day": "2026-11-10",
+ "items": [
+  {
+   "scope": "odisha",
+   "category": "Recruitment",
+   "headline": {
+    "en": "Odisha removes the limit on attempts in the state civil services exam",
+    "od": "ଓଡ଼ିଶା ସିଭିଲ ସର୍ଭିସେସ ପରୀକ୍ଷାରେ ଚେଷ୍ଟା ସୀମା ହଟିଲା"
+   },
+   "what": {
+    "en": "On 9 November 2026 the Odisha Cabinet, chaired by Chief Minister Mohan Charan Majhi, approved an amendment to the Odisha Civil Services (Combined Competitive Recruitment Examination) Rules, 1991. Candidates can now sit the OPSC civil services exam any number of times, within the age limit.",
+    "od": "୯ ନଭେମ୍ବର ୨୦୨୬ରେ ମୁଖ୍ୟମନ୍ତ୍ରୀ ମୋହନ ଚରଣ ମାଝୀଙ୍କ ଅଧ୍ୟକ୍ଷତାରେ ଓଡ଼ିଶା କ୍ୟାବିନେଟ ଓଡ଼ିଶା ସିଭିଲ ସର୍ଭିସେସ (କମ୍ବାଇଣ୍ଡ କମ୍ପିଟିଟିଭ ରିକ୍ରୁଟମେଣ୍ଟ ଏକଜାମିନେସନ) ନିୟମାବଳୀ, ୧୯୯୧ର ସଂଶୋଧନକୁ ମଞ୍ଜୁରି ଦେଲା । ଏବେ ପ୍ରାର୍ଥୀମାନେ ବୟସ ସୀମା ଭିତରେ ଯେତେଥର ଇଚ୍ଛା ଓପିଏସସି ସିଭିଲ ସର୍ଭିସେସ ପରୀକ୍ଷା ଦେଇପାରିବେ ।"
+   },
+   "why": {
+    "en": "Directly affects every OCS aspirant; exams ask which rules were amended and when.",
+    "od": "ପ୍ରତ୍ୟେକ ଓସିଏସ ପ୍ରାର୍ଥୀଙ୍କ ପାଇଁ ସିଧାସଳଖ ଦରକାରୀ; କେଉଁ ନିୟମ କେବେ ସଂଶୋଧିତ ହେଲା ପଚରାଯାଏ ।"
+   },
+   "facts": [
+    {
+     "en": "Rules amended: Odisha Civil Services (CCRE) Rules, 1991",
+     "od": "ସଂଶୋଧିତ ନିୟମ: ଓଡ଼ିଶା ସିଭିଲ ସର୍ଭିସେସ (ସିସିଆରଇ) ନିୟମାବଳୀ, ୧୯୯୧"
+    },
+    {
+     "en": "Proposal of the General Administration and Public Grievance (GA&PG) Department",
+     "od": "ସାଧାରଣ ପ୍ରଶାସନ ଓ ଲୋକ ଅଭିଯୋଗ ବିଭାଗର ପ୍ରସ୍ତାବ"
+    },
+    {
+     "en": "Cabinet meeting of 9 November 2026 approved 13 proposals",
+     "od": "୯ ନଭେମ୍ବର ୨୦୨୬ର କ୍ୟାବିନେଟ ବୈଠକରେ ୧୩ଟି ପ୍ରସ୍ତାବ ମଞ୍ଜୁର"
+    }
+   ],
+   "source": {
+    "title": "Chief Minister's Office, Odisha",
+    "url": "https://cm.odisha.gov.in/en/latest-news/odisha-cabinet-approves-development-oriented-proposals-focus-good-governance-employment"
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "In November 2026, the Odisha Cabinet amended the Odisha Civil Services (Combined Competitive Recruitment Examination) Rules of which year?",
+      "od": "ନଭେମ୍ବର ୨୦୨୬ରେ ଓଡ଼ିଶା କ୍ୟାବିନେଟ କେଉଁ ବର୍ଷର ଓଡ଼ିଶା ସିଭିଲ ସର୍ଭିସେସ (ସିସିଆରଇ) ନିୟମାବଳୀ ସଂଶୋଧନ କଲା ?"
+     },
+     "options": {
+      "en": [
+       "1981",
+       "1991",
+       "2001",
+       "2011"
+      ],
+      "od": [
+       "୧୯୮୧",
+       "୧୯୯୧",
+       "୨୦୦୧",
+       "୨୦୧୧"
+      ]
+     },
+     "answer": 1,
+     "why": {
+      "en": "The amended rules are the Odisha Civil Services (CCRE) Rules, 1991.",
+      "od": "ସଂଶୋଧିତ ନିୟମ ହେଉଛି ଓଡ଼ିଶା ସିଭିଲ ସର୍ଭିସେସ (ସିସିଆରଇ) ନିୟମାବଳୀ, ୧୯୯୧ ।"
+     }
+    },
+    {
+     "q": {
+      "en": "What did the November 2026 amendment change for OPSC civil services candidates?",
+      "od": "ନଭେମ୍ବର ୨୦୨୬ ସଂଶୋଧନ ଓପିଏସସି ସିଭିଲ ସର୍ଭିସେସ ପ୍ରାର୍ଥୀଙ୍କ ପାଇଁ କଣ ବଦଳାଇଲା ?"
+     },
+     "options": {
+      "en": [
+       "Raised the upper age limit by 5 years",
+       "Removed the limit on the number of attempts",
+       "Made the exam online only",
+       "Added an Odia language paper"
+      ],
+      "od": [
+       "ଉପର ବୟସ ସୀମା ୫ ବର୍ଷ ବଢ଼ିଲା",
+       "ଚେଷ୍ଟା ସଂଖ୍ୟାର ସୀମା ହଟିଲା",
+       "ପରୀକ୍ଷା କେବଳ ଅନଲାଇନ ହେଲା",
+       "ଓଡ଼ିଆ ଭାଷା ପେପର ଯୋଡ଼ାଗଲା"
+      ]
+     },
+     "answer": 1,
+     "why": {
+      "en": "Candidates may now take the exam any number of times within the age limit.",
+      "od": "ପ୍ରାର୍ଥୀମାନେ ବୟସ ସୀମା ଭିତରେ ଯେତେଥର ଇଚ୍ଛା ପରୀକ୍ଷା ଦେଇପାରିବେ ।"
+     }
+    }
+   ],
+   "image": null
+  },
+  {
+   "scope": "odisha",
+   "category": "Energy",
+   "headline": {
+    "en": "Cabinet clears Odisha's first large pumped storage project at Ranibahal",
+    "od": "ରାଣୀବହାଲରେ ଓଡ଼ିଶାର ପ୍ରଥମ ବଡ଼ ପମ୍ପଡ ଷ୍ଟୋରେଜ ପ୍ରକଳ୍ପକୁ କ୍ୟାବିନେଟ ମଞ୍ଜୁରି"
+   },
+   "what": {
+    "en": "The Cabinet approved the 600 MW Upper Indravati Pumped Storage Project at Ranibahal in Kalahandi district, costing ₹4,708.64 crore. A pumped storage plant pumps water uphill when power is spare and releases it through turbines when demand is high, working like a large battery for the grid.",
+    "od": "କ୍ୟାବିନେଟ କଳାହାଣ୍ଡି ଜିଲ୍ଲାର ରାଣୀବହାଲରେ ୪,୭୦୮.୬୪ କୋଟି ଟଙ୍କାର ୬୦୦ ମେଗାୱାଟ ଅପର ଇନ୍ଦ୍ରାବତୀ ପମ୍ପଡ ଷ୍ଟୋରେଜ ପ୍ରକଳ୍ପକୁ ମଞ୍ଜୁରି ଦେଲା । ବିଦ୍ୟୁତ ଅଧିକ ଥିଲେ ପାଣିକୁ ଉପରକୁ ପମ୍ପ କରାଯାଏ ଓ ଚାହିଦା ବଢ଼ିଲେ ଟର୍ବାଇନ ଦେଇ ଛଡ଼ାଯାଏ; ଏହା ଗ୍ରୀଡ ପାଇଁ ଏକ ବଡ଼ ବ୍ୟାଟେରୀ ପରି କାମ କରେ ।"
+   },
+   "why": {
+    "en": "Energy projects, their district and capacity are common Odisha GK questions.",
+    "od": "ଶକ୍ତି ପ୍ରକଳ୍ପ, ଜିଲ୍ଲା ଓ କ୍ଷମତା ଓଡ଼ିଶା ଜିକେରେ ବାରମ୍ବାର ପଚରାଯାଏ ।"
+   },
+   "facts": [
+    {
+     "en": "Capacity 600 MW; cost ₹4,708.64 crore",
+     "od": "କ୍ଷମତା ୬୦୦ ମେଗାୱାଟ; ଖର୍ଚ୍ଚ ୪,୭୦୮.୬୪ କୋଟି ଟଙ୍କା"
+    },
+    {
+     "en": "Location: Ranibahal, Kalahandi district",
+     "od": "ସ୍ଥାନ: ରାଣୀବହାଲ, କଳାହାଣ୍ଡି ଜିଲ୍ଲା"
+    },
+    {
+     "en": "Odisha's first large-scale pumped storage project",
+     "od": "ଓଡ଼ିଶାର ପ୍ରଥମ ବଡ଼ ଧରଣର ପମ୍ପଡ ଷ୍ଟୋରେଜ ପ୍ରକଳ୍ପ"
+    }
+   ],
+   "source": {
+    "title": "Chief Minister's Office, Odisha",
+    "url": "https://cm.odisha.gov.in/en/latest-news/odisha-cabinet-approves-development-oriented-proposals-focus-good-governance-employment"
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "The Upper Indravati Pumped Storage Project approved in November 2026 is located at",
+      "od": "ନଭେମ୍ବର ୨୦୨୬ରେ ମଞ୍ଜୁରିପ୍ରାପ୍ତ ଅପର ଇନ୍ଦ୍ରାବତୀ ପମ୍ପଡ ଷ୍ଟୋରେଜ ପ୍ରକଳ୍ପ କେଉଁଠାରେ ?"
+     },
+     "options": {
+      "en": [
+       "Ranibahal, Kalahandi",
+       "Mukhiguda, Nabarangpur",
+       "Hirakud, Sambalpur",
+       "Balimela, Malkangiri"
+      ],
+      "od": [
+       "ରାଣୀବହାଲ, କଳାହାଣ୍ଡି",
+       "ମୁଖିଗୁଡ଼ା, ନବରଙ୍ଗପୁର",
+       "ହୀରାକୁଦ, ସମ୍ବଲପୁର",
+       "ବାଲିମେଳା, ମାଲକାନଗିରି"
+      ]
+     },
+     "answer": 0,
+     "why": {
+      "en": "The 600 MW project is at Ranibahal in Kalahandi district.",
+      "od": "୬୦୦ ମେଗାୱାଟ ପ୍ରକଳ୍ପଟି କଳାହାଣ୍ଡି ଜିଲ୍ଲାର ରାଣୀବହାଲରେ ।"
+     }
+    },
+    {
+     "q": {
+      "en": "What is the planned capacity of the Upper Indravati Pumped Storage Project?",
+      "od": "ଅପର ଇନ୍ଦ୍ରାବତୀ ପମ୍ପଡ ଷ୍ଟୋରେଜ ପ୍ରକଳ୍ପର ଯୋଜିତ କ୍ଷମତା କେତେ ?"
+     },
+     "options": {
+      "en": [
+       "300 MW",
+       "450 MW",
+       "600 MW",
+       "1,000 MW"
+      ],
+      "od": [
+       "୩୦୦ ମେଗାୱାଟ",
+       "୪୫୦ ମେଗାୱାଟ",
+       "୬୦୦ ମେଗାୱାଟ",
+       "୧,୦୦୦ ମେଗାୱାଟ"
+      ]
+     },
+     "answer": 2,
+     "why": {
+      "en": "It is a 600 MW project costing ₹4,708.64 crore.",
+      "od": "ଏହା ୪,୭୦୮.୬୪ କୋଟି ଟଙ୍କାର ୬୦୦ ମେଗାୱାଟ ପ୍ରକଳ୍ପ ।"
+     }
+    }
+   ],
+   "image": null
+  },
+  {
+   "scope": "odisha",
+   "category": "Agriculture",
+   "headline": {
+    "en": "Paddy to be bought at ₹3,100 a quintal in the 2026-27 season",
+    "od": "୨୦୨୬-୨୭ ଋତୁରେ କ୍ୱିଣ୍ଟାଲ ପିଛା ୩,୧୦୦ ଟଙ୍କାରେ ଧାନ କିଣାଯିବ"
+   },
+   "what": {
+    "en": "The Cabinet cleared the Food and Paddy Procurement Policy for the Kharif Marketing Season 2026-27. The state will buy about 78 lakh metric tonnes of paddy (about 53 lakh tonnes of rice) from farmers at ₹3,100 per quintal.",
+    "od": "କ୍ୟାବିନେଟ ଖରିଫ ମାର୍କେଟିଂ ସିଜନ ୨୦୨୬-୨୭ ପାଇଁ ଖାଦ୍ୟ ଓ ଧାନ କ୍ରୟ ନୀତିକୁ ମଞ୍ଜୁରି ଦେଲା । ରାଜ୍ୟ ଚାଷୀଙ୍କଠାରୁ କ୍ୱିଣ୍ଟାଲ ପିଛା ୩,୧୦୦ ଟଙ୍କାରେ ପ୍ରାୟ ୭୮ ଲକ୍ଷ ମେଟ୍ରିକ ଟନ ଧାନ (ପ୍ରାୟ ୫୩ ଲକ୍ଷ ଟନ ଚାଉଳ) କିଣିବ ।"
+   },
+   "why": {
+    "en": "Procurement price and target are frequently asked in OSSSC and OPSC papers.",
+    "od": "କ୍ରୟ ମୂଲ୍ୟ ଓ ଲକ୍ଷ୍ୟ ଓଏସଏସଏସସି ଓ ଓପିଏସସି ପ୍ରଶ୍ନପତ୍ରରେ ପଚରାଯାଏ ।"
+   },
+   "facts": [
+    {
+     "en": "Price: ₹3,100 per quintal of paddy",
+     "od": "ମୂଲ୍ୟ: କ୍ୱିଣ୍ଟାଲ ପିଛା ୩,୧୦୦ ଟଙ୍କା"
+    },
+    {
+     "en": "Target: about 78 LMT paddy, about 53 LMT rice",
+     "od": "ଲକ୍ଷ୍ୟ: ପ୍ରାୟ ୭୮ ଲକ୍ଷ ମେଟ୍ରିକ ଟନ ଧାନ, ପ୍ରାୟ ୫୩ ଲକ୍ଷ ମେଟ୍ରିକ ଟନ ଚାଉଳ"
+    },
+    {
+     "en": "For Kharif Marketing Season (KMS) 2026-27",
+     "od": "ଖରିଫ ମାର୍କେଟିଂ ସିଜନ ୨୦୨୬-୨୭ ପାଇଁ"
+    }
+   ],
+   "source": {
+    "title": "Chief Minister's Office, Odisha",
+    "url": "https://cm.odisha.gov.in/en/latest-news/odisha-cabinet-approves-development-oriented-proposals-focus-good-governance-employment"
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "At what price per quintal will Odisha buy paddy in KMS 2026-27?",
+      "od": "କେଏମଏସ ୨୦୨୬-୨୭ରେ ଓଡ଼ିଶା କ୍ୱିଣ୍ଟାଲ ପିଛା କେତେ ଟଙ୍କାରେ ଧାନ କିଣିବ ?"
+     },
+     "options": {
+      "en": [
+       "₹2,300",
+       "₹2,800",
+       "₹3,100",
+       "₹3,500"
+      ],
+      "od": [
+       "୨,୩୦୦ ଟଙ୍କା",
+       "୨,୮୦୦ ଟଙ୍କା",
+       "୩,୧୦୦ ଟଙ୍କା",
+       "୩,୫୦୦ ଟଙ୍କା"
+      ]
+     },
+     "answer": 2,
+     "why": {
+      "en": "The 2026-27 procurement policy fixes ₹3,100 per quintal.",
+      "od": "୨୦୨୬-୨୭ କ୍ରୟ ନୀତିରେ କ୍ୱିଣ୍ଟାଲ ପିଛା ୩,୧୦୦ ଟଙ୍କା ସ୍ଥିର ହୋଇଛି ।"
+     }
+    }
+   ],
+   "image": null
+  },
+  {
+   "scope": "odisha",
+   "category": "Welfare",
+   "headline": {
+    "en": "Over 5 lakh more people added to the Madhu Babu Pension Yojana",
+    "od": "ମଧୁବାବୁ ପେନସନ ଯୋଜନାରେ ଆଉ ୫ ଲକ୍ଷରୁ ଅଧିକ ହିତାଧିକାରୀ"
+   },
+   "what": {
+    "en": "At a state-level function in Baleshwar on 10 November 2026, Chief Minister Mohan Charan Majhi added 5,05,817 new beneficiaries to the Madhu Babu Pension Yojana (MBPY) and launched a Unified Pension Management portal. The new pensioners get their dues from October.",
+    "od": "୧୦ ନଭେମ୍ବର ୨୦୨୬ରେ ବାଲେଶ୍ୱରରେ ରାଜ୍ୟସ୍ତରୀୟ ଉତ୍ସବରେ ମୁଖ୍ୟମନ୍ତ୍ରୀ ମୋହନ ଚରଣ ମାଝୀ ମଧୁବାବୁ ପେନସନ ଯୋଜନାରେ ୫,୦୫,୮୧୭ ନୂଆ ହିତାଧିକାରୀଙ୍କୁ ଯୋଡ଼ିଲେ ଓ ଏକୀକୃତ ପେନସନ ପରିଚାଳନା ପୋର୍ଟାଲ ଆରମ୍ଭ କଲେ । ନୂଆ ପେନସନଭୋଗୀ ଅକ୍ଟୋବରରୁ ପ୍ରାପ୍ୟ ପାଇବେ ।"
+   },
+   "why": {
+    "en": "State welfare schemes, their names and where they were launched are favourite exam questions.",
+    "od": "ରାଜ୍ୟ କଲ୍ୟାଣ ଯୋଜନାର ନାମ ଓ କେଉଁଠି ଆରମ୍ଭ ହେଲା ତାହା ପରୀକ୍ଷାରେ ପଚରାଯାଏ ।"
+   },
+   "facts": [
+    {
+     "en": "New beneficiaries: 5,05,817",
+     "od": "ନୂଆ ହିତାଧିକାରୀ: ୫,୦୫,୮୧୭"
+    },
+    {
+     "en": "Launched at Baleshwar, 10 November 2026",
+     "od": "ବାଲେଶ୍ୱରରେ ଆରମ୍ଭ, ୧୦ ନଭେମ୍ବର ୨୦୨୬"
+    },
+    {
+     "en": "Scheme covers the elderly, people with disabilities and destitute persons",
+     "od": "ଯୋଜନା ବୃଦ୍ଧ, ଦିବ୍ୟାଙ୍ଗ ଓ ନିରାଶ୍ରୟଙ୍କ ପାଇଁ"
+    }
+   ],
+   "source": {
+    "title": "Chief Minister's Office, Odisha",
+    "url": "https://cm.odisha.gov.in/en/latest-news/historic-initiative-under-madhubabu-pension-yojana-quota-system-abolished-regular"
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "Where did the Odisha CM announce the addition of over 5 lakh beneficiaries to the Madhu Babu Pension Yojana in November 2026?",
+      "od": "ନଭେମ୍ବର ୨୦୨୬ରେ ମଧୁବାବୁ ପେନସନ ଯୋଜନାରେ ୫ ଲକ୍ଷରୁ ଅଧିକ ହିତାଧିକାରୀ ଯୋଡ଼ିବା ଘୋଷଣା କେଉଁଠି ହେଲା ?"
+     },
+     "options": {
+      "en": [
+       "Bhubaneswar",
+       "Cuttack",
+       "Baleshwar",
+       "Sambalpur"
+      ],
+      "od": [
+       "ଭୁବନେଶ୍ୱର",
+       "କଟକ",
+       "ବାଲେଶ୍ୱର",
+       "ସମ୍ବଲପୁର"
+      ]
+     },
+     "answer": 2,
+     "why": {
+      "en": "The state-level function was held in Baleshwar.",
+      "od": "ରାଜ୍ୟସ୍ତରୀୟ ଉତ୍ସବ ବାଲେଶ୍ୱରରେ ହୋଇଥିଲା ।"
+     }
+    }
+   ],
+   "image": null
+  }
+ ]
+}

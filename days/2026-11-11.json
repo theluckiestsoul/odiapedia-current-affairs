@@ -1,0 +1,171 @@
+{
+ "day": "2026-11-11",
+ "items": [
+  {
+   "scope": "odisha",
+   "category": "Education",
+   "headline": {
+    "en": "Free Wi-Fi for 601 colleges under the Odisha Shikshanet scheme",
+    "od": "ଓଡ଼ିଶା ଶିକ୍ଷାନେଟ ଯୋଜନାରେ ୬୦୧ କଲେଜରେ ମାଗଣା ୱାଇ-ଫାଇ"
+   },
+   "what": {
+    "en": "The Odisha Cabinet chaired by Chief Minister Mohan Charan Majhi approved Odisha Shikshanet, a ₹393.62 crore scheme to give free Wi-Fi and up to 1 GB of data a day to students in 601 government and aided colleges.",
+    "od": "ମୁଖ୍ୟମନ୍ତ୍ରୀ ମୋହନ ଚରଣ ମାଝୀଙ୍କ ଅଧ୍ୟକ୍ଷତାରେ ଓଡ଼ିଶା କ୍ୟାବିନେଟ ଓଡ଼ିଶା ଶିକ୍ଷାନେଟ ଯୋଜନାକୁ ମଞ୍ଜୁରି ଦେଲା । ୩୯୩.୬୨ କୋଟି ଟଙ୍କାର ଏହି ଯୋଜନାରେ ୬୦୧ ସରକାରୀ ଓ ସାହାଯ୍ୟପ୍ରାପ୍ତ କଲେଜର ଛାତ୍ରଛାତ୍ରୀ ମାଗଣା ୱାଇ-ଫାଇ ଓ ଦିନକୁ ୧ ଜିବି ପର୍ଯ୍ୟନ୍ତ ଡାଟା ପାଇବେ ।"
+   },
+   "why": {
+    "en": "Numbers like colleges covered, cost and data limit are typical one-liner questions.",
+    "od": "କଲେଜ ସଂଖ୍ୟା, ଖର୍ଚ୍ଚ ଓ ଡାଟା ସୀମା ଭଳି ସଂଖ୍ୟା ପ୍ରଶ୍ନରେ ଆସେ ।"
+   },
+   "facts": [
+    {
+     "en": "601 government and aided colleges; ₹393.62 crore",
+     "od": "୬୦୧ ସରକାରୀ ଓ ସାହାଯ୍ୟପ୍ରାପ୍ତ କଲେଜ; ୩୯୩.୬୨ କୋଟି ଟଙ୍କା"
+    },
+    {
+     "en": "Up to 1 GB free data per student per day",
+     "od": "ଛାତ୍ର ପିଛା ଦିନକୁ ୧ ଜିବି ପର୍ଯ୍ୟନ୍ତ ମାଗଣା ଡାଟା"
+    }
+   ],
+   "image": null,
+   "source": {
+    "title": "Chief Minister's Office, Odisha",
+    "url": "https://cm.odisha.gov.in/en/latest-news/odisha-cabinet-approves-development-oriented-proposals-focus-good-governance-employment"
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "How many colleges will get free Wi-Fi under the Odisha Shikshanet scheme?",
+      "od": "ଓଡ଼ିଶା ଶିକ୍ଷାନେଟ ଯୋଜନାରେ କେତେ କଲେଜ ମାଗଣା ୱାଇ-ଫାଇ ପାଇବ ?"
+     },
+     "options": {
+      "en": [
+       "130",
+       "401",
+       "601",
+       "1,001"
+      ],
+      "od": [
+       "୧୩୦",
+       "୪୦୧",
+       "୬୦୧",
+       "୧,୦୦୧"
+      ]
+     },
+     "answer": 2,
+     "why": {
+      "en": "601 government and aided colleges are covered.",
+      "od": "୬୦୧ ସରକାରୀ ଓ ସାହାଯ୍ୟପ୍ରାପ୍ତ କଲେଜ ଅନ୍ତର୍ଭୁକ୍ତ ।"
+     }
+    },
+    {
+     "q": {
+      "en": "How much free data per day can a student use under the scheme?",
+      "od": "ଏହି ଯୋଜନାରେ ଛାତ୍ରଛାତ୍ରୀ ଦିନକୁ କେତେ ମାଗଣା ଡାଟା ପାଇବେ ?"
+     },
+     "options": {
+      "en": [
+       "500 MB",
+       "1 GB",
+       "2 GB",
+       "Unlimited"
+      ],
+      "od": [
+       "୫୦୦ ଏମବି",
+       "୧ ଜିବି",
+       "୨ ଜିବି",
+       "ଅସୀମିତ"
+      ]
+     },
+     "answer": 1,
+     "why": {
+      "en": "Each student can get up to 1 GB a day.",
+      "od": "ପ୍ରତ୍ୟେକ ଛାତ୍ର ଦିନକୁ ୧ ଜିବି ପର୍ଯ୍ୟନ୍ତ ପାଇବେ ।"
+     }
+    }
+   ]
+  },
+  {
+   "scope": "odisha",
+   "category": "Defence",
+   "headline": {
+    "en": "3,358 trainees pass out from INS Chilka",
+    "od": "ଆଇଏନଏସ ଚିଲିକାରୁ ୩,୩୫୮ ପ୍ରଶିକ୍ଷାର୍ଥୀ ପାସ ଆଉଟ"
+   },
+   "what": {
+    "en": "On 13 November 2026 INS Chilka held the passing out parade of Batch 02/26: 3,358 trainees completed ab initio training, including 2,756 Navy Agniveers (142 of them women) and 316 Indian Coast Guard Naviks. Chief of the Naval Staff Admiral Krishna Swaminathan was the reviewing officer.",
+    "od": "୧୩ ନଭେମ୍ବର ୨୦୨୬ରେ ଆଇଏନଏସ ଚିଲିକାରେ ବ୍ୟାଚ ୦୨/୨୬ର ପାସିଂ ଆଉଟ ପ୍ୟାରେଡ ହେଲା: ୩,୩୫୮ ପ୍ରଶିକ୍ଷାର୍ଥୀ ପ୍ରାରମ୍ଭିକ ତାଲିମ ଶେଷ କଲେ, ଯେଉଁଥିରେ ୨,୭୫୬ ନୌସେନା ଅଗ୍ନିବୀର (ସେଥିରୁ ୧୪୨ ମହିଳା) ଓ ୩୧୬ ଭାରତୀୟ ତଟରକ୍ଷୀ ନାବିକ ଅଛନ୍ତି । ନୌସେନା ମୁଖ୍ୟ ଆଡମିରାଲ କୃଷ୍ଣ ସ୍ୱାମୀନାଥନ ସମୀକ୍ଷା ଅଧିକାରୀ ଥିଲେ ।"
+   },
+   "why": {
+    "en": "Defence establishments in Odisha (INS Chilka, Chandipur) come up in GK and defence exams.",
+    "od": "ଓଡ଼ିଶାର ପ୍ରତିରକ୍ଷା ପ୍ରତିଷ୍ଠାନ (ଆଇଏନଏସ ଚିଲିକା, ଚାନ୍ଦିପୁର) ଜିକେରେ ଆସେ ।"
+   },
+   "facts": [
+    {
+     "en": "INS Chilka is the Navy's sailor training establishment on Chilika lake",
+     "od": "ଆଇଏନଏସ ଚିଲିକା ଚିଲିକା ହ୍ରଦ କୂଳରେ ନୌସେନାର ନାବିକ ତାଲିମ କେନ୍ଦ୍ର"
+    },
+    {
+     "en": "Batch 02/26: 3,358 trainees = 2,756 Agniveers (142 women) + 316 Coast Guard Naviks",
+     "od": "ବ୍ୟାଚ ୦୨/୨୬: ୩,୩୫୮ = ୨,୭୫୬ ଅଗ୍ନିବୀର (୧୪୨ ମହିଳା) + ୩୧୬ ତଟରକ୍ଷୀ ନାବିକ"
+    }
+   ],
+   "image": null,
+   "source": {
+    "title": "PIB, Ministry of Defence",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2336100"
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "Who was the reviewing officer at the November 2026 passing out parade at INS Chilka?",
+      "od": "ନଭେମ୍ବର ୨୦୨୬ରେ ଆଇଏନଏସ ଚିଲିକା ପାସିଂ ଆଉଟ ପ୍ୟାରେଡର ସମୀକ୍ଷା ଅଧିକାରୀ କିଏ ଥିଲେ ?"
+     },
+     "options": {
+      "en": [
+       "Admiral Krishna Swaminathan",
+       "Defence Minister",
+       "President of India",
+       "Chief of Defence Staff"
+      ],
+      "od": [
+       "ଆଡମିରାଲ କୃଷ୍ଣ ସ୍ୱାମୀନାଥନ",
+       "ପ୍ରତିରକ୍ଷା ମନ୍ତ୍ରୀ",
+       "ରାଷ୍ଟ୍ରପତି",
+       "ଚିଫ ଅଫ ଡିଫେନ୍ସ ଷ୍ଟାଫ"
+      ]
+     },
+     "answer": 0,
+     "why": {
+      "en": "The Chief of the Naval Staff, Admiral Krishna Swaminathan.",
+      "od": "ନୌସେନା ମୁଖ୍ୟ ଆଡମିରାଲ କୃଷ୍ଣ ସ୍ୱାମୀନାଥନ ।"
+     }
+    },
+    {
+     "q": {
+      "en": "How many women Agniveers passed out from INS Chilka in Batch 02/26?",
+      "od": "ବ୍ୟାଚ ୦୨/୨୬ରେ ଆଇଏନଏସ ଚିଲିକାରୁ କେତେ ମହିଳା ଅଗ୍ନିବୀର ପାସ ଆଉଟ କଲେ ?"
+     },
+     "options": {
+      "en": [
+       "116",
+       "142",
+       "316",
+       "2,756"
+      ],
+      "od": [
+       "୧୧୬",
+       "୧୪୨",
+       "୩୧୬",
+       "୨,୭୫୬"
+      ]
+     },
+     "answer": 1,
+     "why": {
+      "en": "142 of the 2,756 Agniveers were women.",
+      "od": "୨,୭୫୬ ଅଗ୍ନିବୀରଙ୍କ ମଧ୍ୟରୁ ୧୪୨ ମହିଳା ।"
+     }
+    }
+   ]
+  }
+ ]
+}
