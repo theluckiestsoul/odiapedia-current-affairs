@@ -27,10 +27,14 @@ odiapedia.com/district/<district>/locality/<slug>, with a report-a-mistake butto
 uploads that the team reviews. Rules:
 
 - Only real, sourced material. Every fact comes from a source listed in `sources`: at least three, from at least
-  two different sites. Prefer official sources (district websites on odisha.gov.in, Odisha Tourism, Incredible
-  India, ASI, the Odisha Review and Odisha Reference Annual on magazines.odisha.gov.in, gazetteers), then
-  original news reports, then Wikipedia. Never coaching or exam-prep sites. Where sources disagree (a height, a
-  date), say so.
+  two different sites. Use official sources (district websites on odisha.gov.in, Odisha Tourism, Incredible
+  India, ASI, the Odisha Review and Odisha Reference Annual on magazines.odisha.gov.in, government departments,
+  Lok Sabha/Assembly records, gazetteers) and original news reports (OrissaPOST, Sambad English, OdishaBytes,
+  OdishaTV, The Hindu, New Indian Express, Down To Earth, Mongabay, PTI), plus research papers. Search widely:
+  there is usually much more than the first page of results.
+- Wikipedia is not a source. Use it only to find leads, then cite the original it points to; a fact that only
+  Wikipedia (or a Wikipedia mirror) states is left out. Never coaching or exam-prep sites, and avoid travel
+  listicles and aggregators. Where sources disagree (a height, a date), say so.
 - No invented details: no timings, prices, distances or "best time to visit" unless a source gives them.
 - At least two sections and 1,200 characters of text; a place that does not have that much real material is
   marked `thin`, not padded.
