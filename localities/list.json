@@ -1,0 +1,1620 @@
+[
+ {
+  "district": "khordha",
+  "slug": "ekamra-kanan",
+  "name": "Ekamra Kanan",
+  "nameOd": "ଏକାମ୍ର କାନନ",
+  "kind": "Botanical garden and park",
+  "status": "published",
+  "source": "team",
+  "rev": "2026-12-01",
+  "town": "bhubaneswar",
+  "lat": 20.304,
+  "lon": 85.8036
+ },
+ {
+  "district": "khordha",
+  "slug": "saheed-nagar",
+  "name": "Saheed Nagar",
+  "nameOd": "ଶହୀଦ ନଗର",
+  "kind": "Neighbourhood and market area",
+  "status": "published",
+  "source": "team",
+  "rev": "2026-12-01",
+  "town": "bhubaneswar",
+  "lat": 20.289,
+  "lon": 85.845
+ },
+ {
+  "district": "koraput",
+  "slug": "duduma-waterfall",
+  "name": "Duduma Waterfall",
+  "nameOd": "ଡୁଡୁମା ଜଳପ୍ରପାତ",
+  "kind": "Waterfall",
+  "status": "published",
+  "source": "team",
+  "rev": "2026-12-01",
+  "lat": 18.5185,
+  "lon": 82.4536
+ },
+ {
+  "district": "mayurbhanj",
+  "slug": "barehipani-waterfall",
+  "name": "Barehipani Waterfall",
+  "nameOd": "ବରେହିପାଣି ଜଳପ୍ରପାତ",
+  "kind": "Waterfall",
+  "status": "published",
+  "source": "team",
+  "rev": "2026-12-01",
+  "lat": 21.9328,
+  "lon": 86.3801
+ },
+ {
+  "district": "puri",
+  "slug": "bada-danda",
+  "name": "Bada Danda (Grand Road)",
+  "nameOd": "ବଡ଼ଦାଣ୍ଡ",
+  "kind": "Road and pilgrimage route",
+  "status": "published",
+  "source": "team",
+  "rev": "2026-12-01",
+  "town": "puri"
+ },
+ {
+  "district": "puri",
+  "slug": "swargadwara",
+  "name": "Swargadwara",
+  "nameOd": "ସ୍ୱର୍ଗଦ୍ୱାର",
+  "kind": "Cremation ground and beach locality",
+  "status": "published",
+  "source": "team",
+  "rev": "2026-12-01",
+  "town": "puri",
+  "lat": 19.7945,
+  "lon": 85.8178
+ },
+ {
+  "district": "sundargarh",
+  "slug": "khandadhar-waterfall",
+  "name": "Khandadhar Waterfall",
+  "nameOd": "ଖଣ୍ଡାଧାର ଜଳପ୍ରପାତ",
+  "kind": "Waterfall",
+  "status": "published",
+  "source": "team",
+  "rev": "2026-12-01",
+  "lat": 21.7613,
+  "lon": 85.1172
+ },
+ {
+  "district": "khordha",
+  "slug": "golabai",
+  "name": "Golabai",
+  "status": "candidate",
+  "nameOd": "ଗୋଳବାଇ",
+  "kind": "Archaeological site",
+  "lat": 20.0225,
+  "lon": 85.55,
+  "source": "wikidata",
+  "sourceRef": "Q5578345"
+ },
+ {
+  "district": "sambalpur",
+  "slug": "jrd-tata-jubilee-park",
+  "name": "JRD Tata Jubilee Park",
+  "status": "candidate",
+  "kind": "Park",
+  "lat": 21.8017,
+  "lon": 83.8639,
+  "source": "wikidata",
+  "sourceRef": "Q52985396"
+ },
+ {
+  "district": "khordha",
+  "slug": "chandaka-elephant-sanctuary",
+  "name": "Chandaka Elephant Sanctuary",
+  "status": "candidate",
+  "nameOd": "ଚନ୍ଦକା ହାତୀ ଅଭୟାରଣ୍ୟ",
+  "kind": "Protected area",
+  "lat": 20.3667,
+  "lon": 85.7667,
+  "source": "wikidata",
+  "sourceRef": "Q5070917"
+ },
+ {
+  "district": "bargarh",
+  "slug": "gandhamardhan-hills",
+  "name": "Gandhamardhan hills",
+  "status": "candidate",
+  "nameOd": "ଗନ୍ଧମାର୍ଦନ",
+  "kind": "Mountain",
+  "lat": 20.8739,
+  "lon": 82.8428,
+  "source": "wikidata",
+  "sourceRef": "Q5520650"
+ },
+ {
+  "district": "dhenkanal",
+  "slug": "kapilasa-wildlife-sanctuary",
+  "name": "Kapilasa Wildlife Sanctuary",
+  "status": "candidate",
+  "kind": "Protected area",
+  "lat": 20.7074,
+  "lon": 85.8017,
+  "source": "wikidata",
+  "sourceRef": "Q28174315"
+ },
+ {
+  "district": "jharsuguda",
+  "slug": "vikramkhol",
+  "name": "Vikramkhol",
+  "status": "candidate",
+  "nameOd": "ବିକ୍ରମଖୋଲ",
+  "kind": "Archaeological site",
+  "lat": 21.85,
+  "lon": 83.8,
+  "source": "wikidata",
+  "sourceRef": "Q19899151"
+ },
+ {
+  "district": "puri",
+  "slug": "chilika-lake",
+  "name": "Chilika Lake",
+  "status": "rejected",
+  "nameOd": "ଚିଲିକା ହ୍ରଦ",
+  "kind": "Lagoon",
+  "lat": 19.7167,
+  "lon": 85.3167,
+  "note": "Covered by /travel/chilika-lake-travel-guide",
+  "source": "wikidata",
+  "sourceRef": "Q2047322"
+ },
+ {
+  "district": "puri",
+  "slug": "golden-beach-puri",
+  "name": "Golden Beach, Puri",
+  "status": "candidate",
+  "nameOd": "ପୁରୀ ବେଳାଭୂମି",
+  "kind": "Beach",
+  "lat": 19.7949,
+  "lon": 85.825,
+  "source": "wikidata",
+  "sourceRef": "Q7261228"
+ },
+ {
+  "district": "khordha",
+  "slug": "kanjia-lake",
+  "name": "Kanjia lake",
+  "status": "candidate",
+  "nameOd": "କାଞ୍ଜିଆ ହ୍ରଦ , ଓଡିଶା",
+  "kind": "Lake",
+  "lat": 20.4013,
+  "lon": 85.8197,
+  "source": "wikidata",
+  "sourceRef": "Q13430219"
+ },
+ {
+  "district": "sambalpur",
+  "slug": "khalasuni-wildlife-sanctuary",
+  "name": "Khalasuni Wildlife Sanctuary",
+  "status": "candidate",
+  "kind": "Protected area",
+  "lat": 21.3471,
+  "lon": 84.555,
+  "source": "wikidata",
+  "sourceRef": "Q129677593"
+ },
+ {
+  "district": "kendujhar",
+  "slug": "hadgarh-wildlife-sanctuary",
+  "name": "Hadgarh Wildlife Sanctuary",
+  "status": "candidate",
+  "kind": "Protected area",
+  "lat": 21.2934,
+  "lon": 86.2689,
+  "source": "wikidata",
+  "sourceRef": "Q18125400"
+ },
+ {
+  "district": "puri",
+  "slug": "udayagiri",
+  "name": "Udayagiri",
+  "status": "rejected",
+  "nameOd": "ଉଦୟଗିରି, ଓଡିଶା",
+  "kind": "Archaeological site",
+  "lat": 20.6416,
+  "lon": 86.2692,
+  "note": "Covered by /travel/diamond-triangle-ratnagiri-udayagiri-lalitgiri",
+  "source": "wikidata",
+  "sourceRef": "Q7876995"
+ },
+ {
+  "district": "kandhamal",
+  "slug": "kotgarh-wildlife-sanctuary",
+  "name": "Kotgarh Wildlife Sanctuary",
+  "status": "candidate",
+  "kind": "Protected area",
+  "lat": 19.8768,
+  "lon": 83.7531,
+  "source": "wikidata",
+  "sourceRef": "Q51137829"
+ },
+ {
+  "district": "cuttack",
+  "slug": "kathajodi-river",
+  "name": "Kathajodi River",
+  "status": "candidate",
+  "nameOd": "କାଠଯୋଡ଼ି ନଦୀ",
+  "kind": "Lagoon",
+  "lat": 20.4415,
+  "lon": 85.8878,
+  "source": "wikidata",
+  "sourceRef": "Q6376091"
+ },
+ {
+  "district": "khordha",
+  "slug": "hathigumpha-inscription",
+  "name": "Hathigumpha inscription",
+  "status": "rejected",
+  "nameOd": "ହାତୀଗୁମ୍ଫା ର ଶିଳାଲେଖ",
+  "kind": "Cave",
+  "lat": 20.263,
+  "lon": 85.7856,
+  "note": "Covered by /travel/bhubaneswar",
+  "source": "wikidata",
+  "sourceRef": "Q3151502"
+ },
+ {
+  "district": "mayurbhanj",
+  "slug": "joranda-falls",
+  "name": "Joranda Falls",
+  "status": "candidate",
+  "nameOd": "ଜୋରନ୍ଦା ଜଳପ୍ରପାତ",
+  "kind": "Waterfall",
+  "lat": 21.9372,
+  "lon": 86.4042,
+  "source": "wikidata",
+  "sourceRef": "Q6276257"
+ },
+ {
+  "district": "khordha",
+  "slug": "sisupalgarh",
+  "name": "Sisupalgarh",
+  "status": "candidate",
+  "nameOd": "ଶିଶୁପାଳଗଡ଼",
+  "kind": "Archaeological site",
+  "lat": 20.2266,
+  "lon": 85.8531,
+  "note": "ASI-protected: check odiapedia.com/monuments first and link rather than duplicate",
+  "source": "wikidata",
+  "sourceRef": "Q3485360"
+ },
+ {
+  "district": "balasore",
+  "slug": "kuldiha-wildlife-sanctuary",
+  "name": "Kuldiha Wildlife Sanctuary",
+  "status": "candidate",
+  "nameOd": "କୁଲଡିହା ବନ୍ୟଜନ୍ତୁ ସଂରକ୍ଷଣାଳୟ",
+  "kind": "Protected area",
+  "lat": 21.3333,
+  "lon": 86.5,
+  "source": "wikidata",
+  "sourceRef": "Q15723901"
+ },
+ {
+  "district": "angul",
+  "slug": "rengali-dam",
+  "name": "Rengali Dam",
+  "status": "candidate",
+  "nameOd": "ରେଙ୍ଗାଳୀ ବନ୍ଧ",
+  "kind": "Dam",
+  "lat": 21.2767,
+  "lon": 85.0325,
+  "source": "wikidata",
+  "sourceRef": "Q7313195"
+ },
+ {
+  "district": "jajpur",
+  "slug": "pushpagiri",
+  "name": "Pushpagiri",
+  "status": "candidate",
+  "nameOd": "ପୁଷ୍ପଗିରି ମହାବିହାର",
+  "kind": "Archaeological site",
+  "lat": 20.7227,
+  "lon": 86.1903,
+  "source": "wikidata",
+  "sourceRef": "Q14474090"
+ },
+ {
+  "district": "balasore",
+  "slug": "talasari-beach",
+  "name": "Talasari beach",
+  "status": "candidate",
+  "nameOd": "ତାଳସାରି ବେଳାଭୂମି",
+  "kind": "Beach",
+  "lat": 21.623,
+  "lon": 87.4059,
+  "source": "wikidata",
+  "sourceRef": "Q12070554"
+ },
+ {
+  "district": "puri",
+  "slug": "satkosia-tiger-reserve",
+  "name": "Satkosia Tiger Reserve",
+  "status": "rejected",
+  "nameOd": "ସାତକୋଶିଆ ବାଘ ଅଭୟାରଣ୍ୟ",
+  "kind": "Protected area",
+  "lat": 20.5401,
+  "lon": 84.8316,
+  "note": "Covered by /travel/satkosia",
+  "source": "wikidata",
+  "sourceRef": "Q7426314"
+ },
+ {
+  "district": "khordha",
+  "slug": "odisha-state-museum",
+  "name": "Odisha State Museum",
+  "status": "candidate",
+  "nameOd": "ଓଡ଼ିଶା ରାଜ୍ୟ ସଂଗ୍ରହାଳୟ",
+  "kind": "Museum",
+  "lat": 20.2562,
+  "lon": 85.8415,
+  "source": "wikidata",
+  "sourceRef": "Q7077853"
+ },
+ {
+  "district": "gajapati",
+  "slug": "mahendragiri",
+  "name": "Mahendragiri",
+  "status": "candidate",
+  "nameOd": "ମହେନ୍ଦ୍ରଗିରି",
+  "kind": "Mountain",
+  "lat": 18.9665,
+  "lon": 84.3649,
+  "source": "wikidata",
+  "sourceRef": "Q6733785"
+ },
+ {
+  "district": "khordha",
+  "slug": "bindusagar-lake",
+  "name": "Bindusagar Lake",
+  "status": "candidate",
+  "nameOd": "ବିନ୍ଦୁସାଗର",
+  "kind": "Lake",
+  "lat": 20.2421,
+  "lon": 85.8352,
+  "source": "wikidata",
+  "sourceRef": "Q4914068"
+ },
+ {
+  "district": "puri",
+  "slug": "tribal-museum",
+  "name": "Tribal Museum",
+  "status": "rejected",
+  "kind": "Museum",
+  "lat": 20.2562,
+  "lon": 85.8415,
+  "note": "Covered by same as Tribal Research Institute Museum",
+  "source": "wikidata",
+  "sourceRef": "Q19573128"
+ },
+ {
+  "district": "angul",
+  "slug": "sankarjang",
+  "name": "Sankarjang",
+  "status": "candidate",
+  "kind": "Archaeological site",
+  "lat": 20.8689,
+  "lon": 84.9886,
+  "source": "wikidata",
+  "sourceRef": "Q7418676"
+ },
+ {
+  "district": "sundargarh",
+  "slug": "tribal-museum-rourkela",
+  "name": "Tribal Museum Rourkela",
+  "status": "candidate",
+  "kind": "Museum",
+  "lat": 22.2604,
+  "lon": 84.8536,
+  "source": "wikidata",
+  "sourceRef": "Q139664107"
+ },
+ {
+  "district": "kalahandi",
+  "slug": "phurlijharan",
+  "name": "Phurlijharan",
+  "status": "candidate",
+  "nameOd": "ଫୁରଲିଝରଣ",
+  "kind": "Waterfall",
+  "lat": 19.7815,
+  "lon": 83.1111,
+  "source": "wikidata",
+  "sourceRef": "Q22976458"
+ },
+ {
+  "district": "gajapati",
+  "slug": "lakhari-valley-wildlife-sanctuary",
+  "name": "Lakhari Valley Wildlife Sanctuary",
+  "status": "candidate",
+  "nameOd": "ଲଖାରି ବନ୍ୟଜନ୍ତୁ ସଂରକ୍ଷଣାଳୟ",
+  "kind": "Protected area",
+  "lat": 19.3031,
+  "lon": 84.3239,
+  "source": "wikidata",
+  "sourceRef": "Q15725165"
+ },
+ {
+  "district": "puri",
+  "slug": "chandrabhaga-beach",
+  "name": "Chandrabhaga beach",
+  "status": "candidate",
+  "nameOd": "ଚନ୍ଦ୍ରଭାଗା",
+  "kind": "Beach",
+  "lat": 19.8545,
+  "lon": 86.0746,
+  "source": "wikidata",
+  "sourceRef": "Q24952226"
+ },
+ {
+  "district": "khordha",
+  "slug": "dhauli",
+  "name": "Dhauli",
+  "status": "rejected",
+  "nameOd": "ଧଉଳି",
+  "kind": "Hill",
+  "lat": 20.1833,
+  "lon": 85.8333,
+  "note": "Covered by /travel/bhubaneswar",
+  "source": "wikidata",
+  "sourceRef": "Q3498218"
+ },
+ {
+  "district": "kalahandi",
+  "slug": "karlapat-wildlife-sanctuary",
+  "name": "Karlapat Wildlife Sanctuary",
+  "status": "candidate",
+  "nameOd": "କର୍ଲାପାଟ ଅଭୟାରଣ୍ୟ",
+  "kind": "Protected area",
+  "lat": 19.6867,
+  "lon": 83.0626,
+  "source": "wikidata",
+  "sourceRef": "Q6372473"
+ },
+ {
+  "district": "balasore",
+  "slug": "kala-dam",
+  "name": "Kala Dam",
+  "status": "candidate",
+  "kind": "Dam",
+  "lat": 21.5243,
+  "lon": 86.4567,
+  "source": "wikidata",
+  "sourceRef": "Q107132426"
+ },
+ {
+  "district": "kendujhar",
+  "slug": "sanaghagara-waterfall",
+  "name": "Sanaghagara Waterfall",
+  "status": "candidate",
+  "nameOd": "ସାନଘାଗରା ଜଳପ୍ରପାତ",
+  "kind": "Waterfall",
+  "lat": 21.6328,
+  "lon": 85.5569,
+  "source": "wikidata",
+  "sourceRef": "Q38180"
+ },
+ {
+  "district": "dhenkanal",
+  "slug": "sapua-dam",
+  "name": "Sapua Dam",
+  "status": "candidate",
+  "kind": "Dam",
+  "lat": 20.59,
+  "lon": 85.29,
+  "source": "wikidata",
+  "sourceRef": "Q115803059"
+ },
+ {
+  "district": "koraput",
+  "slug": "deomali",
+  "name": "Deomali",
+  "status": "candidate",
+  "nameOd": "ଦେଓମାଳୀ",
+  "kind": "Mountain",
+  "lat": 18.6756,
+  "lon": 82.9817,
+  "source": "wikidata",
+  "sourceRef": "Q15724311"
+ },
+ {
+  "district": "gajapati",
+  "slug": "devagiri-hill",
+  "name": "Devagiri hill",
+  "status": "candidate",
+  "kind": "Mountain",
+  "lat": 18.8961,
+  "lon": 84.1208,
+  "source": "wikidata",
+  "sourceRef": "Q19891304"
+ },
+ {
+  "district": "puri",
+  "slug": "manikpatna",
+  "name": "Manikpatna",
+  "status": "candidate",
+  "nameOd": "ମାଣିକପାଟଣା",
+  "kind": "Archaeological site",
+  "lat": 20.611,
+  "lon": 86.645,
+  "source": "wikidata",
+  "sourceRef": "Q6749630"
+ },
+ {
+  "district": "puri",
+  "slug": "konark-beach",
+  "name": "Konark Beach",
+  "status": "rejected",
+  "kind": "Beach",
+  "lat": 19.8665,
+  "lon": 86.1142,
+  "note": "Covered by /travel/konark",
+  "source": "wikidata",
+  "sourceRef": "Q6428827"
+ },
+ {
+  "district": "bhadrak",
+  "slug": "abdul-kalam-island",
+  "name": "Abdul Kalam Island",
+  "status": "candidate",
+  "nameOd": "ଅବଦୁଲ କଲାମ ଦ୍ୱୀପପୁଞ୍ଜ",
+  "kind": "Island",
+  "lat": 20.7559,
+  "lon": 87.0832,
+  "source": "wikidata",
+  "sourceRef": "Q2699953"
+ },
+ {
+  "district": "puri",
+  "slug": "balukhand-konark-wildlife-sanctuary",
+  "name": "Balukhand-Konark Wildlife Sanctuary",
+  "status": "candidate",
+  "kind": "Protected area",
+  "lat": 19.8619,
+  "lon": 86.0477,
+  "source": "wikidata",
+  "sourceRef": "Q18110145"
+ },
+ {
+  "district": "bargarh",
+  "slug": "debrigarh-wildlife-sanctuary",
+  "name": "Debrigarh Wildlife Sanctuary",
+  "status": "candidate",
+  "nameOd": "ଦେବ୍ରୀଗଡ଼ ଅଭୟାରଣ୍ୟ",
+  "kind": "Protected area",
+  "lat": 21.5571,
+  "lon": 83.6461,
+  "source": "wikidata",
+  "sourceRef": "Q18111621"
+ },
+ {
+  "district": "nuapada",
+  "slug": "patora-dam",
+  "name": "Patora Dam",
+  "status": "candidate",
+  "nameOd": "ପଟୋରା ଡେମ",
+  "kind": "Dam",
+  "lat": 20.7183,
+  "lon": 82.4622,
+  "source": "wikidata",
+  "sourceRef": "Q16896476"
+ },
+ {
+  "district": "gajapati",
+  "slug": "gandahati-waterfall",
+  "name": "Gandahati Waterfall",
+  "status": "candidate",
+  "kind": "Waterfall",
+  "lat": 18.8893,
+  "lon": 84.2701,
+  "source": "wikidata",
+  "sourceRef": "Q12423476"
+ },
+ {
+  "district": "puri",
+  "slug": "simlipal-national-park",
+  "name": "Simlipal National Park",
+  "status": "rejected",
+  "nameOd": "ଶିମିଳିପାଳ ଜାତୀୟ ଉଦ୍ୟାନ",
+  "kind": "National park",
+  "lat": 21.75,
+  "lon": 86.33,
+  "note": "Covered by /travel/simlipal-national-park",
+  "source": "wikidata",
+  "sourceRef": "Q61529"
+ },
+ {
+  "district": "sundargarh",
+  "slug": "mandira-dam",
+  "name": "Mandira Dam",
+  "status": "candidate",
+  "kind": "Dam",
+  "lat": 22.269,
+  "lon": 84.6562,
+  "source": "wikidata",
+  "sourceRef": "Q6748094"
+ },
+ {
+  "district": "sambalpur",
+  "slug": "veer-surendra-sai-museum-sambalpur",
+  "name": "Veer Surendra Sai Museum, Sambalpur",
+  "status": "candidate",
+  "nameOd": "ବୀର ସୁରେନ୍ଦ୍ର ସାଏ ସଂଗ୍ରହାଳୟ, ସମ୍ବଲପୁର",
+  "kind": "Museum",
+  "lat": 21.4606,
+  "lon": 83.9743,
+  "source": "wikidata",
+  "sourceRef": "Q139458670"
+ },
+ {
+  "district": "angul",
+  "slug": "black-diamond-museum-angul",
+  "name": "Black Diamond Museum, Angul",
+  "status": "candidate",
+  "nameOd": "ବ୍ଲାକ୍ ଡାୟମଣ୍ଡ ମ୍ୟୁଜିୟମ୍ ଏବଂ ଲାଇବ୍ରେରି",
+  "kind": "Museum",
+  "lat": 20.84,
+  "lon": 85.15,
+  "source": "wikidata",
+  "sourceRef": "Q139496208"
+ },
+ {
+  "district": "kendrapara",
+  "slug": "gahirmatha-marine-sanctuary",
+  "name": "Gahirmatha Marine Sanctuary",
+  "status": "candidate",
+  "nameOd": "ଗହୀରମଥା ସାମୁଦ୍ରିକ ଅଭୟାରଣ୍ୟ",
+  "kind": "Protected area",
+  "lat": 20.57,
+  "lon": 86.84,
+  "source": "wikidata",
+  "sourceRef": "Q22031428"
+ },
+ {
+  "district": "puri",
+  "slug": "hirakud-dam",
+  "name": "Hirakud Dam",
+  "status": "rejected",
+  "nameOd": "ହୀରାକୁଦ ବନ୍ଧ",
+  "kind": "Dam",
+  "lat": 21.5308,
+  "lon": 83.8717,
+  "note": "Covered by /travel/hirakud-dam",
+  "source": "wikidata",
+  "sourceRef": "Q1940209"
+ },
+ {
+  "district": "kendujhar",
+  "slug": "badaghagara-waterfall",
+  "name": "Badaghagara Waterfall",
+  "status": "candidate",
+  "nameOd": "ବଡ଼ଘାଗରା ଜଳପ୍ରପାତ",
+  "kind": "Waterfall",
+  "lat": 21.6087,
+  "lon": 85.5557,
+  "source": "wikidata",
+  "sourceRef": "Q37461"
+ },
+ {
+  "district": "mayurbhanj",
+  "slug": "sunei-dam",
+  "name": "Sunei Dam",
+  "status": "candidate",
+  "kind": "Dam",
+  "lat": 21.4408,
+  "lon": 86.4516,
+  "source": "wikidata",
+  "sourceRef": "Q107132503"
+ },
+ {
+  "district": "puri",
+  "slug": "lalitgiri",
+  "name": "Lalitgiri",
+  "status": "rejected",
+  "nameOd": "ଲଳିତଗିରି",
+  "kind": "Archaeological site",
+  "lat": 20.5894,
+  "lon": 86.2506,
+  "note": "Covered by /travel/diamond-triangle-ratnagiri-udayagiri-lalitgiri",
+  "source": "wikidata",
+  "sourceRef": "Q3445538"
+ },
+ {
+  "district": "puri",
+  "slug": "bhitarkanika-national-park",
+  "name": "Bhitarkanika National Park",
+  "status": "rejected",
+  "nameOd": "ଭିତରକନିକା ଜାତୀୟ ଉଦ୍ୟାନ",
+  "kind": "National park",
+  "lat": 20.6625,
+  "lon": 86.9341,
+  "note": "Covered by /travel/bhitarkanika-national-park",
+  "source": "wikidata",
+  "sourceRef": "Q2580141"
+ },
+ {
+  "district": "kalahandi",
+  "slug": "asurgarh",
+  "name": "Asurgarh",
+  "status": "candidate",
+  "nameOd": "ଅସୁରଗଡ଼",
+  "kind": "Archaeological site",
+  "lat": 20.0954,
+  "lon": 83.3443,
+  "source": "wikidata",
+  "sourceRef": "Q4811930"
+ },
+ {
+  "district": "khordha",
+  "slug": "nalbana-bird-sanctuary",
+  "name": "Nalbana Bird Sanctuary",
+  "status": "candidate",
+  "kind": "Protected area",
+  "lat": 19.6942,
+  "lon": 85.3067,
+  "source": "wikidata",
+  "sourceRef": "Q15650265"
+ },
+ {
+  "district": "koraput",
+  "slug": "kolab-dam",
+  "name": "Kolab Dam",
+  "status": "candidate",
+  "kind": "Dam",
+  "lat": 18.7883,
+  "lon": 82.6003,
+  "source": "wikidata",
+  "sourceRef": "Q60774833"
+ },
+ {
+  "district": "nayagarh",
+  "slug": "baisipali-wildlife-sanctuary",
+  "name": "Baisipali Wildlife Sanctuary",
+  "status": "candidate",
+  "kind": "Protected area",
+  "lat": 20.45,
+  "lon": 84.75,
+  "source": "wikidata",
+  "sourceRef": "Q4848700"
+ },
+ {
+  "district": "khordha",
+  "slug": "udayagiri-and-khandagiri-caves",
+  "name": "Udayagiri and Khandagiri Caves",
+  "status": "rejected",
+  "nameOd": "ଉଦୟଗିରି ଓ ଖଣ୍ଡଗିରି ଗୁମ୍ଫା",
+  "kind": "Cave",
+  "lat": 20.2628,
+  "lon": 85.786,
+  "note": "Covered by /travel/bhubaneswar",
+  "source": "wikidata",
+  "sourceRef": "Q3536413"
+ },
+ {
+  "district": "khordha",
+  "slug": "tribal-research-institute-museum",
+  "name": "Tribal Research Institute Museum",
+  "status": "candidate",
+  "nameOd": "ଜନଜାତି ସଂଗ୍ରହାଳୟ",
+  "kind": "Museum",
+  "lat": 20.2562,
+  "lon": 85.8415,
+  "source": "wikidata",
+  "sourceRef": "Q7840311"
+ },
+ {
+  "district": "khordha",
+  "slug": "patia",
+  "name": "Patia",
+  "status": "candidate",
+  "kind": "Locality",
+  "town": "bhubaneswar",
+  "source": "team"
+ },
+ {
+  "district": "khordha",
+  "slug": "chandrasekharpur",
+  "name": "Chandrasekharpur",
+  "status": "candidate",
+  "kind": "Locality",
+  "town": "bhubaneswar",
+  "source": "team"
+ },
+ {
+  "district": "khordha",
+  "slug": "nayapalli",
+  "name": "Nayapalli",
+  "status": "candidate",
+  "kind": "Locality",
+  "town": "bhubaneswar",
+  "source": "team"
+ },
+ {
+  "district": "khordha",
+  "slug": "baramunda",
+  "name": "Baramunda",
+  "status": "candidate",
+  "kind": "Locality",
+  "town": "bhubaneswar",
+  "source": "team"
+ },
+ {
+  "district": "khordha",
+  "slug": "rasulgarh",
+  "name": "Rasulgarh",
+  "status": "candidate",
+  "kind": "Locality",
+  "town": "bhubaneswar",
+  "source": "team"
+ },
+ {
+  "district": "khordha",
+  "slug": "old-town-bhubaneswar",
+  "name": "Old Town Bhubaneswar",
+  "status": "candidate",
+  "kind": "Locality",
+  "town": "bhubaneswar",
+  "source": "team"
+ },
+ {
+  "district": "khordha",
+  "slug": "unit-1-market",
+  "name": "Unit 1 Market",
+  "status": "candidate",
+  "kind": "Locality",
+  "town": "bhubaneswar",
+  "source": "team"
+ },
+ {
+  "district": "khordha",
+  "slug": "master-canteen-square",
+  "name": "Master Canteen Square",
+  "status": "candidate",
+  "kind": "Locality",
+  "town": "bhubaneswar",
+  "source": "team"
+ },
+ {
+  "district": "khordha",
+  "slug": "jaydev-vihar",
+  "name": "Jaydev Vihar",
+  "status": "candidate",
+  "kind": "Locality",
+  "town": "bhubaneswar",
+  "source": "team"
+ },
+ {
+  "district": "khordha",
+  "slug": "kalinga-nagar",
+  "name": "Kalinga Nagar",
+  "status": "candidate",
+  "kind": "Locality",
+  "town": "bhubaneswar",
+  "source": "team"
+ },
+ {
+  "district": "khordha",
+  "slug": "khandagiri-square",
+  "name": "Khandagiri Square",
+  "status": "candidate",
+  "kind": "Locality",
+  "town": "bhubaneswar",
+  "source": "team"
+ },
+ {
+  "district": "khordha",
+  "slug": "acharya-vihar",
+  "name": "Acharya Vihar",
+  "status": "candidate",
+  "kind": "Locality",
+  "town": "bhubaneswar",
+  "source": "team"
+ },
+ {
+  "district": "khordha",
+  "slug": "vani-vihar",
+  "name": "Vani Vihar",
+  "status": "candidate",
+  "kind": "Locality",
+  "town": "bhubaneswar",
+  "source": "team"
+ },
+ {
+  "district": "khordha",
+  "slug": "irc-village",
+  "name": "IRC Village",
+  "status": "candidate",
+  "kind": "Locality",
+  "town": "bhubaneswar",
+  "source": "team"
+ },
+ {
+  "district": "khordha",
+  "slug": "pandav-nagar",
+  "name": "Pandav Nagar",
+  "status": "candidate",
+  "kind": "Locality",
+  "town": "bhubaneswar",
+  "source": "team"
+ },
+ {
+  "district": "khordha",
+  "slug": "satya-nagar",
+  "name": "Satya Nagar",
+  "status": "candidate",
+  "kind": "Locality",
+  "town": "bhubaneswar",
+  "source": "team"
+ },
+ {
+  "district": "khordha",
+  "slug": "kharavela-nagar",
+  "name": "Kharavela Nagar",
+  "status": "candidate",
+  "kind": "Locality",
+  "town": "bhubaneswar",
+  "source": "team"
+ },
+ {
+  "district": "khordha",
+  "slug": "bapuji-nagar",
+  "name": "Bapuji Nagar",
+  "status": "candidate",
+  "kind": "Locality",
+  "town": "bhubaneswar",
+  "source": "team"
+ },
+ {
+  "district": "khordha",
+  "slug": "ashok-nagar",
+  "name": "Ashok Nagar",
+  "status": "candidate",
+  "kind": "Locality",
+  "town": "bhubaneswar",
+  "source": "team"
+ },
+ {
+  "district": "khordha",
+  "slug": "forest-park",
+  "name": "Forest Park",
+  "status": "candidate",
+  "kind": "Locality",
+  "town": "bhubaneswar",
+  "source": "team"
+ },
+ {
+  "district": "khordha",
+  "slug": "laxmisagar",
+  "name": "Laxmisagar",
+  "status": "candidate",
+  "kind": "Locality",
+  "town": "bhubaneswar",
+  "source": "team"
+ },
+ {
+  "district": "khordha",
+  "slug": "palasuni",
+  "name": "Palasuni",
+  "status": "candidate",
+  "kind": "Locality",
+  "town": "bhubaneswar",
+  "source": "team"
+ },
+ {
+  "district": "khordha",
+  "slug": "mancheswar",
+  "name": "Mancheswar",
+  "status": "candidate",
+  "kind": "Locality",
+  "town": "bhubaneswar",
+  "source": "team"
+ },
+ {
+  "district": "khordha",
+  "slug": "infocity",
+  "name": "Infocity",
+  "status": "candidate",
+  "kind": "Locality",
+  "town": "bhubaneswar",
+  "source": "team"
+ },
+ {
+  "district": "khordha",
+  "slug": "ekamra-haat",
+  "name": "Ekamra Haat",
+  "status": "candidate",
+  "kind": "Locality",
+  "town": "bhubaneswar",
+  "source": "team"
+ },
+ {
+  "district": "khordha",
+  "slug": "janpath",
+  "name": "Janpath",
+  "status": "candidate",
+  "kind": "Locality",
+  "town": "bhubaneswar",
+  "source": "team"
+ },
+ {
+  "district": "khordha",
+  "slug": "kalpana-square",
+  "name": "Kalpana Square",
+  "status": "candidate",
+  "kind": "Locality",
+  "town": "bhubaneswar",
+  "source": "team"
+ },
+ {
+  "district": "khordha",
+  "slug": "rajmahal-square",
+  "name": "Rajmahal Square",
+  "status": "candidate",
+  "kind": "Locality",
+  "town": "bhubaneswar",
+  "source": "team"
+ },
+ {
+  "district": "khordha",
+  "slug": "vani-vihar-square",
+  "name": "Vani Vihar Square",
+  "status": "candidate",
+  "kind": "Locality",
+  "town": "bhubaneswar",
+  "source": "team"
+ },
+ {
+  "district": "cuttack",
+  "slug": "chandni-chowk",
+  "name": "Chandni Chowk",
+  "status": "candidate",
+  "kind": "Locality",
+  "town": "cuttack",
+  "source": "team"
+ },
+ {
+  "district": "cuttack",
+  "slug": "buxi-bazaar",
+  "name": "Buxi Bazaar",
+  "status": "candidate",
+  "kind": "Locality",
+  "town": "cuttack",
+  "source": "team"
+ },
+ {
+  "district": "cuttack",
+  "slug": "badambadi",
+  "name": "Badambadi",
+  "status": "candidate",
+  "kind": "Locality",
+  "town": "cuttack",
+  "source": "team"
+ },
+ {
+  "district": "cuttack",
+  "slug": "link-road",
+  "name": "Link Road",
+  "status": "candidate",
+  "kind": "Locality",
+  "town": "cuttack",
+  "source": "team"
+ },
+ {
+  "district": "cuttack",
+  "slug": "mangalabag",
+  "name": "Mangalabag",
+  "status": "candidate",
+  "kind": "Locality",
+  "town": "cuttack",
+  "source": "team"
+ },
+ {
+  "district": "cuttack",
+  "slug": "choudhury-bazaar",
+  "name": "Choudhury Bazaar",
+  "status": "candidate",
+  "kind": "Locality",
+  "town": "cuttack",
+  "source": "team"
+ },
+ {
+  "district": "cuttack",
+  "slug": "tulsipur",
+  "name": "Tulsipur",
+  "status": "candidate",
+  "kind": "Locality",
+  "town": "cuttack",
+  "source": "team"
+ },
+ {
+  "district": "cuttack",
+  "slug": "college-square",
+  "name": "College Square",
+  "status": "candidate",
+  "kind": "Locality",
+  "town": "cuttack",
+  "source": "team"
+ },
+ {
+  "district": "cuttack",
+  "slug": "ranihat",
+  "name": "Ranihat",
+  "status": "candidate",
+  "kind": "Locality",
+  "town": "cuttack",
+  "source": "team"
+ },
+ {
+  "district": "cuttack",
+  "slug": "nayasarak",
+  "name": "Nayasarak",
+  "status": "candidate",
+  "kind": "Locality",
+  "town": "cuttack",
+  "source": "team"
+ },
+ {
+  "district": "cuttack",
+  "slug": "dolamundai",
+  "name": "Dolamundai",
+  "status": "candidate",
+  "kind": "Locality",
+  "town": "cuttack",
+  "source": "team"
+ },
+ {
+  "district": "cuttack",
+  "slug": "jobra",
+  "name": "Jobra",
+  "status": "candidate",
+  "kind": "Locality",
+  "town": "cuttack",
+  "source": "team"
+ },
+ {
+  "district": "cuttack",
+  "slug": "cda-bidanasi",
+  "name": "CDA Bidanasi",
+  "status": "candidate",
+  "kind": "Locality",
+  "town": "cuttack",
+  "source": "team"
+ },
+ {
+  "district": "cuttack",
+  "slug": "markat-nagar",
+  "name": "Markat Nagar",
+  "status": "candidate",
+  "kind": "Locality",
+  "town": "cuttack",
+  "source": "team"
+ },
+ {
+  "district": "cuttack",
+  "slug": "kathajodi-ring-road",
+  "name": "Kathajodi Ring Road",
+  "status": "candidate",
+  "kind": "Locality",
+  "town": "cuttack",
+  "source": "team"
+ },
+ {
+  "district": "sundargarh",
+  "slug": "chhend",
+  "name": "Chhend",
+  "status": "candidate",
+  "kind": "Locality",
+  "source": "team"
+ },
+ {
+  "district": "sundargarh",
+  "slug": "civil-township",
+  "name": "Civil Township",
+  "status": "candidate",
+  "kind": "Locality",
+  "source": "team"
+ },
+ {
+  "district": "sundargarh",
+  "slug": "udit-nagar",
+  "name": "Udit Nagar",
+  "status": "candidate",
+  "kind": "Locality",
+  "source": "team"
+ },
+ {
+  "district": "sundargarh",
+  "slug": "sector-19-rourkela",
+  "name": "Sector 19 Rourkela",
+  "status": "candidate",
+  "kind": "Locality",
+  "source": "team"
+ },
+ {
+  "district": "sundargarh",
+  "slug": "panposh",
+  "name": "Panposh",
+  "status": "candidate",
+  "kind": "Locality",
+  "source": "team"
+ },
+ {
+  "district": "sundargarh",
+  "slug": "koel-nagar",
+  "name": "Koel Nagar",
+  "status": "candidate",
+  "kind": "Locality",
+  "source": "team"
+ },
+ {
+  "district": "sundargarh",
+  "slug": "basanti-colony",
+  "name": "Basanti Colony",
+  "status": "candidate",
+  "kind": "Locality",
+  "source": "team"
+ },
+ {
+  "district": "sundargarh",
+  "slug": "uditnagar-market",
+  "name": "Uditnagar Market",
+  "status": "candidate",
+  "kind": "Locality",
+  "source": "team"
+ },
+ {
+  "district": "sundargarh",
+  "slug": "hanuman-vatika",
+  "name": "Hanuman Vatika",
+  "status": "candidate",
+  "kind": "Locality",
+  "source": "team"
+ },
+ {
+  "district": "sundargarh",
+  "slug": "vedvyas",
+  "name": "Vedvyas",
+  "status": "candidate",
+  "kind": "Locality",
+  "source": "team"
+ },
+ {
+  "district": "ganjam",
+  "slug": "bada-bazar-berhampur",
+  "name": "Bada Bazar Berhampur",
+  "status": "candidate",
+  "kind": "Locality",
+  "town": "brahmapur",
+  "source": "team"
+ },
+ {
+  "district": "ganjam",
+  "slug": "gandhi-nagar-berhampur",
+  "name": "Gandhi Nagar Berhampur",
+  "status": "candidate",
+  "kind": "Locality",
+  "town": "brahmapur",
+  "source": "team"
+ },
+ {
+  "district": "ganjam",
+  "slug": "gosaninuagaon",
+  "name": "Gosaninuagaon",
+  "status": "candidate",
+  "kind": "Locality",
+  "town": "brahmapur",
+  "source": "team"
+ },
+ {
+  "district": "ganjam",
+  "slug": "ankuli",
+  "name": "Ankuli",
+  "status": "candidate",
+  "kind": "Locality",
+  "town": "brahmapur",
+  "source": "team"
+ },
+ {
+  "district": "ganjam",
+  "slug": "lanjipalli",
+  "name": "Lanjipalli",
+  "status": "candidate",
+  "kind": "Locality",
+  "town": "brahmapur",
+  "source": "team"
+ },
+ {
+  "district": "sambalpur",
+  "slug": "budharaja",
+  "name": "Budharaja",
+  "status": "candidate",
+  "kind": "Locality",
+  "town": "sambalpur",
+  "source": "team"
+ },
+ {
+  "district": "sambalpur",
+  "slug": "ainthapali",
+  "name": "Ainthapali",
+  "status": "candidate",
+  "kind": "Locality",
+  "town": "sambalpur",
+  "source": "team"
+ },
+ {
+  "district": "sambalpur",
+  "slug": "modipara",
+  "name": "Modipara",
+  "status": "candidate",
+  "kind": "Locality",
+  "town": "sambalpur",
+  "source": "team"
+ },
+ {
+  "district": "sambalpur",
+  "slug": "golebazar",
+  "name": "Golebazar",
+  "status": "candidate",
+  "kind": "Locality",
+  "town": "sambalpur",
+  "source": "team"
+ },
+ {
+  "district": "puri",
+  "slug": "baliapanda",
+  "name": "Baliapanda",
+  "status": "candidate",
+  "kind": "Locality",
+  "town": "puri",
+  "source": "team"
+ },
+ {
+  "district": "puri",
+  "slug": "penthakata",
+  "name": "Penthakata",
+  "status": "candidate",
+  "kind": "Locality",
+  "town": "puri",
+  "source": "team"
+ },
+ {
+  "district": "puri",
+  "slug": "chakratirtha",
+  "name": "Chakratirtha",
+  "status": "candidate",
+  "kind": "Locality",
+  "town": "puri",
+  "source": "team"
+ },
+ {
+  "district": "puri",
+  "slug": "marine-drive-puri",
+  "name": "Marine Drive Puri",
+  "status": "candidate",
+  "kind": "Locality",
+  "town": "puri",
+  "source": "team"
+ },
+ {
+  "district": "puri",
+  "slug": "grand-road-market-puri",
+  "name": "Grand Road Market Puri",
+  "status": "candidate",
+  "kind": "Locality",
+  "town": "puri",
+  "source": "team"
+ },
+ {
+  "district": "balasore",
+  "slug": "balasore-bazar",
+  "name": "Balasore Bazar",
+  "status": "candidate",
+  "kind": "Locality",
+  "town": "baleshwar",
+  "source": "team"
+ },
+ {
+  "district": "balasore",
+  "slug": "motiganj",
+  "name": "Motiganj",
+  "status": "candidate",
+  "kind": "Locality",
+  "town": "baleshwar",
+  "source": "team"
+ },
+ {
+  "district": "balasore",
+  "slug": "sahadevkhunta",
+  "name": "Sahadevkhunta",
+  "status": "candidate",
+  "kind": "Locality",
+  "town": "baleshwar",
+  "source": "team"
+ },
+ {
+  "district": "ganjam",
+  "slug": "gopalpur-lighthouse",
+  "name": "Gopalpur Lighthouse",
+  "status": "candidate",
+  "kind": "Lighthouse",
+  "source": "team"
+ },
+ {
+  "district": "ganjam",
+  "slug": "taptapani",
+  "name": "Taptapani",
+  "status": "candidate",
+  "kind": "Hot spring",
+  "source": "team"
+ },
+ {
+  "district": "ganjam",
+  "slug": "jaugada",
+  "name": "Jaugada",
+  "status": "candidate",
+  "kind": "Historic site",
+  "source": "team"
+ },
+ {
+  "district": "puri",
+  "slug": "pentakota",
+  "name": "Pentakota",
+  "status": "candidate",
+  "kind": "Fishing village and beach",
+  "source": "team"
+ },
+ {
+  "district": "puri",
+  "slug": "ramachandi-beach",
+  "name": "Ramachandi Beach",
+  "status": "candidate",
+  "kind": "Beach",
+  "source": "team"
+ },
+ {
+  "district": "puri",
+  "slug": "astaranga-beach",
+  "name": "Astaranga Beach",
+  "status": "candidate",
+  "kind": "Beach",
+  "source": "team"
+ },
+ {
+  "district": "balasore",
+  "slug": "chandipur-beach",
+  "name": "Chandipur Beach",
+  "status": "rejected",
+  "kind": "Beach",
+  "source": "team",
+  "note": "Covered by /travel/chandipur"
+ },
+ {
+  "district": "jagatsinghpur",
+  "slug": "paradip-beach",
+  "name": "Paradip Beach",
+  "status": "candidate",
+  "kind": "Beach",
+  "source": "team"
+ },
+ {
+  "district": "kendujhar",
+  "slug": "gonasika",
+  "name": "Gonasika",
+  "status": "candidate",
+  "kind": "Hill and river source",
+  "source": "team"
+ },
+ {
+  "district": "mayurbhanj",
+  "slug": "khiching",
+  "name": "Khiching",
+  "status": "candidate",
+  "kind": "Historic site",
+  "source": "team"
+ },
+ {
+  "district": "koraput",
+  "slug": "gupteswar-cave",
+  "name": "Gupteswar Cave",
+  "status": "candidate",
+  "kind": "Cave",
+  "source": "team"
+ },
+ {
+  "district": "rayagada",
+  "slug": "chitrakonda",
+  "name": "Chitrakonda",
+  "status": "candidate",
+  "kind": "Reservoir",
+  "source": "team"
+ },
+ {
+  "district": "kandhamal",
+  "slug": "belghar",
+  "name": "Belghar",
+  "status": "candidate",
+  "kind": "Plateau",
+  "source": "team"
+ },
+ {
+  "district": "kalahandi",
+  "slug": "rabandhara-waterfall",
+  "name": "Rabandhara Waterfall",
+  "status": "candidate",
+  "kind": "Waterfall",
+  "source": "team"
+ },
+ {
+  "district": "nuapada",
+  "slug": "sunabeda-plateau",
+  "name": "Sunabeda Plateau",
+  "status": "candidate",
+  "kind": "Plateau",
+  "source": "team"
+ },
+ {
+  "district": "balangir",
+  "slug": "harishankar",
+  "name": "Harishankar",
+  "status": "candidate",
+  "kind": "Hill and waterfall",
+  "source": "team"
+ },
+ {
+  "district": "dhenkanal",
+  "slug": "saptasajya",
+  "name": "Saptasajya",
+  "status": "candidate",
+  "kind": "Hill",
+  "source": "team"
+ },
+ {
+  "district": "angul",
+  "slug": "deulajhari",
+  "name": "Deulajhari",
+  "status": "candidate",
+  "kind": "Hot spring",
+  "source": "team"
+ },
+ {
+  "district": "nayagarh",
+  "slug": "kuanria-dam",
+  "name": "Kuanria Dam",
+  "status": "candidate",
+  "kind": "Dam",
+  "source": "team"
+ },
+ {
+  "district": "khordha",
+  "slug": "atri-hot-spring",
+  "name": "Atri Hot Spring",
+  "status": "candidate",
+  "kind": "Hot spring",
+  "source": "team"
+ },
+ {
+  "district": "cuttack",
+  "slug": "naraj-barrage",
+  "name": "Naraj Barrage",
+  "status": "candidate",
+  "kind": "Barrage",
+  "source": "team"
+ },
+ {
+  "district": "koraput",
+  "slug": "sabara-srikhetra",
+  "name": "Sabara Srikhetra",
+  "status": "candidate",
+  "kind": "Temple complex",
+  "source": "team"
+ }
+]

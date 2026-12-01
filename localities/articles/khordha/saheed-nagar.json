@@ -1,0 +1,70 @@
+{
+  "district": "khordha",
+  "slug": "saheed-nagar",
+  "name": "Saheed Nagar",
+  "nameOd": "ଶହୀଦ ନଗର",
+  "kind": "Neighbourhood and market area",
+  "town": "bhubaneswar",
+  "lat": 20.289,
+  "lon": 85.845,
+  "summary": "Saheed Nagar is a neighbourhood and one of the busiest shopping areas of Bhubaneswar, on Janpath between Satya Nagar and Vani Vihar. Named after the martyrs of the freedom struggle, it was planned around 1960 as the city's tenth unit and has turned from a quiet residential colony into a high street.",
+  "sections": [
+    {
+      "heading": "Name and planning",
+      "body": "Saheed Nagar, also written Sahid Nagar, takes its name from those who gave their lives for India's independence; saheed means martyr. When the new capital of Bhubaneswar was laid out in 1950 it was planned in nine units. Saheed Nagar came later as the tenth: it was designed and planned by the Odisha government's General Administration Department around 1960, and most of its plots were sold as private plots. It was meant to be an upscale residential area."
+    },
+    {
+      "heading": "Where it is",
+      "body": "Saheed Nagar begins where Satya Nagar ends and runs north to the national highway at Vani Vihar Chhak, covering at least a square kilometre. Janpath, the city's main road, forms its western edge and the East Coast Railway line its eastern edge, with Vani Vihar railway station on that side. It adjoins Rasulgarh and the Mancheswar industrial area, and the Utkal University campus at Vani Vihar is next to it."
+    },
+    {
+      "heading": "From colony to high street",
+      "body": "Over the decades the residential plots along Janpath turned into shops, showrooms, hotels and offices, and by 2012 newspapers were writing that Saheed Nagar had lost its upmarket residential sheen. Today it is known above all as a high-street shopping area. The original Market Building had shops with flats above them; the old vegetable market was rebuilt as Bhavani Mall, a five-storey centre partly owned by the Bhubaneswar Municipal Corporation, which opened in 2012 with a multiplex cinema. Surya Kiran Market Complex is another shopping centre in the area.\n\nOne of its best-known junctions, Rupali Square, is named after a small restaurant called Rupali that stood where the Pathik hotel is now."
+    },
+    {
+      "heading": "Colleges, offices and Dussehra",
+      "body": "Maharshi College, Ramadevi Women's University and the University Law College are in or next to Saheed Nagar, and the Government High School, Saheed Nagar, an Odia-medium school, was set up in 1968. Many government offices are close by, including income tax, GST, IDCO and IPICOL offices and the office of the Deputy Commissioner of Police, Bhubaneswar.\n\nThe Saheed Nagar Durga Puja Committee began its Ravan Podi, the burning of a Ravana effigy on Dussehra, in the 1980s, and the event draws thousands of people from across the city every year. The lanes near Ramadevi Women's University are known for street food such as rolls, chaat and dahibara aludam."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Planned",
+      "value": "Around 1960, as Bhubaneswar's 10th unit"
+    },
+    {
+      "label": "Main road",
+      "value": "Janpath"
+    },
+    {
+      "label": "Railway",
+      "value": "Vani Vihar station"
+    },
+    {
+      "label": "Neighbours",
+      "value": "Satya Nagar, Rasulgarh, Vani Vihar"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Saheed Nagar",
+      "url": "https://en.wikipedia.org/wiki/Saheed_Nagar",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Saheed Nagar is where Bhubaneswar breathes its stories of sacrifice, celebration, and everyday life (27 July 2025)",
+      "url": "https://odisha.plus/2025/07/saheed-nagar-food-fun-and-everything-else/",
+      "publisher": "OdishaPlus"
+    },
+    {
+      "title": "Bhubaneswar: its name game",
+      "url": "https://sambadenglish.com/bhubaneswar-its-name-game",
+      "publisher": "Sambad English"
+    },
+    {
+      "title": "Government High School, Saheed Nagar",
+      "url": "https://en.wikipedia.org/wiki/Government_High_School,_Saheed_Nagar",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "updated": "2026-12-01"
+}
