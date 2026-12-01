@@ -2,39 +2,41 @@
   "name": "Kala Dam (Kalo Dam)",
   "nameOd": "କାଳୋ ଡ୍ୟାମ",
   "kind": "Dam and reservoir",
-  "lat": 21.5243,
-  "lon": 86.4567,
-  "summary": "Kala Dam, officially the Kalo dam, is an irrigation reservoir on the Kalo river near Kaptipada in Mayurbhanj, built between 1973 and 1982 at the edge of the Similipal hills. It waters farmland in the Budhabalanga basin and is a favourite picnic spot for people from Mayurbhanj and Balasore.",
+  "summary": "Kala Dam, officially the Kalo dam, is a medium irrigation reservoir on the Kalo river near Kaptipada in Mayurbhanj, completed in 1982. It waters farmland in the Budhabalanga basin and is one of the district's favourite picnic spots, especially in winter.",
   "sections": [
     {
       "heading": "The dam",
-      "body": "The Kalo irrigation project was built across the Kalo and Kushabhadra rivers near the village of Khanua in Kaptipada block, about 8 km from Kaptipada. Work began in 1973 (the irrigation division's own records say the project was taken up in 1974) and the dam was opened in 1982. The records also differ on its build: Wikipedia lists a masonry gravity dam 2,458 metres long with five ogee spillways and about 29.7 million cubic metres of storage, while the irrigation division describes an earth dam 2,450 metres long with a live storage of 2,424 hectare-metres. Behind it the Similipal hills rise on the skyline.\n\nThe dam is one of three medium irrigation projects in the area, with the Sunei and Baladiha projects, that are maintained by the Mayurbhanj Irrigation Division at Baripada, set up in 1983 for that purpose."
+      "body": "The Kalo irrigation project was built across the Kalo and Kushabhadra rivers near the village of Khanua in Kaptipada block. The Kalo is a tributary of the Sono in the Budhabalanga basin, and the dam intercepts a catchment of about 153 sq km. The irrigation division's records say the project was taken up in 1974; it was completed in 1982. The dam is a homogeneous earth dam about 2,450 metres long, with a live storage of 2,424 hectare-metres.\n\nIt is one of three medium irrigation projects in the area, with Sunei and Baladiha, that the Mayurbhanj Irrigation Division at Baripada was set up in 1983 to maintain. Its neighbour, the Sunei project across the Sunei river near Salchua village in the same block, irrigates about 6,805 hectares in Mayurbhanj and 2,120 hectares in Balasore district in the kharif season."
     },
     {
       "heading": "What it waters",
-      "body": "The Kalo project lies in the Budhabalanga river basin of north Odisha. The Water Resources Department's basin map puts its culturable command area at about 4,900 hectares, and the division lists 2,400 hectares irrigated in the rabi season. The canal network, which had been damaged, was later modernized with World Bank funding under the Odisha water resources consolidation programme. Villages around the reservoir depend on it for water through the year, and fish from the reservoir are a cheap source of food in the area. The Odisha government keeps a guest house near the dam where visitors can stay. Many people come to the dam for picnics, especially at New Year."
+      "body": "The Water Resources Department's basin map puts the project's culturable command area at about 4,900 hectares, and the division lists 2,400 hectares irrigated in the rabi season. The canal network, which had been damaged, was later modernised with World Bank funding under the Odisha water resources programme."
+    },
+    {
+      "heading": "A picnic spot",
+      "body": "Kala Dam is about 18 km from Udala and about 55 km from Baripada, the nearest railway station. Its calm water and open banks make it a favourite place for family picnics in Mayurbhanj, especially in winter, and visitors come to watch the sunrise and sunset over the reservoir."
     }
   ],
   "facts": [
     {
       "label": "River",
-      "value": "Kalo (with the Kushabhadra)"
+      "value": "Kalo (tributary of the Sono)"
     },
     {
       "label": "Block",
       "value": "Kaptipada, Mayurbhanj"
     },
     {
-      "label": "Built",
-      "value": "1973 to 1982"
+      "label": "Completed",
+      "value": "1982"
     },
     {
-      "label": "Length",
-      "value": "About 2.5 km (2,458 m)"
+      "label": "Dam",
+      "value": "Earth dam, about 2,450 m long"
     },
     {
-      "label": "Storage",
-      "value": "About 29.7 million m³"
+      "label": "Catchment",
+      "value": "About 153 sq km"
     }
   ],
   "sources": [
@@ -49,9 +51,9 @@
       "publisher": "Department of Water Resources, Odisha"
     },
     {
-      "title": "Kala Dam",
-      "url": "https://en.wikipedia.org/wiki/Kala_Dam",
-      "publisher": "Wikipedia"
+      "title": "Kalo Dam, Kala River, Udala, Mayurbhanj",
+      "url": "https://odishatour.in/kalo-dam-udala-mayurbhanj/",
+      "publisher": "Odisha Tour"
     }
   ],
   "district": "mayurbhanj",

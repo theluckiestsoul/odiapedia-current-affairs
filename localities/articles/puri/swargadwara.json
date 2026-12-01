@@ -7,19 +7,19 @@
   "town": "puri",
   "lat": 19.7945,
   "lon": 85.8178,
-  "summary": "Swargadwara, 'the gateway to heaven', is the seaside cremation ground of Puri, about a mile south of the Jagannath Temple. Families travel from across Odisha to cremate their dead here, in the belief that a cremation at Swargadwara frees the soul.",
+  "summary": "Swargadwara, 'the gateway to heaven', is the seaside cremation ground of Puri and the largest in Odisha. Families travel from across the state to cremate their dead here, in the belief that a cremation at Swargadwara frees the soul.",
   "sections": [
     {
       "heading": "The name and the belief",
-      "body": "Swarga means heaven and dwara means gateway, so Swargadwara is the gateway to heaven. Many Hindus believe that a person cremated here goes to heaven and that the soul is liberated, which is why families bring their dead to Puri from far-off districts rather than cremating them at home.\n\nThe ground lies on the shore of the Bay of Bengal, which in Puri's sacred geography is called Mahodadhi, about a mile south of the Jagannath Temple in the southeastern part of the town. The Odisha government's own reference annual lists Swargadwara as Puri's cremation ground alongside the temple and the Mahaprasad as part of the town's Jagannath tradition."
+      "body": "Swarga means heaven and dwara means gateway, so Swargadwara is the gateway to heaven. It is believed that the soul of a person cremated here finds ultimate salvation, a belief closely tied to the Jagannath tradition, which is why families bring their dead to Puri from far-off districts rather than cremating them at home.\n\nThe ground lies on the sea beach of Puri. The Odisha government's own reference annual lists Swargadwara as Puri's cremation ground alongside the temple and the Mahaprasad as part of the town's Jagannath tradition."
     },
     {
       "heading": "Legends linked to the place",
-      "body": "Several legends explain the name. The Kapila Samhita counts Swargadwara among seven sacred places in Puri, as the spot where Brahma came down from heaven to earth with King Indradyumna to consecrate the holy Trinity of Jagannath, Balabhadra and Subhadra. Another tradition says that the place takes its name because Indra travelled to heaven from here.\n\nA third legend ties Swargadwara directly to the temple: the sacred log, the daru, from which the deities are carved is said to have come floating ashore on the beach at this spot."
+      "body": "Several legends explain the name. One says the place is called Swargadwara because Indra travelled to heaven from here, and that the king gave it its name for that reason. Another ties it directly to the temple: the sacred log, the daru, from which the deities are carved is said to have come floating ashore at this spot."
     },
     {
       "heading": "The cremation ground today",
-      "body": "Swargadwara is the largest cremation ground in Odisha. The district administration gave 900 decimals of land to the Puri municipality in 1985 to set up a full-fledged cremation ground, and another 100 decimals in 1988 for expansion, though a market complex was later built on that second plot. In 2016 the state government planned to acquire a further 1.75 acres to enlarge the ground.\n\nThe ground was later redeveloped with ₹5 crore sanctioned by the state government, under the guidance of the Puri Shankaracharya and to a blueprint drawn up by a Hyderabad firm. After the work, Swargadwara had 14 cremation platforms, which the Swargadwar Seva Samiti later divided into 28.\n\nThe number of cremations has risen sharply. Around 2020 the ground handled 40 to 50 cremations a day; on one Monday in December 2025, 136 bodies were brought in within 24 hours, the highest figure recorded at the site. At over 130 cremations a day the ground needs more than 200 quintals of firewood, supplied by the Odisha Forest Development Corporation, and relatives have asked for more platforms and cleaner alternatives to wood."
+      "body": "Swargadwara is the largest cremation ground in Odisha. The district administration gave 900 decimals of land to the Puri municipality in 1985 to set up a full-fledged cremation ground, and another 100 decimals in 1988 for expansion, though a market complex was later built on that second plot. In 2016 the state government planned to acquire a further 1.75 acres to enlarge the ground.\n\nIn 2020 the district collector, Balwant Singh, announced a facelift: renovation and beautification on all four sides of the ground, a single-window facility for cremations, and insurance cover for the workers. The work, with ₹5 crore sanctioned by the state government, was carried out under the guidance of the Puri Shankaracharya and to a blueprint drawn up by a Hyderabad firm. After the work, Swargadwara had 14 cremation platforms, which the Swargadwar Seva Samiti later divided into 28.\n\nThe number of cremations has risen sharply. Around 2020 the ground handled 40 to 50 cremations a day; on one Monday in December 2025, 136 bodies were brought in within 24 hours, the highest figure recorded at the site. At over 130 cremations a day the ground needs more than 200 quintals of firewood, supplied by the Odisha Forest Development Corporation, and relatives have asked for more platforms and cleaner alternatives to wood."
     },
     {
       "heading": "Notable cremations",
@@ -36,8 +36,8 @@
       "value": "Gateway to heaven"
     },
     {
-      "label": "Distance",
-      "value": "About a mile south of the Jagannath Temple"
+      "label": "Location",
+      "value": "On the sea beach of Puri"
     },
     {
       "label": "Platforms",
@@ -53,11 +53,6 @@
       "title": "Odisha Reference Annual 2014: Puri",
       "url": "https://magazines.odisha.gov.in/orissaannualreference/2014/pdf/71.pdf",
       "publisher": "Government of Odisha"
-    },
-    {
-      "title": "Swargadwara",
-      "url": "https://en.wikipedia.org/wiki/Swargadwara",
-      "publisher": "Wikipedia"
     },
     {
       "title": "History of Swargadwar in Puri: is it really the gateway to heaven?",
@@ -83,6 +78,11 @@
       "title": "Court orders demolition of Biju Patnaik memorial",
       "url": "https://www.deccanherald.com/india/court-orders-demolition-biju-patnaik-2105166",
       "publisher": "Deccan Herald"
+    },
+    {
+      "title": "Swargadwar in Odisha's Puri to have a facelift, says Collector (29 July 2020)",
+      "url": "https://odishabytes.com/swargadwar-in-odishas-puri-to-have-a-facelift-says-collector/",
+      "publisher": "OdishaBytes"
     }
   ],
   "updated": "2026-12-01"

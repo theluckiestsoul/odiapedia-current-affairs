@@ -2,35 +2,33 @@
   "name": "Panchalingeswar",
   "nameOd": "ପଞ୍ଚଲିଙ୍ଗେଶ୍ୱର",
   "kind": "Hill shrine",
-  "lat": 21.4288,
-  "lon": 86.7291,
-  "summary": "Panchalingeswar is a Shaiva shrine on a hillock near Nilagiri in Balasore district, where a perennial hill stream flows over five natural lingas. Pilgrims lie flat on the rock to reach under the water and touch them.",
+  "summary": "Panchalingeswar is a Shaiva shrine on a hillock in the Nilagiri hills of Balasore district, where a perennial stream flows over five natural Shiva lingas. Pilgrims lie flat on the rock to reach under the water and touch them.",
   "sections": [
     {
       "heading": "The five lingas",
-      "body": "The place takes its name from the five Shiva lingas (pancha linga) enshrined here. The Balasore district administration and the Odisha Hindu Religious Endowments describe it as a Saiva pitha on a hillock with perennial streams falling on five natural lingas. Because the lingas lie in the stream itself, a worshipper has to lie flat on the rock alongside the water to touch them.\n\nThe shrine is on a hillock near the Nilagiri hill. Branches of the spring run down through the hill range, and the falling water and forest make it a well-known picnic spot as well as a place of worship. Pilgrims and tourists come all year round from Odisha, West Bengal and other states."
+      "body": "The shrine takes its name from the five Shiva lingas (pancha linga) found here. The Balasore district administration, the Odisha Hindu Religious Endowments and the Union Ministry of Tourism's rural tourism portal all describe it in the same words: a Saiva pitha on a hillock with perennial streams falling on five natural lingas. Because the lingas lie in the stream itself, a worshipper has to lie flat on the rock alongside the water and reach in to touch them.\n\nThe climb to the shrine is over uneven rocks and steps. Pilgrims and tourists come all year round from Odisha, West Bengal and other states, both for darshan and for the forest and streams around the hill, which make it a popular picnic place."
     },
     {
       "heading": "Legends",
-      "body": "Several stories are told about who placed the lingas here. One says they were enshrined by Sita during the exile of Rama. Another says the demon king Banasura, a great devotee of Shiva, installed the five lingas to worship him. None of these can be dated, and the age of the shrine is not known."
+      "body": "The shrine has no recorded history, but several stories are told about it. One says the lingas were established by Sita during the exile of Rama. Another says the demon king Banasura lived on these hills and worshipped the self-formed lingas here for ages. Some believe the shrine was found during the reign of King Krishna Chandra Mardaraj Harichandan, son of King Gobinda Chandra Mardaraj Harichandan of the Nilagiri ruling family."
     },
     {
-      "heading": "Festivals",
-      "body": "The Odisha Hindu Religious Endowments list two fairs at Panchalingeswar: the Magha Saptami fair, held on the seventh day of the bright half of the month of Magha, and the Maha Shivaratri fair. These are the main gatherings of pilgrims at the shrine during the year."
+      "heading": "Festivals and the monsoon",
+      "body": "The Odisha Hindu Religious Endowments list two fairs at Panchalingeswar: the Magha Saptami fair and the Maha Shivaratri fair, the main gatherings of pilgrims during the year.\n\nIn heavy rain the stream can become dangerous. In September 2024, after two days of downpour, the water rose to ankle level at the spot where devotees light lamps, and the Balasore district administration temporarily banned darshan because the strong current made it unsafe to reach the lingas."
     },
     {
       "heading": "Getting there",
-      "body": "Panchalingeswar is about 30 km from Balasore town, which is also the nearest railway station, and about 10 km from Nilagiri. Buses and taxis run daily from Balasore. The Jagannath temple at Nilagiri is nearby, and many visitors see both on the same trip."
+      "body": "Panchalingeswar is about 30 km from Balasore town, which is also the nearest railway station, and buses and taxis run there daily from Balasore."
     }
   ],
   "facts": [
     {
       "label": "Deity",
-      "value": "Shiva, as five natural lingas"
+      "value": "Shiva, as five natural lingas in a stream"
     },
     {
-      "label": "Near",
-      "value": "Nilagiri, Balasore district"
+      "label": "Fairs",
+      "value": "Magha Saptami, Maha Shivaratri"
     },
     {
       "label": "From Balasore",
@@ -49,14 +47,19 @@
       "publisher": "Odisha Hindu Religious Endowments"
     },
     {
-      "title": "Panchalingeswar Temple",
-      "url": "https://en.wikipedia.org/wiki/Panchalingeswar_Temple",
-      "publisher": "Wikipedia"
+      "title": "Panchulingeswar",
+      "url": "https://rural.tourism.gov.in/panchulingeswar-attraction.html",
+      "publisher": "Rural Tourism, Ministry of Tourism"
     },
     {
-      "title": "Nilagiri",
-      "url": "https://en.wikipedia.org/wiki/Nilagiri",
-      "publisher": "Wikipedia"
+      "title": "Odisha battles rain fury: Panchalingeswar temple closed (27 September 2024)",
+      "url": "https://ommcomnews.com/odisha-news/odisha-battles-rain-fury-panchalingeswar-temple-closed-gurupriya-bridge-vulnerable-bada-danda-waterlogged/",
+      "publisher": "Ommcom News"
+    },
+    {
+      "title": "When Mahadev's blessings flow in abundance: a visit to Panchalingeswar",
+      "url": "https://www.odiasamaj.org/blog/post/when-mahadev-s-blessings-flow-in-abundance-a-visit-to-panc6a041e45eccd2",
+      "publisher": "Odia Samaj"
     }
   ],
   "district": "balasore",

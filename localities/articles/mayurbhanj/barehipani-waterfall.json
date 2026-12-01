@@ -6,19 +6,19 @@
   "kind": "Waterfall",
   "lat": 21.9328,
   "lon": 86.3801,
-  "summary": "Barehipani is the highest waterfall in Odisha: the Budhabalanga river drops about 399 metres in two tiers off the Meghasani hills inside the Similipal Tiger Reserve in Mayurbhanj. It is open to visitors from November to mid-June.",
+  "summary": "Barehipani is the highest waterfall in Odisha: the Budhabalanga river drops 399 metres (1,309 feet) in two tiers, including a straight fall of about 850 feet, off the Meghasuni hill inside the Similipal Tiger Reserve in Mayurbhanj. It is open to visitors from November to mid-June.",
   "sections": [
     {
       "heading": "The falls",
-      "body": "Barehipani is formed by the Budhabalanga river as it falls from the Similipal hills, part of the Eastern Ghats, over the slopes of the Meghasani (Meghasuni) massif. The total drop is about 399 metres (1,309 feet) in two tiers, the taller of them about 259 metres. It is the highest waterfall in Odisha and is usually listed as the second highest in India by total height.\n\nThe Similipal Tiger Reserve explains the name from the local word barehi, a rope, because the falling water looks like one. From the foot of the falls the Budhabalanga runs out of the gorge to the plains and on past Baripada to the sea."
+      "body": "Barehipani is formed where the Budhabalanga river leaves the Similipal hills. Odisha Tourism describes a two-tiered waterfall of 1,309 feet (399 metres), with one straight drop of about 850 feet, rushing down the forested Meghasuni hill, and calls it the highest waterfall in Odisha and the second highest in India. The Similipal Tiger Reserve notes that it falls over a wide cliff in two tiers, ending in a broad pool, and that the river then runs out of the gorge to the plains.\n\nThe reserve explains the name from the local word barehi, a rope, because the falling water looks like one."
     },
     {
-      "heading": "The Budhabalanga river",
-      "body": "The Budhabalanga, meaning 'old Balanga', is also called the Balanga river. It rises in the Similipal hills and, after plunging over Barehipani, is joined by other hill streams from Similipal, the Palpala and the Chipat among them. It then turns south, takes in the Katra nala, and flows out of the hills through Mayurbhanj, past the district headquarters at Baripada, and into Balasore district, so the water that falls at Barehipani is the same river that people in Baripada know."
+      "heading": "Inside Similipal",
+      "body": "The falls are in the core of the Similipal Tiger Reserve, part of a forest that the rulers of Mayurbhanj began protecting in the mid-19th century. More than 2,750 sq km of it was declared a tiger reserve in 1973 under Project Tiger, and it is also part of UNESCO's Man and the Biosphere network. Barehipani lies on the tourist route that runs across the reserve, along with Joranda, where water falls 181 metres straight into a gorge, and the reserve runs a nature camp at Barehipani for overnight stays."
     },
     {
       "heading": "Visiting",
-      "body": "The falls lie in the core area of Similipal National Park. The Similipal Tiger Reserve says Barehipani is open to tourists from 1 November to 15 June, and that the best time to visit is from November to the end of February, when the flow is still strong after the monsoon. It draws lakhs of visitors a year.\n\nMost visitors see Barehipani together with Joranda, another high waterfall nearby in the same reserve. Baripada, the district headquarters, is the nearest railway station."
+      "body": "The Similipal Tiger Reserve says Barehipani is open to tourists from 1 November to 15 June, and that the best time to visit is from November to the end of February. The reserve has three entry points, at Jashipur, Lulung and Pithabata; the nearest railway stations are Baripada (about 70 km) and Balasore (about 72 km). The falls draw lakhs of visitors a year, and opening dates can change: the reserve publishes closure and reopening notices on its website."
     }
   ],
   "facts": [
@@ -28,19 +28,19 @@
     },
     {
       "label": "Height",
-      "value": "About 399 m (1,309 ft), two tiers"
+      "value": "399 m (1,309 ft), two tiers; straight drop about 850 ft"
     },
     {
-      "label": "Inside",
-      "value": "Similipal Tiger Reserve (core area)"
+      "label": "Hill",
+      "value": "Meghasuni"
     },
     {
       "label": "Open",
       "value": "1 November to 15 June"
     },
     {
-      "label": "Nearby",
-      "value": "Joranda Waterfall"
+      "label": "Entry gates",
+      "value": "Jashipur, Lulung, Pithabata"
     }
   ],
   "sources": [
@@ -50,19 +50,24 @@
       "publisher": "Similipal Tiger Reserve"
     },
     {
+      "title": "Attractions",
+      "url": "https://similipal.org/attractions.php",
+      "publisher": "Similipal Tiger Reserve"
+    },
+    {
+      "title": "Tiger Trails & Royalty (brochure)",
+      "url": "https://odishatourism.gov.in/content/dam/tourism/odishatourismbrochures/TigerTrails%26Royalty.pdf",
+      "publisher": "Odisha Tourism"
+    },
+    {
+      "title": "Similipal",
+      "url": "https://mayurbhanj.odisha.gov.in/en/tourism/tourist-places/similipal",
+      "publisher": "Mayurbhanj district administration"
+    },
+    {
       "title": "Barehipani Waterfall",
       "url": "https://www.incredibleindia.gov.in/en/odisha/mayurbhanj/barehipani-waterfall",
       "publisher": "Incredible India, Ministry of Tourism"
-    },
-    {
-      "title": "Barehipani Falls",
-      "url": "https://en.wikipedia.org/wiki/Barehipani_Falls",
-      "publisher": "Wikipedia"
-    },
-    {
-      "title": "Budhabalanga River",
-      "url": "https://en.wikipedia.org/wiki/Budhabalanga_River",
-      "publisher": "Wikipedia"
     }
   ],
   "updated": "2026-12-01"
