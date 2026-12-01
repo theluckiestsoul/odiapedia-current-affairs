@@ -6,7 +6,7 @@
   "kind": "Waterfall",
   "lat": 18.5185,
   "lon": 82.4536,
-  "summary": "Duduma Waterfall, also called Matsya Tirtha, is where the Machkund river drops into a deep gorge on the Odisha–Andhra Pradesh border in Koraput district. It is one of the highest waterfalls in India and its water drives the Machkund hydroelectric project at Onukudelli.",
+  "summary": "Duduma Waterfall, also called Matsya Tirtha, is where the Machkund river drops into a deep gorge on the Odisha–Andhra Pradesh border in Koraput district. It is counted among the highest waterfalls in India and its water drives the Machkund hydroelectric project at Onukudelli.",
   "sections": [
     {
       "heading": "The falls",
@@ -18,25 +18,71 @@
     },
     {
       "heading": "Machkund hydroelectric project",
-      "body": "The water of the Machkund river is held in a reservoir upstream and used to generate power at the Machkund (Duduma) Hydro Electric Project at Onukudelli, a small township that grew up around the project. The project is run jointly by the Odisha and Andhra Pradesh governments and has six units with an installed capacity of 120 MW."
+      "body": "The water of the Machkund river is held upstream and used to generate power at the Machkund Hydro Electric Project at Onukudelli in Lamtaput block, a township that grew up around the project. The project was built between 1955 and 1959 as a joint venture of Andhra Pradesh and Odisha under a 1945 agreement, with costs and power shared 70:30. It has six units with a total installed capacity of 120 MW (three of 17 MW and three of 23 MW), run by the two states' generating companies, OHPC and APGENCO.\n\nThe turbines served far beyond their designed life; after repairs all six units were back in operation in 2022, and in June 2023 the plant recorded its highest monthly generation in years. Odisha has long sought an equal share of the power, and the two states have agreed to renovate the project."
     },
     {
       "heading": "People and safety",
-      "body": "The Bonda, Gadaba and Paraja communities live in the hills around the falls. Duduma draws a large number of visitors every year, but residents have long complained about the lack of guard rails, toilets, drinking water and places to stay. In 2019 the Lamtaput block development officer said a watch tower would be built, the stairs repaired, and guard rails and viewing platforms put up. Experienced rock climbers sometimes try to reach the base of the falls from the opposite hill, a route that local people consider very strenuous."
+      "body": "The Bonda community lives close to the falls. Duduma draws a large number of visitors every year, but residents have long complained about the lack of guard rails, toilets, drinking water and places to stay. In 2019 the Lamtaput block development officer said a watch tower would be built, the stairs repaired, and guard rails and viewing platforms put up. Experienced rock climbers sometimes try to reach the base of the falls from the opposite hill, a route that local people consider very strenuous."
     }
   ],
   "facts": [
-    { "label": "River", "value": "Machkund" },
-    { "label": "Height", "value": "175 m (district administration); 157 m (Incredible India)" },
-    { "label": "Block", "value": "Lamtaput" },
-    { "label": "From Koraput", "value": "About 88–92 km" },
-    { "label": "Power", "value": "Machkund hydroelectric project, 120 MW" }
+    {
+      "label": "River",
+      "value": "Machkund"
+    },
+    {
+      "label": "Height",
+      "value": "175 m (district administration); 157 m (Incredible India)"
+    },
+    {
+      "label": "Block",
+      "value": "Lamtaput"
+    },
+    {
+      "label": "From Koraput",
+      "value": "About 88–92 km"
+    },
+    {
+      "label": "Power",
+      "value": "Machkund hydroelectric project, 120 MW (Odisha–Andhra Pradesh)"
+    }
   ],
   "sources": [
-    { "title": "Machhkund (Duduma)", "url": "https://koraput.odisha.gov.in/tourism/tourist-places/machhkund-duduma", "publisher": "Koraput district administration" },
-    { "title": "Duduma Waterfall", "url": "https://www.incredibleindia.gov.in/en/odisha/koraput/duduma-waterfall", "publisher": "Incredible India, Ministry of Tourism" },
-    { "title": "Lack of safety measures at Duduma Waterfalls raises concern (16 January 2019)", "url": "https://www.orissapost.com/lack-of-safety-measures-at-duduma-waterfalls-raises-concern/", "publisher": "OrissaPOST" },
-    { "title": "Duduma Waterfalls", "url": "https://en.wikipedia.org/wiki/Duduma_Waterfalls", "publisher": "Wikipedia" }
+    {
+      "title": "Machhkund (Duduma)",
+      "url": "https://koraput.odisha.gov.in/tourism/tourist-places/machhkund-duduma",
+      "publisher": "Koraput district administration"
+    },
+    {
+      "title": "Duduma Waterfall",
+      "url": "https://www.incredibleindia.gov.in/en/odisha/koraput/duduma-waterfall",
+      "publisher": "Incredible India, Ministry of Tourism"
+    },
+    {
+      "title": "Lack of safety measures at Duduma Waterfalls raises concern (16 January 2019)",
+      "url": "https://www.orissapost.com/lack-of-safety-measures-at-duduma-waterfalls-raises-concern/",
+      "publisher": "OrissaPOST"
+    },
+    {
+      "title": "AP drawing power from Machkund after two-year gap (3 July 2023)",
+      "url": "https://www.deccanchronicle.com/nation/in-other-news/030723/ap-drawing-power-from-machkund-after-two-year-gap.html",
+      "publisher": "Deccan Chronicle"
+    },
+    {
+      "title": "Machhkund hydro-electric project becomes fully functional (14 January 2022)",
+      "url": "https://www.orissapost.com/machhkund-hydro-electric-project-becomes-fully-functional",
+      "publisher": "OrissaPOST"
+    },
+    {
+      "title": "Odisha, Andhra agree to renovate Machkund hydro electric project",
+      "url": "https://odishatv.in/odisha-news/odisha-andhra-agree-to-renovate-machkund-hydro-electric-project-501222",
+      "publisher": "OdishaTV"
+    },
+    {
+      "title": "Lok Sabha: mismanagement of Machkund power generation project",
+      "url": "https://eparlib.nic.in/bitstream/123456789/2966563/1/12997.pdf",
+      "publisher": "Lok Sabha debates"
+    }
   ],
   "updated": "2026-12-01"
 }

@@ -7,7 +7,7 @@
   "kind": "Waterfall, pools and temple",
   "status": "published",
   "source": "team",
-  "rev": "2026-12-01.1"
+  "rev": "2026-12-01.3"
  },
  {
   "district": "mayurbhanj",
@@ -17,7 +17,7 @@
   "kind": "Dam and reservoir",
   "status": "published",
   "source": "team",
-  "rev": "2026-12-01.1",
+  "rev": "2026-12-01.3",
   "lat": 21.5243,
   "lon": 86.4567
  },
@@ -29,7 +29,7 @@
   "kind": "Pilgrimage place and waterfall",
   "status": "published",
   "source": "team",
-  "rev": "2026-12-01.1"
+  "rev": "2026-12-01.3"
  },
  {
   "district": "bargarh",
@@ -39,7 +39,7 @@
   "kind": "Hill range",
   "status": "published",
   "source": "team",
-  "rev": "2026-12-01.1",
+  "rev": "2026-12-01.3",
   "lat": 20.8739,
   "lon": 82.8428
  },
@@ -51,7 +51,7 @@
   "kind": "Dam and reservoir",
   "status": "published",
   "source": "team",
-  "rev": "2026-12-01.1"
+  "rev": "2026-12-01.3"
  },
  {
   "district": "balasore",
@@ -61,7 +61,7 @@
   "kind": "Hill shrine",
   "status": "published",
   "source": "team",
-  "rev": "2026-12-01.1",
+  "rev": "2026-12-01.3",
   "lat": 21.4288,
   "lon": 86.7291
  },
@@ -73,7 +73,7 @@
   "kind": "Beach",
   "status": "published",
   "source": "team",
-  "rev": "2026-12-01.1"
+  "rev": "2026-12-01.3"
  },
  {
   "district": "khordha",
@@ -83,7 +83,7 @@
   "kind": "Botanical garden and park",
   "status": "published",
   "source": "team",
-  "rev": "2026-12-01.2",
+  "rev": "2026-12-01.3",
   "town": "bhubaneswar",
   "lat": 20.304,
   "lon": 85.8036
@@ -96,7 +96,7 @@
   "kind": "Neighbourhood and market area",
   "status": "published",
   "source": "team",
-  "rev": "2026-12-01.2",
+  "rev": "2026-12-01.3",
   "town": "bhubaneswar",
   "lat": 20.289,
   "lon": 85.845
@@ -109,7 +109,7 @@
   "kind": "Waterfall",
   "status": "published",
   "source": "team",
-  "rev": "2026-12-01.2",
+  "rev": "2026-12-01.3",
   "lat": 18.5185,
   "lon": 82.4536
  },
@@ -121,7 +121,7 @@
   "kind": "Waterfall",
   "status": "published",
   "source": "team",
-  "rev": "2026-12-01.2",
+  "rev": "2026-12-01.3",
   "lat": 21.9328,
   "lon": 86.3801
  },
@@ -133,7 +133,7 @@
   "kind": "Road and pilgrimage route",
   "status": "published",
   "source": "team",
-  "rev": "2026-12-01.2",
+  "rev": "2026-12-01.3",
   "town": "puri"
  },
  {
@@ -144,7 +144,7 @@
   "kind": "Cremation ground and beach locality",
   "status": "published",
   "source": "team",
-  "rev": "2026-12-01.2",
+  "rev": "2026-12-01.3",
   "town": "puri",
   "lat": 19.7945,
   "lon": 85.8178
@@ -157,7 +157,7 @@
   "kind": "Waterfall",
   "status": "published",
   "source": "team",
-  "rev": "2026-12-01.2",
+  "rev": "2026-12-01.3",
   "lat": 21.7613,
   "lon": 85.1172
  },

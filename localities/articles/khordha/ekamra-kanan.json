@@ -7,19 +7,19 @@
   "town": "bhubaneswar",
   "lat": 20.304,
   "lon": 85.8036,
-  "summary": "Ekamra Kanan is the botanical garden of the Regional Plant Resource Centre at Nayapalli, Bhubaneswar: a 500-acre park opened in 1985 that is the biggest in the city, known above all for its cactus and succulent collection and its winter flower show.",
+  "summary": "Ekamra Kanan is the botanical garden of the Regional Plant Resource Centre at Nayapalli, Bhubaneswar: opened in 1985 as a green lung for the capital, it is one of the city's biggest parks, known for its cactus collection and the state's annual flower show.",
   "sections": [
     {
       "heading": "The garden and the research centre",
-      "body": "Ekamra Kanan was set up in 1985 as a recreational garden and a green lung for the new capital. It belongs to the Regional Plant Resource Centre (RPRC), a research and development organisation of the Odisha government's Forest, Environment and Climate Change Department, which is itself often called Ekamrakanan after the garden. The park covers about 500 acres at Nayapalli and is the largest park in Bhubaneswar and one of the city's most visited places.\n\nBehind the public garden the RPRC runs research on conserving plant resources, especially of the Eastern Ghats and Odisha, and keeps germplasm banks of different plant groups."
+      "body": "Ekamra Kanan was set up in 1985 as a recreational garden and a green space for the people of Bhubaneswar. It belongs to the Regional Plant Resource Centre (RPRC), a research and development organisation of the Odisha government's Forest, Environment and Climate Change Department, which is itself often called Ekamrakanan after the garden. The RPRC describes the botanical garden as a popular tourist attraction and one of the biggest parks in Bhubaneswar.\n\nBehind the public garden the RPRC runs research on conserving plant resources and using them, with a focus on the Eastern Ghats and Odisha, and keeps germplasm banks of different plant groups."
     },
     {
       "heading": "What is in it",
-      "body": "The RPRC is best known for its collection of cacti and succulents, which includes a large number of hybrid cacti; the garden is also called the cactus garden. Other sections include a cactus and succulent house, the Jagannath Vatika, a fragrance garden, a hibiscus garden, a garden of rare, endangered and threatened (RET) plants, a rose garden and a medicinal plant garden.\n\nFor visitors there is a children's park with play equipment, boating and a musical fountain, and the park holds a large flower show in winter."
+      "body": "The RPRC is known for its collection of cacti and succulents, including a large number of hybrid cacti. Its gardens include a cactus and succulent house, the Jagannath Vatika, a fragrance garden, a hibiscus garden, a garden of rare, endangered and threatened (RET) plants, a rose garden and a medicinal plant garden. For visitors there is a children's park with play equipment, boating and a musical fountain. In January 2025 a new gate complex, a multi-coloured garden and a new cactus house were opened."
     },
     {
-      "heading": "Upkeep and complaints",
-      "body": "Because it is so heavily used, the garden has often been in the local news. Residents and visitors complained in 2017 that it was not being looked after properly, and newspapers have reported on neglect of the grounds and on protests after a sudden rise in the entry fee."
+      "heading": "The annual flower show",
+      "body": "Every January the RPRC and the Plant Lovers' Association hold the state-level annual flower show at Ekamra Kanan; the 2023 show was the 34th. Ministers or the Chief Minister usually open it, and it has a plant bazaar where nurseries and agencies sell saplings, seeds and pots (36 agencies and 19 nurseries took stalls in 2024), along with cultural programmes such as Odissi, Chhau, Sambalpuri and Paika dances. The show usually runs for two or three days and was extended by a day in 2025 because of the crowds."
     }
   ],
   "facts": [
@@ -28,16 +28,16 @@
       "value": "1985"
     },
     {
-      "label": "Area",
-      "value": "About 500 acres"
-    },
-    {
       "label": "Run by",
       "value": "Regional Plant Resource Centre, Forest Department, Odisha"
     },
     {
       "label": "Known for",
-      "value": "Cactus and succulent collection, winter flower show"
+      "value": "Cacti and succulents; January flower show"
+    },
+    {
+      "label": "Location",
+      "value": "Nayapalli, Bhubaneswar"
     }
   ],
   "sources": [
@@ -57,9 +57,24 @@
       "publisher": "Visit Bhubaneswar"
     },
     {
-      "title": "Ekamra Kanan",
-      "url": "https://en.wikipedia.org/wiki/Ekamra_Kanan",
-      "publisher": "Wikipedia"
+      "title": "Forest Minister inaugurates 2-day annual flower show at Ekamra Kanan (14 January 2023)",
+      "url": "https://ommcomnews.com/odisha-news/forest-minister-inaugurates-2-day-annual-flower-show-at-ekamra-kanan",
+      "publisher": "Ommcom News"
+    },
+    {
+      "title": "CM Mohan Majhi inaugurates state-level flower exhibition in Bhubaneswar (7 January 2025)",
+      "url": "https://ommcomnews.com/odisha-news/cm-mohan-majhi-inaugurates-state-level-flower-exhibition-in-bhubaneswar",
+      "publisher": "Ommcom News"
+    },
+    {
+      "title": "Annual Flower Show 2025 in Bhubaneswar extended by a day (11 January 2025)",
+      "url": "https://odishabytes.com/annual-flower-show-2025-in-bhubaneswar-extended-by-a-day",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "Annual flower show opens at Ekamra Kanan in Bhubaneswar",
+      "url": "https://odishabytes.com/?p=447170",
+      "publisher": "OdishaBytes"
     }
   ],
   "updated": "2026-12-01"
