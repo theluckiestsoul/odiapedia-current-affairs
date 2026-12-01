@@ -1,0 +1,90 @@
+{
+  "name": "Gandhamardan Hills",
+  "nameOd": "ଗନ୍ଧମାର୍ଦନ",
+  "kind": "Hill range",
+  "lat": 20.8739,
+  "lon": 82.8428,
+  "summary": "The Gandhamardan hills between Bargarh and Balangir districts are a sacred, forested range with the Nrusinghanath temple on the north slope and Harishankar on the south. Rich in medicinal plants and in bauxite, they were the scene of one of India's first successful protests against a mining project.",
+  "sections": [
+    {
+      "heading": "Sacred hills",
+      "body": "Local tradition links Gandhamardan to the Ramayana: it is held to be part of the mountain Hanuman carried from the Himalayas to bring medicinal herbs for Lakshmana. The temple of Nrusinghanath, at the source of the Papaharini stream, stands on the northern slope in Bargarh district, and the Harishankar temple on the southern slope in Balangir district. More than 30 perennial streams and falls run off the hills."
+    },
+    {
+      "heading": "A store of medicinal plants",
+      "body": "The Botanical Survey of India has recorded about 220 plant species of medicinal value on Gandhamardan, and local people say there are many more; later reports put the total plant species at over 1,200. Traditional healers gather herbs here, and the state's Ayurveda university near Nrusinghanath is named after the temple. Experts have warned that several medicinal plants of the hills are now critically endangered."
+    },
+    {
+      "heading": "The fight against mining",
+      "body": "The hills also hold large bauxite deposits, estimated at about 105 million tonnes. In the early 1980s the state-owned Bharat Aluminium Company (BALCO) was given permission to mine them. In 1981 young people from about 200 villages of Bargarh and Balangir formed the Gandhamardan Yuva Suraksha Parishad, and after years of protest, sparked partly by blasting damage near the shrine, BALCO abandoned its plans. The movement is often described as India's first successful grassroots campaign against a major mining project.\n\nThe fear of mining returned in the 2020s after a company in the Adani group acquired land in villages around the hills. The Parishad began fresh protests, including an indefinite protest from 25 November with people from 21 gram panchayats taking part in turn."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Districts",
+      "value": "Bargarh and Balangir"
+    },
+    {
+      "label": "Temples",
+      "value": "Nrusinghanath (north slope), Harishankar (south slope)"
+    },
+    {
+      "label": "Medicinal plants",
+      "value": "About 220 species recorded by the Botanical Survey of India"
+    },
+    {
+      "label": "Bauxite",
+      "value": "About 105 million tonnes (estimate)"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Gandhamardan revisited",
+      "url": "https://www.downtoearth.org.in/environment/gandhamardan-revisited-16391",
+      "publisher": "Down To Earth"
+    },
+    {
+      "title": "Protests reignite over mining fears in Odisha's sacred Gandhamardan Hills",
+      "url": "https://www.downtoearth.org.in/mining/protests-reignite-over-mining-fears-in-odishas-sacred-gandhamardan-hills",
+      "publisher": "Down To Earth"
+    },
+    {
+      "title": "We thought the battle was over: 40 years after resistance, mining fears return to Odisha's sacred hills (27 October 2025)",
+      "url": "https://www.newslaundry.com/2025/10/27/we-thought-the-battle-was-over-40-years-after-resistance-mining-fears-return-to-odishas-sacred-hills",
+      "publisher": "Newslaundry"
+    },
+    {
+      "title": "Odisha Adivasis brace for another long battle as mining fears loom over sacred forest hills",
+      "url": "https://scroll.in/article/1088028/odisha-adivasis-brace-for-another-long-battle-as-mining-fears-loom-over-sacred-forest-hills",
+      "publisher": "Scroll"
+    },
+    {
+      "title": "Gandhamardan Hills",
+      "url": "https://roundglasssustain.com/conservation/gandhamardan-hills",
+      "publisher": "Roundglass Sustain"
+    },
+    {
+      "title": "Sacred streams of Gandhamardan draw devotees seeking redemption (18 June 2025)",
+      "url": "https://www.orissapost.com/sacred-streams-of-gandhamardan-draw-devotees-seeking-redemption/",
+      "publisher": "OrissaPOST"
+    },
+    {
+      "title": "Fatal attraction",
+      "url": "https://indiaenvironmentportal.org.in/news-clippings/fatal-attraction",
+      "publisher": "India Environment Portal (Down To Earth)"
+    },
+    {
+      "title": "Three decades after BALCO, mining stalks bauxite-rich Gandhamardan",
+      "url": "https://odishaconnect.com/?p=3119",
+      "publisher": "Odisha Connect"
+    },
+    {
+      "title": "Gandhamardan hills mining",
+      "url": "https://www.newsclick.in/node/59416",
+      "publisher": "NewsClick"
+    }
+  ],
+  "district": "bargarh",
+  "slug": "gandhamardan-hills",
+  "updated": "2026-12-01"
+}

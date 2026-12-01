@@ -1,0 +1,62 @@
+{
+  "name": "Dublagadi Beach",
+  "nameOd": "ଦୁବଲାଗଡ଼ି ବେଳାଭୂମି",
+  "kind": "Beach",
+  "summary": "Dublagadi is a quiet beach next to the seaside village of Bagda in Balasore district, close to the Bahabalpur fishing centre, with white sand dunes, casuarina groves and tamarisk trees. Odisha Tourism calls it a best-kept-secret weekend destination.",
+  "sections": [
+    {
+      "heading": "The beach",
+      "body": "Bagda is a small seaside village and Dublagadi the beach beside it, close to the Bahabalpur fishing centre on the Balasore coast. Odisha Tourism describes a long stretch of beach with white sand dunes, casuarina forest and tamarisk trees, unexplored and unspoilt, where visitors can also take a dip in the sea. It is a place for walking, birdwatching and sitting by the sea rather than for crowds."
+    },
+    {
+      "heading": "What to see",
+      "body": "Odisha Tourism describes a long walk over white sand, shells and tiny crabs, with large numbers of red ghost crabs on the sand, sunrise and sunset over the sea, and dark skies at night that are good for watching stars and meteor showers. On new-moon nights the waves sometimes glow blue with bioluminescent plankton, though this cannot be guaranteed. The tamarisk and casuarina forest behind the beach holds many birds, and the market at the Bahabalpur fishing centre sells many kinds of fresh fish cheaply. Winter is the best season for picnics and beach outings."
+    },
+    {
+      "heading": "Getting there",
+      "body": "According to Odisha Tourism's assistant director in Balasore, the beach is 35 km from Balasore railway station or bus stand, reached via Haldipada on NH-16, Solapata and Hanuman Chhak; autorickshaws and taxis from Balasore take about an hour. It is about 240 km from Bhubaneswar and 270 km from Kolkata. Private eco camps with tents and cottages stand in the tamarisk forest near the beach, and two days are enough for a visit."
+    },
+    {
+      "heading": "The Balasore coast",
+      "body": "Dublagadi is one of several beaches on the Balasore coast between Chandipur in the south and Talasari near the West Bengal border. The state government has also been developing the better-known Chandipur beach, with plans announced in 2025 to seek Blue Flag certification for it, while smaller beaches such as Dublagadi remain largely undeveloped."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Village",
+      "value": "Bagda"
+    },
+    {
+      "label": "Near",
+      "value": "Bahabalpur fishing centre"
+    },
+    {
+      "label": "From Balasore",
+      "value": "About 35 km via Haldipada"
+    },
+    {
+      "label": "From Kolkata",
+      "value": "About 270 km"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bagda-Dublagadi beach: an off-beat weekend destination",
+      "url": "https://apps.odishatourism.gov.in/blog-detail/bagda-dublagadi-beach-an-off-beat-weekend-destination",
+      "publisher": "Odisha Tourism"
+    },
+    {
+      "title": "Odisha eyes Blue Flag tag with beachfront events and eco-retreat facilities at Chandipur (3 May 2025)",
+      "url": "https://odishabytes.com/odisha-eyes-blue-flag-tag-with-beachfront-events-eco-retreat-facilities-at-chandipur/",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "Dublagadi is a secret beach in Odisha with white sand dunes and lush greenery",
+      "url": "https://curlytales.com/dublagadi-is-a-secret-beach-in-odisha-with-white-sand-dunes-and-lush-greenery",
+      "publisher": "Curly Tales"
+    }
+  ],
+  "district": "balasore",
+  "slug": "dublagadi-beach",
+  "updated": "2026-12-01"
+}
