@@ -1,0 +1,150 @@
+{
+ "day": "2026-11-25",
+ "items": [
+  {
+   "scope": "odisha",
+   "category": "Health",
+   "headline": {
+    "en": "President attends National Homoeopathic Scientific Convention in Bhubaneswar",
+    "od": "ଭୁବନେଶ୍ୱରରେ ଜାତୀୟ ହୋମିଓପ୍ୟାଥି ବୈଜ୍ଞାନିକ ସମ୍ମିଳନୀରେ ରାଷ୍ଟ୍ରପତି"
+   },
+   "what": {
+    "en": "President Droupadi Murmu attended the National Homoeopathic Scientific Convention at Dr Abhin Chandra Homoeopathic Medical College and Hospital, Bhubaneswar, on 25 November 2026. Chief Minister Mohan Charan Majhi said new government homoeopathic medical colleges are coming up in Nuapada and Nayagarh, and integrated AYUSH hospitals in Dhenkanal, Brahmapur and Balasore.",
+    "od": "୨୫ ନଭେମ୍ବର ୨୦୨୬ରେ ଭୁବନେଶ୍ୱରର ଡ. ଅଭିନ ଚନ୍ଦ୍ର ହୋମିଓପ୍ୟାଥିକ ମେଡିକାଲ କଲେଜ ଓ ହସ୍ପିଟାଲରେ ଜାତୀୟ ହୋମିଓପ୍ୟାଥି ବୈଜ୍ଞାନିକ ସମ୍ମିଳନୀରେ ରାଷ୍ଟ୍ରପତି ଦ୍ରୌପଦୀ ମୁର୍ମୁ ଯୋଗ ଦେଲେ । ମୁଖ୍ୟମନ୍ତ୍ରୀ ମୋହନ ଚରଣ ମାଝୀ କହିଲେ ନୂଆପଡ଼ା ଓ ନୟାଗଡ଼ରେ ନୂଆ ସରକାରୀ ହୋମିଓପ୍ୟାଥିକ ମେଡିକାଲ କଲେଜ ଏବଂ ଢେଙ୍କାନାଳ, ବ୍ରହ୍ମପୁର ଓ ବାଲେଶ୍ୱରରେ ସମନ୍ୱିତ ଆୟୁଷ ହସ୍ପିଟାଲ ହେଉଛି ।"
+   },
+   "why": {
+    "en": "Health infrastructure and where new colleges come up are asked in state exams.",
+    "od": "ସ୍ୱାସ୍ଥ୍ୟ ଭିତ୍ତିଭୂମି ଓ ନୂଆ କଲେଜର ସ୍ଥାନ ରାଜ୍ୟ ପରୀକ୍ଷାରେ ପଚରାଯାଏ ।"
+   },
+   "facts": [
+    {
+     "en": "Venue: Dr Abhin Chandra Homoeopathic Medical College, Bhubaneswar",
+     "od": "ସ୍ଥାନ: ଡ. ଅଭିନ ଚନ୍ଦ୍ର ହୋମିଓପ୍ୟାଥିକ ମେଡିକାଲ କଲେଜ, ଭୁବନେଶ୍ୱର"
+    },
+    {
+     "en": "New govt homoeopathic colleges: Nuapada, Nayagarh",
+     "od": "ନୂଆ ସରକାରୀ ହୋମିଓପ୍ୟାଥିକ କଲେଜ: ନୂଆପଡ଼ା, ନୟାଗଡ଼"
+    },
+    {
+     "en": "Integrated AYUSH hospitals: Dhenkanal, Brahmapur, Balasore",
+     "od": "ସମନ୍ୱିତ ଆୟୁଷ ହସ୍ପିଟାଲ: ଢେଙ୍କାନାଳ, ବ୍ରହ୍ମପୁର, ବାଲେଶ୍ୱର"
+    }
+   ],
+   "image": null,
+   "source": {
+    "title": "Chief Minister's Office, Odisha",
+    "url": "https://cm.odisha.gov.in/en/latest-news/chief-minister-attends-national-homeopathic-scientific-conference-presence-president"
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "New government homoeopathic medical colleges in Odisha are being set up in",
+      "od": "ଓଡ଼ିଶାରେ ନୂଆ ସରକାରୀ ହୋମିଓପ୍ୟାଥିକ ମେଡିକାଲ କଲେଜ କେଉଁଠି ହେଉଛି ?"
+     },
+     "options": {
+      "en": [
+       "Nuapada and Nayagarh",
+       "Koraput and Bargarh",
+       "Puri and Angul",
+       "Kendrapara and Boudh"
+      ],
+      "od": [
+       "ନୂଆପଡ଼ା ଓ ନୟାଗଡ଼",
+       "କୋରାପୁଟ ଓ ବରଗଡ଼",
+       "ପୁରୀ ଓ ଅନୁଗୁଳ",
+       "କେନ୍ଦ୍ରାପଡ଼ା ଓ ବୌଦ୍ଧ"
+      ]
+     },
+     "answer": 0,
+     "why": {
+      "en": "Nuapada and Nayagarh.",
+      "od": "ନୂଆପଡ଼ା ଓ ନୟାଗଡ଼ ।"
+     }
+    }
+   ]
+  },
+  {
+   "scope": "odisha",
+   "category": "Sports",
+   "headline": {
+    "en": "Bhubaneswar hosts the first BIMSTEC U23 Athletics Meet",
+    "od": "ଭୁବନେଶ୍ୱରରେ ପ୍ରଥମ ବିମଷ୍ଟେକ ଅଣ୍ଡର-୨୩ ଆଥଲେଟିକ୍ସ ମିଟ"
+   },
+   "what": {
+    "en": "The inaugural BIMSTEC U23 Athletics Meet, for the seven BIMSTEC countries, was held at Kalinga Stadium, Bhubaneswar, from 25 to 27 November 2026, organised by the Ministry of External Affairs and the Athletics Federation of India. India fielded a 95-member team. Chief Minister Mohan Charan Majhi attended the closing ceremony on 27 November.",
+    "od": "ସାତଟି ବିମଷ୍ଟେକ ଦେଶ ପାଇଁ ପ୍ରଥମ ବିମଷ୍ଟେକ ଅଣ୍ଡର-୨୩ ଆଥଲେଟିକ୍ସ ମିଟ ୨୫ରୁ ୨୭ ନଭେମ୍ବର ୨୦୨୬ ଭୁବନେଶ୍ୱରର କଳିଙ୍ଗ ଷ୍ଟାଡିୟମରେ ହେଲା, ଯାହା ବୈଦେଶିକ ବ୍ୟାପାର ମନ୍ତ୍ରଣାଳୟ ଓ ଆଥଲେଟିକ୍ସ ଫେଡେରେସନ ଅଫ ଇଣ୍ଡିଆ ଆୟୋଜନ କଲେ । ଭାରତ ୯୫ ଜଣିଆ ଦଳ ପଠାଇଥିଲା । ୨୭ ନଭେମ୍ବରରେ ସମାପନୀ ଉତ୍ସବରେ ମୁଖ୍ୟମନ୍ତ୍ରୀ ମୋହନ ଚରଣ ମାଝୀ ଯୋଗ ଦେଲେ ।"
+   },
+   "why": {
+    "en": "International events hosted in Odisha and BIMSTEC membership are frequent questions.",
+    "od": "ଓଡ଼ିଶାରେ ଆୟୋଜିତ ଆନ୍ତର୍ଜାତୀୟ ପ୍ରତିଯୋଗିତା ଓ ବିମଷ୍ଟେକ ସଦସ୍ୟତା ବାରମ୍ବାର ପଚରାଯାଏ ।"
+   },
+   "facts": [
+    {
+     "en": "Venue: Kalinga Stadium, Bhubaneswar; 25-27 November 2026",
+     "od": "ସ୍ଥାନ: କଳିଙ୍ଗ ଷ୍ଟାଡିୟମ, ଭୁବନେଶ୍ୱର; ୨୫-୨୭ ନଭେମ୍ବର ୨୦୨୬"
+    },
+    {
+     "en": "BIMSTEC: Bangladesh, Bhutan, India, Myanmar, Nepal, Sri Lanka, Thailand",
+     "od": "ବିମଷ୍ଟେକ: ବାଂଲାଦେଶ, ଭୁଟାନ, ଭାରତ, ମିଆଁମାର, ନେପାଳ, ଶ୍ରୀଲଙ୍କା, ଥାଇଲାଣ୍ଡ"
+    }
+   ],
+   "image": null,
+   "source": {
+    "title": "ThePrint (PTI)",
+    "url": "https://theprint.in/sport/india-to-field-strong-95-member-track-and-field-team-for-bimstec-u23-meet/3090571/"
+   },
+   "questions": [
+    {
+     "q": {
+      "en": "Where was the first BIMSTEC U23 Athletics Meet held?",
+      "od": "ପ୍ରଥମ ବିମଷ୍ଟେକ ଅଣ୍ଡର-୨୩ ଆଥଲେଟିକ୍ସ ମିଟ କେଉଁଠି ହେଲା ?"
+     },
+     "options": {
+      "en": [
+       "Kalinga Stadium, Bhubaneswar",
+       "JLN Stadium, Delhi",
+       "Barabati Stadium, Cuttack",
+       "Kolkata"
+      ],
+      "od": [
+       "କଳିଙ୍ଗ ଷ୍ଟାଡିୟମ, ଭୁବନେଶ୍ୱର",
+       "ଜେଏଲଏନ ଷ୍ଟାଡିୟମ, ଦିଲ୍ଲୀ",
+       "ବାରବାଟି ଷ୍ଟାଡିୟମ, କଟକ",
+       "କୋଲକାତା"
+      ]
+     },
+     "answer": 0,
+     "why": {
+      "en": "It was held at Kalinga Stadium, Bhubaneswar.",
+      "od": "କଳିଙ୍ଗ ଷ୍ଟାଡିୟମ, ଭୁବନେଶ୍ୱରରେ ।"
+     }
+    },
+    {
+     "q": {
+      "en": "How many countries are members of BIMSTEC?",
+      "od": "ବିମଷ୍ଟେକରେ କେତୋଟି ଦେଶ ସଦସ୍ୟ ?"
+     },
+     "options": {
+      "en": [
+       "Five",
+       "Six",
+       "Seven",
+       "Eight"
+      ],
+      "od": [
+       "ପାଞ୍ଚ",
+       "ଛଅ",
+       "ସାତ",
+       "ଆଠ"
+      ]
+     },
+     "answer": 2,
+     "why": {
+      "en": "Seven: Bangladesh, Bhutan, India, Myanmar, Nepal, Sri Lanka and Thailand.",
+      "od": "ସାତଟି ।"
+     }
+    }
+   ]
+  }
+ ]
+}
