@@ -1,0 +1,68 @@
+{
+  "district": "puri",
+  "slug": "bada-danda",
+  "name": "Bada Danda (Grand Road)",
+  "nameOd": "ବଡ଼ଦାଣ୍ଡ",
+  "kind": "Road and pilgrimage route",
+  "town": "puri",
+  "summary": "Bada Danda, the Grand Road of Puri, is the wide avenue of about 3 km that runs from the Jagannath Temple to the Gundicha Temple. Every year the three chariots of the Rath Yatra are pulled along it, and mutts, rest houses, shops and hotels line it the rest of the year.",
+  "sections": [
+    {
+      "heading": "The road and its name",
+      "body": "Bada Danda is the widest road in Puri, connecting the Jagannath Temple (Srimandir) with the Gundicha Temple, the house of the deities' aunt, roughly 3 km away. Like Lord Jagannath's 'Bada Deula' and 'Bada Ratha', the road carries the epithet 'bada', meaning grand. A scholar at Sri Jagannath Sanskrit University has described it as representing 'the path of life'.\n\nThe road is the stage of the Rath Yatra: the chariots of Jagannath, Balabhadra and Subhadra stand on it in front of the temple and are drawn along it to Gundicha, and back again for the Bahuda Yatra. The Odisha government's reference annual describes the chariots moving on 'the main thoroughfare of Puri known as Bada Danda'."
+    },
+    {
+      "heading": "The Malini river and Saradhabali",
+      "body": "Tradition says the road was not always continuous. A river, the Malini, a branch of the Bhargavi, once flowed across it between the Srimandir and Gundicha. Accounts differ on how the Rath Yatra crossed it: one says six chariots were used, three on each side, with the deities carried across a temporary bridge; another says seven, the seventh carrying musicians to the riverbank.\n\nAccording to a servitor's account reported in 2018, the Lord appeared in a dream to Saradha Devi, queen of King Gajapati Narasingh Dev, and asked that the journey go on without stops. The king closed the river's mouth and had it filled with sand. The sandy ground in front of the Gundicha Temple is still called Saradhabali, after the queen, bali meaning sand; it is where crowds gather in lakhs during the festival."
+    },
+    {
+      "heading": "Mutts along the road",
+      "body": "Many of Puri's mutts (monasteries) stood on or beside the Grand Road, among them the Emara, Radhaballava, Badachata, Dasavatar, Chaitanya Goudia, Mangu, Languli, Bagha Akhada and Jhanjapita mutts, along with dharmashalas for pilgrims.\n\nIn 2019 the district administration began clearing buildings within 75 metres of the temple's outer wall, the Meghanada Prachir, following the 2016 recommendation of the Justice Bimal Prasad Das Commission for a security zone. Several mutts near the temple were demolished in that clearance, including the Emar, Languli and Bada Akhada mutts. The cleared belt became the Shree Mandira Parikrama Project, the redeveloped ring around the temple wall."
+    },
+    {
+      "heading": "Redevelopment",
+      "body": "Under the plans to redevelop the temple town, the Grand Road was to be widened, with work on the façades of the buildings along it and temporary shopping arcades for the street vendors who trade there; vendors, many of them women, were reported to be unsure of their place on the redeveloped road. A 1.5 km flyover, Shree Setu, was also being built to bring traffic from the national highway into Puri's main road."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Runs from",
+      "value": "Jagannath Temple (Srimandir) to Gundicha Temple"
+    },
+    {
+      "label": "Length",
+      "value": "About 3 km"
+    },
+    {
+      "label": "Known for",
+      "value": "Rath Yatra and Bahuda Yatra"
+    },
+    {
+      "label": "Saradhabali",
+      "value": "The sandy ground in front of the Gundicha Temple"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Sand carpet for Lord (13 July 2018)",
+      "url": "https://www.orissapost.com/sand-carpet-for-lord/",
+      "publisher": "OrissaPOST"
+    },
+    {
+      "title": "Project Puri",
+      "url": "https://inkl.com/news/project-puri",
+      "publisher": "The Hindu (via inkl)"
+    },
+    {
+      "title": "Odisha Reference Annual 2014: Car Festival",
+      "url": "https://magazines.odisha.gov.in/orissaannualreference/2014/pdf/73-75.pdf",
+      "publisher": "Government of Odisha"
+    },
+    {
+      "title": "The hidden history of Rath Yatra in Puri: why six chariots were built in ancient times",
+      "url": "https://www.wionews.com/entertainment/lifestyle/the-hidden-history-of-rath-yatra-in-puri-why-six-chariots-were-built-in-ancient-times-1784199571218",
+      "publisher": "WION"
+    }
+  ],
+  "updated": "2026-12-01"
+}

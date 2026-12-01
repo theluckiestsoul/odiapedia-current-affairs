@@ -1,0 +1,79 @@
+{
+  "district": "sundargarh",
+  "slug": "khandadhar-waterfall",
+  "name": "Khandadhar Waterfall",
+  "nameOd": "ଖଣ୍ଡାଧାର ଜଳପ୍ରପାତ",
+  "kind": "Waterfall",
+  "lat": 21.7613,
+  "lon": 85.1172,
+  "summary": "Khandadhar is a 244-metre waterfall at Nandapani near Bonaigarh in Sundargarh district, where the Korapani Nala drops off the Khandadhar hills in a single fall. It is sacred to the Pauri Bhuyan people of the hills, and the iron-ore deposits around it have made it the centre of a long fight over mining.",
+  "sections": [
+    {
+      "heading": "The falls",
+      "body": "Khandadhar is formed by the Korapani Nala, a perennial stream that falls a few kilometres from its source. The Sundargarh district administration gives its height as 244 metres and calls it the highest waterfall in Odisha; most other lists put it second in the state, after Barehipani in Similipal. It is a single-drop, horsetail waterfall set in thick forest.\n\nThe name is usually explained as khanda, a sword, and dhara, a stream, from the sword-like look of the falling water. There is a second waterfall of the same name on the other side of the Khandadhar hills, in Keonjhar district, and the two are often mixed up in travel listings."
+    },
+    {
+      "heading": "Getting there",
+      "body": "The falls are about 19 km from Bonaigarh. The district administration says the approach is a fair-weather road, and the last 2 km have to be done on foot. By road the falls are roughly 104 km from Rourkela via Bonaigarh."
+    },
+    {
+      "heading": "The Pauri Bhuyan and the mountain",
+      "body": "The Khandadhar hills are home to the Pauri Bhuyan, a particularly vulnerable tribal group, and the mountain and its waterfall are revered by the communities who live below it. A Pauri Bhuyan story recorded by Outlook in 2012 tells how the waterfall came to be: a goddess they had brought to the hills ate through a rock, and from the hole poured the Khandadhara, the split-rock stream, which gave the people water."
+    },
+    {
+      "heading": "Mining and protests",
+      "body": "The hills hold large deposits of iron ore. In 2005 the Korean steel company POSCO signed a memorandum of understanding with the Odisha government and sought a mining lease of about 2,500 hectares in the Khandadhar range for its proposed steel plant in Jagatsinghpur. The Pauri Bhuyan and other residents protested, warning that the waterfall would dry up, and the matter went to court.\n\nPOSCO later dropped out, but mining in the area passed to the state-owned Odisha Mining Corporation. Residents and the Khandadhar Suraksha Samiti have continued to protest, saying the corporation draws water from the head of the falls for its mines and colonies and that the flow has dropped sharply; they have asked that no mining be allowed within 25 km of the falls."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Stream",
+      "value": "Korapani Nala"
+    },
+    {
+      "label": "Height",
+      "value": "244 m (801 ft), single drop"
+    },
+    {
+      "label": "Near",
+      "value": "Nandapani, about 19 km from Bonaigarh"
+    },
+    {
+      "label": "From Rourkela",
+      "value": "About 104 km by road"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Khandadhar",
+      "url": "https://sundargarh.odisha.gov.in/en/node/47555",
+      "publisher": "Sundargarh district administration"
+    },
+    {
+      "title": "The Death Of A Waterfall (June 2012)",
+      "url": "https://www.outlookindia.com/society/the-death-of-a-waterfall-news-281092",
+      "publisher": "Outlook"
+    },
+    {
+      "title": "Fight for Khandadhar",
+      "url": "https://www.downtoearth.org.in/mining/fight-for-khandadhar-53257",
+      "publisher": "Down To Earth"
+    },
+    {
+      "title": "Khandadhar hill: land conflict for mining",
+      "url": "https://www.landconflictwatch.org/conflicts/khandadhar-hill-land-conflict-for-mining",
+      "publisher": "Land Conflict Watch"
+    },
+    {
+      "title": "While mining giants rejoice, Adivasis are left with no water (17 July 2018)",
+      "url": "https://www.newslaundry.com/amp/story/2018%2F07%2F17%2Fmining-odisha-adivasi-water-diversion",
+      "publisher": "Newslaundry"
+    },
+    {
+      "title": "Khandadhar Falls (Sundargarh)",
+      "url": "https://en.wikipedia.org/wiki/Khandadhar_Falls_(Sundargarh)",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "updated": "2026-12-01"
+}

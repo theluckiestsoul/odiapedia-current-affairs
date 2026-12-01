@@ -1,0 +1,42 @@
+{
+  "district": "koraput",
+  "slug": "duduma-waterfall",
+  "name": "Duduma Waterfall",
+  "nameOd": "ଡୁଡୁମା ଜଳପ୍ରପାତ",
+  "kind": "Waterfall",
+  "lat": 18.5185,
+  "lon": 82.4536,
+  "summary": "Duduma Waterfall, also called Matsya Tirtha, is where the Machkund river drops into a deep gorge on the Odisha–Andhra Pradesh border in Koraput district. It is one of the highest waterfalls in India and its water drives the Machkund hydroelectric project at Onukudelli.",
+  "sections": [
+    {
+      "heading": "The falls",
+      "body": "Duduma is formed by the Machkund river, which runs through rough, hilly country and leaves it over a rocky outlet. The Koraput district administration and newspaper reports give its height as 175 metres (574 feet); the Government of India's Incredible India site gives 157 metres. Either way it is counted among the highest waterfalls in the country.\n\nThe falls lie on the state border and have two sub-falls, one dropping on the Odisha side and the other on the Andhra Pradesh side. Duduma is about 88 to 92 km from Koraput town and about 70 km south of Jeypore."
+    },
+    {
+      "heading": "Matsya Tirtha: the legend",
+      "body": "Locally the falls are known as Matsya Tirtha, the fish's holy place. The story told about it is that Vishnu, in his Matsya (fish) avatar, rescued the Vedas from the demon Hayagriva here, and that the waterfall was formed when he leaped out of the Machkund river. Machkund is a place of pilgrimage, linked by tradition with Matsya Kunda near Paderu in Andhra Pradesh."
+    },
+    {
+      "heading": "Machkund hydroelectric project",
+      "body": "The water of the Machkund river is held in a reservoir upstream and used to generate power at the Machkund (Duduma) Hydro Electric Project at Onukudelli, a small township that grew up around the project. The project is run jointly by the Odisha and Andhra Pradesh governments and has six units with an installed capacity of 120 MW."
+    },
+    {
+      "heading": "People and safety",
+      "body": "The Bonda, Gadaba and Paraja communities live in the hills around the falls. Duduma draws a large number of visitors every year, but residents have long complained about the lack of guard rails, toilets, drinking water and places to stay. In 2019 the Lamtaput block development officer said a watch tower would be built, the stairs repaired, and guard rails and viewing platforms put up. Experienced rock climbers sometimes try to reach the base of the falls from the opposite hill, a route that local people consider very strenuous."
+    }
+  ],
+  "facts": [
+    { "label": "River", "value": "Machkund" },
+    { "label": "Height", "value": "175 m (district administration); 157 m (Incredible India)" },
+    { "label": "Block", "value": "Lamtaput" },
+    { "label": "From Koraput", "value": "About 88–92 km" },
+    { "label": "Power", "value": "Machkund hydroelectric project, 120 MW" }
+  ],
+  "sources": [
+    { "title": "Machhkund (Duduma)", "url": "https://koraput.odisha.gov.in/tourism/tourist-places/machhkund-duduma", "publisher": "Koraput district administration" },
+    { "title": "Duduma Waterfall", "url": "https://www.incredibleindia.gov.in/en/odisha/koraput/duduma-waterfall", "publisher": "Incredible India, Ministry of Tourism" },
+    { "title": "Lack of safety measures at Duduma Waterfalls raises concern (16 January 2019)", "url": "https://www.orissapost.com/lack-of-safety-measures-at-duduma-waterfalls-raises-concern/", "publisher": "OrissaPOST" },
+    { "title": "Duduma Waterfalls", "url": "https://en.wikipedia.org/wiki/Duduma_Waterfalls", "publisher": "Wikipedia" }
+  ],
+  "updated": "2026-12-01"
+}

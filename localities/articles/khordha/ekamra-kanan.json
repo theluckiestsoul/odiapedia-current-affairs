@@ -1,0 +1,66 @@
+{
+  "district": "khordha",
+  "slug": "ekamra-kanan",
+  "name": "Ekamra Kanan",
+  "nameOd": "ଏକାମ୍ର କାନନ",
+  "kind": "Botanical garden and park",
+  "town": "bhubaneswar",
+  "lat": 20.304,
+  "lon": 85.8036,
+  "summary": "Ekamra Kanan is the botanical garden of the Regional Plant Resource Centre at Nayapalli, Bhubaneswar: a 500-acre park opened in 1985 that is the biggest in the city, known above all for its cactus and succulent collection and its winter flower show.",
+  "sections": [
+    {
+      "heading": "The garden and the research centre",
+      "body": "Ekamra Kanan was set up in 1985 as a recreational garden and a green lung for the new capital. It belongs to the Regional Plant Resource Centre (RPRC), a research and development organisation of the Odisha government's Forest, Environment and Climate Change Department, which is itself often called Ekamrakanan after the garden. The park covers about 500 acres at Nayapalli and is the largest park in Bhubaneswar and one of the city's most visited places.\n\nBehind the public garden the RPRC runs research on conserving plant resources, especially of the Eastern Ghats and Odisha, and keeps germplasm banks of different plant groups."
+    },
+    {
+      "heading": "What is in it",
+      "body": "The RPRC is best known for its collection of cacti and succulents, which includes a large number of hybrid cacti; the garden is also called the cactus garden. Other sections include a cactus and succulent house, the Jagannath Vatika, a fragrance garden, a hibiscus garden, a garden of rare, endangered and threatened (RET) plants, a rose garden and a medicinal plant garden.\n\nFor visitors there is a children's park with play equipment, boating and a musical fountain, and the park holds a large flower show in winter."
+    },
+    {
+      "heading": "Upkeep and complaints",
+      "body": "Because it is so heavily used, the garden has often been in the local news. Residents and visitors complained in 2017 that it was not being looked after properly, and newspapers have reported on neglect of the grounds and on protests after a sudden rise in the entry fee."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Opened",
+      "value": "1985"
+    },
+    {
+      "label": "Area",
+      "value": "About 500 acres"
+    },
+    {
+      "label": "Run by",
+      "value": "Regional Plant Resource Centre, Forest Department, Odisha"
+    },
+    {
+      "label": "Known for",
+      "value": "Cactus and succulent collection, winter flower show"
+    }
+  ],
+  "sources": [
+    {
+      "title": "History",
+      "url": "https://rprcbbsr.in/about-us/history",
+      "publisher": "Regional Plant Resource Centre"
+    },
+    {
+      "title": "Research & Activity Report 2012-18",
+      "url": "https://rprcbbsr.in/pdf/research-&-activity-report-2012-18.pdf",
+      "publisher": "Regional Plant Resource Centre"
+    },
+    {
+      "title": "Ekamra Kanan",
+      "url": "https://visit.bhubaneswar.me/parks-recreation/ekamra-kanan",
+      "publisher": "Visit Bhubaneswar"
+    },
+    {
+      "title": "Ekamra Kanan",
+      "url": "https://en.wikipedia.org/wiki/Ekamra_Kanan",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "updated": "2026-12-01"
+}
