@@ -1,0 +1,79 @@
+{
+  "district": "khordha",
+  "slug": "golabai",
+  "name": "Golabai",
+  "nameOd": "ଗୋଳବାଇ",
+  "kind": "Archaeological site",
+  "lat": 20.0292,
+  "lon": 85.5561,
+  "summary": "Golabai, or Golbai Sasan, is a village in Khordha district whose settlement mound has yielded a Neolithic, Chalcolithic and Iron Age sequence, making it one of the key sites for the early farming and copper-using cultures of coastal Odisha.",
+  "sections": [
+    {
+      "heading": "The site",
+      "body": "Golbai Sasan lies in Khordha district, about 60 km southwest of Bhubaneswar, on the northern bank of the Mandakini, locally called the Malaguni. The Mandakini joins the Daya, which drains into Chilika Lake; a 2020 paper by a Deccan College team puts Chilika about 20 km and the Bay of Bengal about 30 km away in a straight line. Across the river stands the Early Historic fortified settlement of Talapada, and beside the site rises a low lateritic hill called Gangapahad, where the same team reported Middle Palaeolithic stone tools, rock-cut caves used by Jains, and an Odia inscription. An Iron Age study from Sambalpur University calls Golbai the place where a 'Ferro-Chalcolithic' phase was first reported in coastal Odisha, and a 2017 OrissaPOST report on the Badajallarpur excavation compared that site's pottery with finds from Golabai Sasan and Suabarei."
+    },
+    {
+      "heading": "Excavations",
+      "body": "The first large excavation was carried out by the Excavation Branch of the Archaeological Survey of India, Bhubaneswar, under B.K. Sinha; his report in Puratattva (1992-93) gives the district as Puri. Sinha recorded 13 circular huts, 3.9 to 7.9 m across, with central partitions marked by small postholes, along with fish-vertebra earrings and human-like terracotta figurines. A Deccan College team led by R.K. Mohanty took section samples in 2003, explored Golbai Sasan, Talapada and the surrounding area in 2010-11, and opened two large stepped trenches in 2011, the most extensive digging at the site so far. It found a habitation sequence about 9 to 10 m deep, from about 2 m below the surface to 7 m above it. Archaeobotanists, including a team from UCL, later studied the plant remains from these trenches."
+    },
+    {
+      "heading": "Periods and finds",
+      "body": "The settlement begins in the Neolithic with hand-made red and grey ware, worked bone tools, postholes and possible clay floors. In the Chalcolithic, people used bone, antler and copper tools, including bone harpoons and digging sticks, and pottery with red, black and chocolate slips; the Early Iron Age layers show a decline. An Orissa Historical Research Journal article lists stone celts, adzes and chisels, bone points up to 27 cm long, arrowheads and harpoons, and copper bangles, rings, a chisel and a fishing hook. It reads the many woodworking adzes, and the river link to Chilika, as a sign that Golbai was a boat-building centre and calls it the only excavated site with such evidence so far.\n\nThe dates are disputed. The same article gives Period I (Neolithic) as about 1600 BCE, the Chalcolithic as about 1400 to 900 BCE and the Iron Age as about 900 to 800 BCE, and says a C14 date takes the earliest level back to 2300 BCE. Later radiocarbon dating of single rice grains from the 2011 trenches puts the whole sequence at about 3450 to 2850 years before present, with the shift from Neolithic to Chalcolithic around 3100 years ago, and the authors treat the older charcoal dates as unreliable. Rice dominates the plant remains, mostly of the domesticated type, along with pulses such as mung bean and horse gram, millets, and fruit such as jujube."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Also called",
+      "value": "Golbai Sasan"
+    },
+    {
+      "label": "River",
+      "value": "Mandakini (Malaguni), a tributary of the Daya"
+    },
+    {
+      "label": "Periods",
+      "value": "Neolithic, Chalcolithic, Early Iron Age"
+    },
+    {
+      "label": "Radiocarbon range (2011 trenches)",
+      "value": "About 3450 to 2850 years before present"
+    },
+    {
+      "label": "Excavated by",
+      "value": "ASI (B.K. Sinha); Deccan College (R.K. Mohanty)"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Archaeobotanical Investigations into Golbai Sasan and Gopalpur, Two Neolithic-Chalcolithic Settlements of Odisha",
+      "url": "https://discovery-pp.ucl.ac.uk/10052966/1/India-%20Odisha%20Chalcolithic-%20KingwellBanham%20et%20al%202018.pdf",
+      "publisher": "Ancient Asia 9:5 (2018), via UCL Discovery"
+    },
+    {
+      "title": "Archaeology and the Maritime History of Ancient Orissa",
+      "url": "https://magazines.odisha.gov.in/Journal/Journal2/pdf/ohrj-014.pdf",
+      "publisher": "Orissa Historical Research Journal, Vol. XLVII, No. 2"
+    },
+    {
+      "title": "Discovery of A Middle Palaeolithic Locality Near Golbai Sasan, Khurda District, Odisha: Towards New Direction",
+      "url": "https://www.heritageuniversityofkerala.com/JournalPDF/Volume8.2/6.pdf",
+      "publisher": "Heritage: Journal of Multidisciplinary Studies in Archaeology 8.2 (2020)"
+    },
+    {
+      "title": "Amudda: An Iron Age Megalithic Habitation Site in the Middle Mahanadi Valley, Odisha",
+      "url": "https://www.heritageuniversityofkerala.com/JournalPDF/Volume5/65.pdf",
+      "publisher": "Heritage: Journal of Multidisciplinary Studies in Archaeology 5 (2017)"
+    },
+    {
+      "title": "Ancient Composite Materials: An Experimental Approach to 'Artificial Laterite' from Early Historic Population Centers in Odisha",
+      "url": "https://anthro.ucla.edu/wp-content/uploads/2025/11/2017-smith-and-mohanty-ancient-composites.pdf",
+      "publisher": "Monica L. Smith and R.K. Mohanty (2017), UCLA Anthropology"
+    },
+    {
+      "title": "ASI unearths new Chalcolithic site at Badajallarpur (24 May 2017)",
+      "url": "https://www.orissapost.com/?p=74900",
+      "publisher": "OrissaPOST"
+    }
+  ],
+  "updated": "2026-12-02"
+}

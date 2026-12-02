@@ -165,36 +165,40 @@
   "district": "khordha",
   "slug": "golabai",
   "name": "Golabai",
-  "status": "candidate",
+  "status": "published",
   "nameOd": "ଗୋଳବାଇ",
   "kind": "Archaeological site",
-  "lat": 20.0225,
-  "lon": 85.55,
+  "lat": 20.0292,
+  "lon": 85.5561,
   "source": "wikidata",
-  "sourceRef": "Q5578345"
+  "sourceRef": "Q5578345",
+  "rev": "2026-12-02"
  },
  {
   "district": "sambalpur",
   "slug": "jrd-tata-jubilee-park",
   "name": "JRD Tata Jubilee Park",
-  "status": "candidate",
+  "status": "thin",
   "kind": "Park",
   "lat": 21.8017,
   "lon": 83.8639,
   "source": "wikidata",
-  "sourceRef": "Q52985396"
+  "sourceRef": "Q52985396",
+  "rev": "2026-12-02",
+  "note": "Park is in Belpahar (Gumadera), Jharsuguda district, not Sambalpur; only Wikipedia describes it (renamed and reopened 3 Mar 2017 by TRL Krosaki). No official, news or other independent source found; Jharsuguda district site could not be fetched."
  },
  {
   "district": "khordha",
   "slug": "chandaka-elephant-sanctuary",
   "name": "Chandaka Elephant Sanctuary",
-  "status": "candidate",
+  "status": "published",
   "nameOd": "ଚନ୍ଦକା ହାତୀ ଅଭୟାରଣ୍ୟ",
-  "kind": "Protected area",
-  "lat": 20.3667,
-  "lon": 85.7667,
+  "kind": "Wildlife sanctuary",
+  "lat": 20.35,
+  "lon": 85.67,
   "source": "wikidata",
-  "sourceRef": "Q5070917"
+  "sourceRef": "Q5070917",
+  "rev": "2026-12-02"
  },
  {
   "district": "dhenkanal",

@@ -1,0 +1,84 @@
+{
+  "district": "khordha",
+  "slug": "chandaka-elephant-sanctuary",
+  "name": "Chandaka Elephant Sanctuary",
+  "nameOd": "ଚନ୍ଦକା ହାତୀ ଅଭୟାରଣ୍ୟ",
+  "kind": "Wildlife sanctuary",
+  "lat": 20.35,
+  "lon": 85.67,
+  "summary": "Chandaka-Dampara Wildlife Sanctuary, on the north-western edge of Bhubaneswar, was set up to protect wild elephants and their forest; its elephant numbers fell sharply as the capital grew around it, and the 2024 census counted 40.",
+  "sections": [
+    {
+      "heading": "The sanctuary",
+      "body": "The sanctuary lies on the north-western fringe of Bhubaneswar, about 20 km by road from the city, and is run by the Chandaka (Wildlife) Division of the Forest Department. The state's wildlife portal says it was declared mainly to preserve wild elephants and their habitat, gives the date of notification as 30 December 1985 and the notified area as 193.39 sq km, and lists 57 villages, 40 in Khordha district and 17 in Cuttack district. News reports instead say it was declared an elephant sanctuary in 1982, and some recent reports give the area as 175.79 sq km.\n\nThe Key Biodiversity Areas factsheet describes a compact block of forest west of the Cuttack-Khurda road between Barang and Chhatabar, on undulating ground with small hills up to 202 m. It has no perennial stream; the Kumarkhunti reservoir, about 100 ha, is the only water body inside that holds water for wildlife through the summer. The same factsheet records leopard, wild dog, spotted deer, barking deer, sloth bear, pythons and monitor lizards, and notes that the reservoir once held a large breeding colony of Asian openbill storks."
+    },
+    {
+      "heading": "Elephants",
+      "body": "Chandaka's elephant count has fallen steeply. Ommcom News reports that 182 elephants lived in the sanctuary in 1983. Divisional census figures quoted by OdishaBytes in 2018 show about 83 in May 1999, 62 in 2002, 67 in 2007, 23 in 2010, 24 in 2012 and 8 in 2015; a 2020 OdishaBytes report gives somewhat different figures for some years and said only five elephants then lived inside. Sambad English reported that only one elephant was spotted during the 2017 census.\n\nNumbers have since recovered somewhat. In October 2023 Sambad English reported 38 elephants, 16 of them in the Bharatpur area of Bhubaneswar, and the November 2024 census counted 40, down from 45 in May that year: 16 in Bharatpur, 14 in Chandaka range and 5 each in Haladia and Dampara ranges. Chandaka was among the divisions that recorded a significant rise in the statewide census of May 2024. Experts and officials blame urbanisation, houses and brick kilns along the boundary, tree felling, highways through the forest and food scarcity for the decline."
+    },
+    {
+      "heading": "Tigers, leopards and visitors",
+      "body": "Sambad English reported in October 2023 that no tiger was found in the sanctuary during the tiger census, with 16 camera traps at places such as Dampara, Godibari and Kuasar; leopards were last seen in 2020-21. The wildlife portal lists camping suites at Godibari, cottages and a viewpoint at Deras, watch towers that may be used in daytime only, nature trails near Godibari and Deras, and an interpretation centre at Godibari. The DFO's office is at Gajavihar, Barmunda, in Bhubaneswar."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Notified",
+      "value": "30 December 1985 per the state portal; news reports say 1982"
+    },
+    {
+      "label": "Area",
+      "value": "193.39 sq km (state portal)"
+    },
+    {
+      "label": "Districts",
+      "value": "Khordha and Cuttack"
+    },
+    {
+      "label": "Elephants (Nov 2024 census)",
+      "value": "40"
+    },
+    {
+      "label": "Managed by",
+      "value": "Chandaka (Wildlife) Division"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Chandaka-Damapara Wildlife Sanctuary",
+      "url": "https://entrytickets-wildlife.odisha.gov.in/view_details/4",
+      "publisher": "Odisha Forest Department wildlife portal"
+    },
+    {
+      "title": "Chandaka - Dampara Wildlife Sanctuary (18334) India, Asia",
+      "url": "https://www.keybiodiversityareas.org/site/factsheet/18334",
+      "publisher": "Key Biodiversity Areas"
+    },
+    {
+      "title": "Dwindling Elephant Population In Chandaka Worries Wildlife Experts (12 July 2018)",
+      "url": "https://odishabytes.com/dwindling-elephant-population-chandaka-worries-wildlife-experts/",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "Only Five Elephants Left In Odisha's Chandaka Elephant Sanctuary (22 July 2020)",
+      "url": "https://odishabytes.com/only-five-elephants-left-in-odishas-chandaka-elephant-sanctuary/",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "Odisha's Chandaka sanctuary becomes tiger-less! (27 October 2023)",
+      "url": "https://sambadenglish.com/odishas-chandaka-sanctuary-becomes-tiger-less",
+      "publisher": "Sambad English"
+    },
+    {
+      "title": "Elephant Population Declines In Chandaka-Dampara Elephant Sanctuary (20 November 2024)",
+      "url": "https://ommcomnews.com/odisha-news/elephant-population-declines-in-chandaka-dampara-elephant-sanctuary/",
+      "publisher": "Ommcom News"
+    },
+    {
+      "title": "Odisha: Elephant population rises by 122 to 2,098 in seven years (5 June 2024)",
+      "url": "https://www.orissapost.com/odisha-elephant-population-rises-by-122-to-2098-in-seven-years/",
+      "publisher": "OrissaPOST"
+    }
+  ],
+  "updated": "2026-12-02"
+}
