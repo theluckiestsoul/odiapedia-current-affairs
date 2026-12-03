@@ -46,8 +46,18 @@
             "od": "ଓଡ଼ିଶାରେ ମିଲରମାନଙ୍କ ପାଇଁ ଅତିରିକ୍ତ ମିଲିଂ ଚାର୍ଜ କେଉଁ ଋତୁରୁ ଲାଗୁ ହେବ ?"
           },
           "options": {
-            "en": ["2024-25 rabi season", "2025-26 kharif marketing season", "2026-27 kharif marketing season", "2026-27 rabi season"],
-            "od": ["୨୦୨୪-୨୫ ରବି ଋତୁ", "୨୦୨୫-୨୬ ଖରିଫ ବିପଣନ ଋତୁ", "୨୦୨୬-୨୭ ଖରିଫ ବିପଣନ ଋତୁ", "୨୦୨୬-୨୭ ରବି ଋତୁ"]
+            "en": [
+              "2024-25 rabi season",
+              "2025-26 kharif marketing season",
+              "2026-27 kharif marketing season",
+              "2026-27 rabi season"
+            ],
+            "od": [
+              "୨୦୨୪-୨୫ ରବି ଋତୁ",
+              "୨୦୨୫-୨୬ ଖରିଫ ବିପଣନ ଋତୁ",
+              "୨୦୨୬-୨୭ ଖରିଫ ବିପଣନ ଋତୁ",
+              "୨୦୨୬-୨୭ ରବି ଋତୁ"
+            ]
           },
           "answer": 1,
           "why": {
@@ -61,8 +71,18 @@
             "od": "ମୁଖ୍ୟମନ୍ତ୍ରୀ କେବେ ସୁଦ୍ଧା ସମସ୍ତ ଚାଉଳ ଉଠାଣ ସମ୍ପୂର୍ଣ୍ଣ କରିବାକୁ ନିର୍ଦ୍ଦେଶ ଦେଇଛନ୍ତି ?"
           },
           "options": {
-            "en": ["January", "February", "April", "June"],
-            "od": ["ଜାନୁଆରୀ", "ଫେବୃଆରୀ", "ଏପ୍ରିଲ", "ଜୁନ"]
+            "en": [
+              "January",
+              "February",
+              "April",
+              "June"
+            ],
+            "od": [
+              "ଜାନୁଆରୀ",
+              "ଫେବୃଆରୀ",
+              "ଏପ୍ରିଲ",
+              "ଜୁନ"
+            ]
           },
           "answer": 2,
           "why": {
@@ -113,13 +133,114 @@
             "od": "୨୪ ଡିସେମ୍ବର ୨୦୨୬ରେ ଭାରତ-ଶ୍ରୀଲଙ୍କା T-20 ଅନ୍ତର୍ଜାତୀୟ ମ୍ୟାଚ ହେବାକୁ ଥିବା ବାରବାଟୀ ଷ୍ଟାଡିୟମ କେଉଁଠି ଅବସ୍ଥିତ ?"
           },
           "options": {
-            "en": ["Bhubaneswar", "Cuttack", "Rourkela", "Sambalpur"],
-            "od": ["ଭୁବନେଶ୍ୱର", "କଟକ", "ରାଉରକେଲା", "ସମ୍ବଲପୁର"]
+            "en": [
+              "Bhubaneswar",
+              "Cuttack",
+              "Rourkela",
+              "Sambalpur"
+            ],
+            "od": [
+              "ଭୁବନେଶ୍ୱର",
+              "କଟକ",
+              "ରାଉରକେଲା",
+              "ସମ୍ବଲପୁର"
+            ]
           },
           "answer": 1,
           "why": {
             "en": "Barabati Stadium is in Cuttack.",
             "od": "ବାରବାଟୀ ଷ୍ଟାଡିୟମ କଟକରେ ଅବସ୍ଥିତ ।"
+          }
+        }
+      ]
+    },
+    {
+      "scope": "national",
+      "category": "Polity",
+      "headline": {
+        "en": "Rajya Sabha takes up women's reservation and delimitation Bills passed by Lok Sabha",
+        "od": "ଲୋକସଭାରେ ପାରିତ ମହିଳା ସଂରକ୍ଷଣ ଓ ପରିସୀମନ ବିଲ୍ ଉପରେ ରାଜ୍ୟସଭାରେ ଆଲୋଚନା"
+      },
+      "what": {
+        "en": "On 2 December the Rajya Sabha took up three Bills for consideration and passing: the Constitution (One Hundred and Thirty-Second) Amendment Bill, 2026, the Delimitation Bill and the Union Territories Laws (Amendment) Bill. The Lok Sabha had passed them on 1 December. Law and Justice Minister Arjun Ram Meghwal moved the Constitution Amendment Bill and the Delimitation Bill, and Minister of State for Home Nityanand Rai moved the Union Territories Bill. Meghwal said the Constitution amendment, known as the Nari Shakti Vandan Adhiniyam, aims to honor and empower women, and that with the proposed 50 per cent increase in seats and the delimitation exercise, one-third of all seats will be reserved for women. Prime Minister Narendra Modi called 33% reservation for women the single biggest decision to empower women since independence and urged all Rajya Sabha members to pass the Bills unanimously. The Bills now need the Rajya Sabha's approval.",
+        "od": "୨ ଡିସେମ୍ବରରେ ରାଜ୍ୟସଭା ତିନୋଟି ବିଲ୍ ବିଚାର ଓ ପାରିତ ପାଇଁ ଆଲୋଚନାକୁ ନେଇଛି: ସମ୍ବିଧାନ (ଏକଶହ ବତିଶତମ ସଂଶୋଧନ) ବିଲ୍, ୨୦୨୬, ପରିସୀମନ ବିଲ୍ ଏବଂ କେନ୍ଦ୍ରଶାସିତ ଅଞ୍ଚଳ ଆଇନ (ସଂଶୋଧନ) ବିଲ୍ । ଲୋକସଭା ୧ ଡିସେମ୍ବରରେ ଏହି ବିଲ୍ ପାରିତ କରିଥିଲା । ଆଇନ ଓ ନ୍ୟାୟ ମନ୍ତ୍ରୀ ଅର୍ଜୁନ ରାମ ମେଘୱାଲ ସମ୍ବିଧାନ ସଂଶୋଧନ ବିଲ୍ ଓ ପରିସୀମନ ବିଲ୍ ଉପସ୍ଥାପନ କରିଥିବା ବେଳେ ଗୃହ ରାଷ୍ଟ୍ରମନ୍ତ୍ରୀ ନିତ୍ୟାନନ୍ଦ ରାୟ କେନ୍ଦ୍ରଶାସିତ ଅଞ୍ଚଳ ବିଲ୍ ଉପସ୍ଥାପନ କରିଥିଲେ । ମେଘୱାଲ କହିଥିଲେ ଯେ ନାରୀ ଶକ୍ତି ବନ୍ଦନ ଅଧିନିୟମ ଭାବେ ପରିଚିତ ଏହି ସମ୍ବିଧାନ ସଂଶୋଧନର ଲକ୍ଷ୍ୟ ମହିଳାଙ୍କୁ ସମ୍ମାନ ଓ ସଶକ୍ତ କରିବା, ଏବଂ ପ୍ରସ୍ତାବିତ ୫୦ ପ୍ରତିଶତ ଆସନ ବୃଦ୍ଧି ଓ ପରିସୀମନ ପରେ ମୋଟ ଆସନର ଏକ-ତୃତୀୟାଂଶ ମହିଳାଙ୍କ ପାଇଁ ସଂରକ୍ଷିତ ହେବ । ପ୍ରଧାନମନ୍ତ୍ରୀ ନରେନ୍ଦ୍ର ମୋଦୀ ମହିଳାଙ୍କୁ ୩୩% ସଂରକ୍ଷଣକୁ ସ୍ୱାଧୀନତା ପରେ ମହିଳା ସଶକ୍ତିକରଣ ପାଇଁ ସବୁଠୁ ବଡ଼ ନିଷ୍ପତ୍ତି ବୋଲି କହି ରାଜ୍ୟସଭାର ସମସ୍ତ ସଦସ୍ୟଙ୍କୁ ସର୍ବସମ୍ମତିରେ ବିଲ୍ ପାରିତ କରିବାକୁ ଆହ୍ୱାନ ଦେଇଛନ୍ତି । ଏବେ ଏହି ବିଲ୍ ପାଇଁ ରାଜ୍ୟସଭାର ଅନୁମୋଦନ ଆବଶ୍ୟକ ।"
+      },
+      "why": {
+        "en": "How a Constitution Amendment Bill moves through both Houses, women's reservation and delimitation are core Polity topics in OPSC and OSSC papers.",
+        "od": "ସମ୍ବିଧାନ ସଂଶୋଧନ ବିଲ୍ ଦୁଇ ଗୃହରେ କିପରି ପାରିତ ହୁଏ, ମହିଳା ସଂରକ୍ଷଣ ଓ ପରିସୀମନ OPSC ଓ OSSC ପରୀକ୍ଷାର ରାଜନୀତି ବିଜ୍ଞାନ ଅଂଶର ମୁଖ୍ୟ ବିଷୟ ।"
+      },
+      "facts": [
+        {
+          "en": "Lok Sabha passed the Bills: 1 December 2026; Rajya Sabha took them up: 2 December 2026",
+          "od": "ଲୋକସଭାରେ ପାରିତ: ୧ ଡିସେମ୍ବର ୨୦୨୬; ରାଜ୍ୟସଭାରେ ଆଲୋଚନା ଆରମ୍ଭ: ୨ ଡିସେମ୍ବର ୨୦୨୬"
+        },
+        {
+          "en": "Moved in Rajya Sabha by Law Minister Arjun Ram Meghwal and MoS Home Nityanand Rai",
+          "od": "ରାଜ୍ୟସଭାରେ ଉପସ୍ଥାପନ: ଆଇନ ମନ୍ତ୍ରୀ ଅର୍ଜୁନ ରାମ ମେଘୱାଲ ଓ ଗୃହ ରାଷ୍ଟ୍ରମନ୍ତ୍ରୀ ନିତ୍ୟାନନ୍ଦ ରାୟ"
+        },
+        {
+          "en": "One-third of total seats to be reserved for women after the proposed 50% seat increase and delimitation",
+          "od": "ପ୍ରସ୍ତାବିତ ୫୦% ଆସନ ବୃଦ୍ଧି ଓ ପରିସୀମନ ପରେ ମୋଟ ଆସନର ଏକ-ତୃତୀୟାଂଶ ମହିଳାଙ୍କ ପାଇଁ ସଂରକ୍ଷିତ"
+        },
+        {
+          "en": "Leader of Opposition in Rajya Sabha: Mallikarjun Kharge",
+          "od": "ରାଜ୍ୟସଭାରେ ବିରୋଧୀ ଦଳ ନେତା: ମଲ୍ଲିକାର୍ଜୁନ ଖଡ଼ଗେ"
+        }
+      ],
+      "image": null,
+      "source": {
+        "title": "News On AIR: Rajya Sabha takes up three key Bills for consideration and passing; PM Modi urges MPs to rise above politics and unanimously pass bills",
+        "url": "https://newsonair.gov.in/rajya-sabha-takes-up-three-key-bills-for-consideration-and-passing-pm-modi-urges-mps-to-rise-above-politics-and-unanimously-pass-bills/"
+      },
+      "questions": [
+        {
+          "q": {
+            "en": "Which Union Minister moved the Constitution (132nd Amendment) Bill, 2026 in the Rajya Sabha?",
+            "od": "ରାଜ୍ୟସଭାରେ ସମ୍ବିଧାନ (୧୩୨ତମ ସଂଶୋଧନ) ବିଲ୍, ୨୦୨୬ କେଉଁ କେନ୍ଦ୍ରମନ୍ତ୍ରୀ ଉପସ୍ଥାପନ କରିଥିଲେ ?"
+          },
+          "options": {
+            "en": [
+              "Amit Shah",
+              "Arjun Ram Meghwal",
+              "Nityanand Rai",
+              "Kiren Rijiju"
+            ],
+            "od": [
+              "ଅମିତ ଶାହ",
+              "ଅର୍ଜୁନ ରାମ ମେଘୱାଲ",
+              "ନିତ୍ୟାନନ୍ଦ ରାୟ",
+              "କିରେନ ରିଜିଜୁ"
+            ]
+          },
+          "answer": 1,
+          "why": {
+            "en": "Law and Justice Minister Arjun Ram Meghwal moved the Constitution Amendment Bill and the Delimitation Bill.",
+            "od": "ଆଇନ ଓ ନ୍ୟାୟ ମନ୍ତ୍ରୀ ଅର୍ଜୁନ ରାମ ମେଘୱାଲ ସମ୍ବିଧାନ ସଂଶୋଧନ ବିଲ୍ ଓ ପରିସୀମନ ବିଲ୍ ଉପସ୍ଥାପନ କରିଥିଲେ ।"
+          }
+        },
+        {
+          "q": {
+            "en": "Under the Constitution (132nd Amendment) Bill, 2026, what share of total seats is to be reserved for women?",
+            "od": "ସମ୍ବିଧାନ (୧୩୨ତମ ସଂଶୋଧନ) ବିଲ୍, ୨୦୨୬ ଅନୁସାରେ ମୋଟ ଆସନର କେତେ ଅଂଶ ମହିଳାଙ୍କ ପାଇଁ ସଂରକ୍ଷିତ ହେବ ?"
+          },
+          "options": {
+            "en": [
+              "One-fourth",
+              "One-third",
+              "One-half",
+              "One-fifth"
+            ],
+            "od": [
+              "ଏକ-ଚତୁର୍ଥାଂଶ",
+              "ଏକ-ତୃତୀୟାଂଶ",
+              "ଅଧା",
+              "ଏକ-ପଞ୍ଚମାଂଶ"
+            ]
+          },
+          "answer": 1,
+          "why": {
+            "en": "One-third (33%) of the total seats will be reserved for women.",
+            "od": "ମୋଟ ଆସନର ଏକ-ତୃତୀୟାଂଶ (୩୩%) ମହିଳାଙ୍କ ପାଇଁ ସଂରକ୍ଷିତ ହେବ ।"
           }
         }
       ]
@@ -165,8 +286,18 @@
             "od": "୨ ଡିସେମ୍ବର ୨୦୨୬ରେ କିଏ ଡିଆରଡିଓର ଅଧ୍ୟକ୍ଷ ଭାବେ ଦାୟିତ୍ୱ ନେଲେ ?"
           },
           "options": {
-            "en": ["Dr Samir V. Kamat", "Dr Jagannath Nayak", "Rajesh Kumar Singh", "Dr G. Satheesh Reddy"],
-            "od": ["ଡକ୍ଟର ସମୀର ଭି. କାମତ", "ଡକ୍ଟର ଜଗନ୍ନାଥ ନାୟକ", "ରାଜେଶ କୁମାର ସିଂହ", "ଡକ୍ଟର ଜି. ସତୀଶ ରେଡ୍ଡୀ"]
+            "en": [
+              "Dr Samir V. Kamat",
+              "Dr Jagannath Nayak",
+              "Rajesh Kumar Singh",
+              "Dr G. Satheesh Reddy"
+            ],
+            "od": [
+              "ଡକ୍ଟର ସମୀର ଭି. କାମତ",
+              "ଡକ୍ଟର ଜଗନ୍ନାଥ ନାୟକ",
+              "ରାଜେଶ କୁମାର ସିଂହ",
+              "ଡକ୍ଟର ଜି. ସତୀଶ ରେଡ୍ଡୀ"
+            ]
           },
           "answer": 1,
           "why": {
@@ -180,8 +311,18 @@
             "od": "ସ୍ୱଦେଶୀ ଫାଇବର ଅପ୍ଟିକ ଜାଇରୋସ୍କୋପ ବିକଶିତ ହୋଇଥିବା ରିସର୍ଚ୍ଚ ସେଣ୍ଟର ଇମାରତ (RCI) କେଉଁଠି ଅବସ୍ଥିତ ?"
           },
           "options": {
-            "en": ["Bengaluru", "Pune", "Hyderabad", "Chandipur"],
-            "od": ["ବେଙ୍ଗାଲୁରୁ", "ପୁଣେ", "ହାଇଦ୍ରାବାଦ", "ଚାନ୍ଦିପୁର"]
+            "en": [
+              "Bengaluru",
+              "Pune",
+              "Hyderabad",
+              "Chandipur"
+            ],
+            "od": [
+              "ବେଙ୍ଗାଲୁରୁ",
+              "ପୁଣେ",
+              "ହାଇଦ୍ରାବାଦ",
+              "ଚାନ୍ଦିପୁର"
+            ]
           },
           "answer": 2,
           "why": {
@@ -232,8 +373,18 @@
             "od": "ରୟାଲ ସୋସାଇଟିର ପ୍ରଥମ ଭାରତୀୟ ଫରେନ ସେକ୍ରେଟାରୀ ପ୍ରଫେସର କେ. ବିଜୟରାଘବନ କେଉଁ ଜୀବ ଉପରେ ଗବେଷଣା ପାଇଁ ପରିଚିତ ?"
           },
           "options": {
-            "en": ["Zebrafish", "The fruit fly Drosophila", "The roundworm C. elegans", "The house mouse"],
-            "od": ["ଜେବ୍ରାଫିସ", "ଫଳ ମାଛି ଡ୍ରୋସୋଫିଲା", "ଗୋଲକୃମି ସି. ଏଲିଗାନ୍ସ", "ଘରମୂଷା"]
+            "en": [
+              "Zebrafish",
+              "The fruit fly Drosophila",
+              "The roundworm C. elegans",
+              "The house mouse"
+            ],
+            "od": [
+              "ଜେବ୍ରାଫିସ",
+              "ଫଳ ମାଛି ଡ୍ରୋସୋଫିଲା",
+              "ଗୋଲକୃମି ସି. ଏଲିଗାନ୍ସ",
+              "ଘରମୂଷା"
+            ]
           },
           "answer": 1,
           "why": {
