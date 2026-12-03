@@ -1674,14 +1674,14 @@
  {
   "district": "jharsuguda",
   "slug": "puruna-basti",
-  "name": "Puruna Basti (Jharguda)",
-  "nameOd": "ପୁରୁଣା ବସ୍ତି (ଝାରଗୁଡ଼ା)",
+  "name": "Puruna Basti (Purunabasti)",
+  "nameOd": "ପୁରୁଣା ବସ୍ତି",
   "kind": "Old town locality",
   "town": "jharsuguda",
-  "status": "candidate",
+  "status": "researching",
   "source": "team",
   "demand": 3,
-  "note": "Searched on Odiapedia as \"purunabasti\" (Dec 2026); Kiran asked for it. The old settlement of Jharsuguda town, also called Jharguda. Lead: OrissaPOST, 27 Sep 2018, \"How Puruna Basti got its nomenclature 'Jharguda'\" (https://orissapost.com/how-puruna-basti-got-its-nomenclature-jharguda).",
+  "note": "Kiran asked for it (Dec 2026; searched as \"purunabasti\"). Old town of Jharsuguda. Draft article written from the Jharsuguda district site; needs a source from a second site (not OrissaPOST, per Kiran) before publishing.",
   "rev": "2026-12-03"
  }
 ]
