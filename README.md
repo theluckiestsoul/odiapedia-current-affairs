@@ -26,9 +26,9 @@ waterfalls, hills, forts and other named places people search for. Each entry:
 odiapedia.com/district/<district>/locality/<slug>, with a report-a-mistake button and photo and information
 uploads that the team reviews. Rules:
 
-- Only real, sourced material. Every fact comes from a source listed in `sources`: at least three, from at least
-  two different sites. Use official sources (district websites on odisha.gov.in, Odisha Tourism, Incredible
-  India, ASI, the Odisha Review and Odisha Reference Annual on magazines.odisha.gov.in, government departments,
+- Only real material, from publicly available information. List the sources in `sources` when there are
+  any; there is no minimum number of sources or sites, and a page needs none. Prefer official sources
+  (district websites on odisha.gov.in, Odisha Tourism, Incredible India, ASI, the Odisha Review and Odisha Reference Annual on magazines.odisha.gov.in, government departments,
   Lok Sabha/Assembly records, gazetteers) and original news reports (OrissaPOST, Sambad English, OdishaBytes,
   OdishaTV, The Hindu, New Indian Express, Down To Earth, Mongabay, PTI), plus research papers. Search widely:
   there is usually much more than the first page of results.

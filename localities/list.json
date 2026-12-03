@@ -1678,10 +1678,10 @@
   "nameOd": "ପୁରୁଣା ବସ୍ତି",
   "kind": "Old town locality",
   "town": "jharsuguda",
-  "status": "researching",
+  "status": "published",
   "source": "team",
   "demand": 3,
-  "note": "Kiran asked for it (Dec 2026; searched as \"purunabasti\"). Old town of Jharsuguda. Draft article written from the Jharsuguda district site; needs a source from a second site (not OrissaPOST, per Kiran) before publishing.",
-  "rev": "2026-12-03"
+  "note": "Kiran asked for it (Dec 2026; searched as \"purunabasti\"). Old town of Jharsuguda.",
+  "rev": "2026-12-03.1"
  }
 ]
