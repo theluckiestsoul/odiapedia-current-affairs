@@ -204,24 +204,27 @@
   "district": "dhenkanal",
   "slug": "kapilasa-wildlife-sanctuary",
   "name": "Kapilasa Wildlife Sanctuary",
-  "status": "candidate",
-  "kind": "Protected area",
+  "status": "published",
+  "kind": "Wildlife sanctuary",
   "lat": 20.7074,
   "lon": 85.8017,
   "source": "wikidata",
-  "sourceRef": "Q28174315"
+  "sourceRef": "Q28174315",
+  "rev": "2026-12-03",
+  "nameOd": "କପିଳାସ ବନ୍ୟପ୍ରାଣୀ ଅଭୟାରଣ୍ୟ"
  },
  {
   "district": "jharsuguda",
   "slug": "vikramkhol",
   "name": "Vikramkhol",
-  "status": "candidate",
+  "status": "rejected",
   "nameOd": "ବିକ୍ରମଖୋଲ",
   "kind": "Archaeological site",
   "lat": 21.85,
   "lon": 83.8,
   "source": "wikidata",
-  "sourceRef": "Q19899151"
+  "sourceRef": "Q19899151",
+  "note": "Covered by /monuments/n-or-68 (ASI monument N-OR-68, Vikramkhol inscriptions)"
  },
  {
   "district": "puri",
@@ -240,13 +243,15 @@
   "district": "puri",
   "slug": "golden-beach-puri",
   "name": "Golden Beach, Puri",
-  "status": "candidate",
+  "status": "published",
   "nameOd": "ପୁରୀ ବେଳାଭୂମି",
-  "kind": "Beach",
+  "kind": "Blue Flag beach",
   "lat": 19.7949,
   "lon": 85.825,
   "source": "wikidata",
-  "sourceRef": "Q7261228"
+  "sourceRef": "Q7261228",
+  "rev": "2026-12-03",
+  "town": "puri"
  },
  {
   "district": "khordha",

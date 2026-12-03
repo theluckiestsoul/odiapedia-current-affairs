@@ -1,0 +1,33 @@
+{
+  "name": "Golden Beach, Puri",
+  "nameOd": "ପୁରୀ ବେଳାଭୂମି",
+  "kind": "Blue Flag beach",
+  "summary": "Golden Beach is the 870-metre stretch of Puri's seafront, from Digabareni square to behind the Mayfair Hotel, that won the international Blue Flag eco-label in October 2020 as one of India's first eight Blue Flag beaches.",
+  "sections": [
+    {
+      "heading": "The Blue Flag stretch",
+      "body": "Puri's seafront runs the length of the town, and the part known as Golden Beach is a stretch of 870 metres from Digabareni square to the back of the Mayfair Hotel. It was developed as Odisha's pilot Blue Flag beach under the World Bank-funded Integrated Coastal Zone Management Project.\n\nThe Blue Flag is awarded by the Foundation for Environmental Education (FEE), based in Denmark, which has certified beaches since 1987. A beach has to meet 33 criteria in four groups: water quality, environmental management, environmental education, and safety. Golden Beach was put forward through the Union environment ministry's Beach Environment and Aesthetic Management System (BEAMS) programme, and on 11 October 2020 it was named one of eight Indian beaches to receive the label, along with Shivrajpur, Ghoghla, Kasarkod, Padubidri, Kappad, Rushikonda and Radhanagar. Puri district's Chandrabhaga beach had received the tag in 2019. The label is given each year, and in November 2025 OdishaTV reported that Golden Beach had kept it for 2025-26, the seventh year in a row."
+    },
+    {
+      "heading": "What was built, and who runs it",
+      "body": "According to Odisha Tourism, the Union environment ministry funded about ₹7.88 crore of core works and pollution control on the beach, including public toilets, changing and shower rooms, watch towers, solar lighting, seating and a marked safe swimming zone, with beach safety and security handled by BVG India Ltd. The state added about ₹3.34 crore of works: an approach road, fencing with plantation, parking, sand sculptures, water supply, a jogging track, CCTV cameras and a public address system.\n\nA Beach Management Committee chaired by the Puri Collector, registered as a society, manages the beach and applied for the certification in June 2020. Before that, the district administration ran a cleanliness campaign called Mo Beach for about a year and a half, with volunteers clearing waste along the coast of 13 gram panchayats, a notified area council and a municipality and the then Collector, Balwant Singh, credited it for the award. In 2025 OdishaTV listed bathing zones, changing rooms, drinking water, toilets, cafés and an on-site waste treatment plant among the beach's facilities."
+    }
+  ],
+  "facts": [
+    { "label": "Length", "value": "870 m, Digabareni square to behind the Mayfair Hotel" },
+    { "label": "Blue Flag", "value": "Since October 2020 (retained for 2025-26)" },
+    { "label": "Awarded by", "value": "Foundation for Environmental Education, Denmark" },
+    { "label": "Managed by", "value": "Beach Management Committee chaired by the Puri Collector" }
+  ],
+  "sources": [
+    { "title": "Golden Beach of Puri gets the Blue Flag certification", "url": "https://apps.odishatourism.gov.in/blog-detail/golden-beach-of-puri-gets-the-blue-flag-certfication", "publisher": "Odisha Tourism" },
+    { "title": "Mo Beach: the campaign that helped Golden Beach earn the Blue Flag", "url": "https://apps.odishatourism.gov.in/blog-detail/mo-beach-the-campaign-that-helped-golden-beach-earn-the-blue-flag", "publisher": "Odisha Tourism" },
+    { "title": "Puri's Golden Beach In Odisha Gets 'Blue Flag' Tag (11 October 2020)", "url": "https://odishatv.in/odisha-news/puris-golden-beach-in-odisha-gets-blue-flag-tag-483151", "publisher": "OdishaTV" },
+    { "title": "Puri Bags Global Honour: Blue Flag Tag For Golden Beach (11 October 2020)", "url": "https://odishabytes.com/puri-bags-global-honour-blue-flag-tag-for-golden-beach/amp", "publisher": "OdishaBytes" },
+    { "title": "Odisha's Puri beach gets 'Blue Flag' tag (11 October 2020)", "url": "https://sambadenglish.com/odishas-puri-beach-gets-blue-flag-tag", "publisher": "Sambad English" },
+    { "title": "As Puri gears up for tourism season, here's a peek into hotels, Blue Flag Beach & security measures (19 November 2025)", "url": "https://odishatv.in/odisha/as-puri-gears-up-for-tourism-season-heres-a-peek-into-hotels-blue-flag-beach-security-measures-10787543", "publisher": "OdishaTV" }
+  ],
+  "district": "puri",
+  "slug": "golden-beach-puri",
+  "updated": "2026-12-03"
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Kapilasa Wildlife Sanctuary",
+  "nameOd": "କପିଳାସ ବନ୍ୟପ୍ରାଣୀ ଅଭୟାରଣ୍ୟ",
+  "kind": "Wildlife sanctuary",
+  "summary": "Kapilasa (Kapilash) Wildlife Sanctuary covers 125.5 sq km of the Kapilash hills in Dhenkanal district, around the hilltop Chandrasekhar Shiva temple. Notified in 2011 and ringed by an eco-sensitive zone, it shelters elephants, deer and sal forest.",
+  "sections": [
+    {
+      "heading": "The sanctuary",
+      "body": "The state forest department's wildlife portal lists Kapilash Wildlife Sanctuary under the Dhenkanal (Territorial) Forest Division, with a notified area of 12,559.59 hectares, or about 125.5 sq km, and gives its date of notification as 31 March 2011. A 2014 draft notification by the Union environment ministry describes the sanctuary as lying within the Kapilash Reserve Forest, without any human settlement inside it.\n\nThe forest department says the sanctuary is about 21 km by road from Dhenkanal town. Trees it names include sal, teak, kendu, kumbhi and mahua, with shrubs, herbs and climbers below them. Animals it lists are elephants, wild boar, deer, monkeys, jungle cats and giant squirrels, and among birds peafowl, hill mynas, parakeets, owls and grey hornbills."
+    },
+    {
+      "heading": "Temple, zoo and visitors",
+      "body": "The hill at the heart of the sanctuary is a pilgrimage place: the temple of Shiva as Lord Chandrasekhar stands on its top, reached by a long flight of steps or by a motorable road, and a temple of Lord Vishwanath is also there. The forest department says devotees come from across Odisha as well as West Bengal and Chhattisgarh. The department counts the steps as 1,390; counts given elsewhere differ.\n\nAt the foot of the hill is the Kapilash zoo, with boating beside it, a gharial breeding centre and a science park, and the department mentions forest rest houses at Kuanria, Chhamundia and Badmul. It suggests October to March as the season to visit."
+    },
+    {
+      "heading": "Eco-sensitive zone and elephants",
+      "body": "In July 2014 the Union environment ministry issued a draft notification for an eco-sensitive zone around the sanctuary, and in August 2015 Sambad English reported that the ministry had notified it. The zone covers 393.87 sq km, extends from 500 m to 13.15 km beyond the sanctuary boundary and takes in 36 villages, 30 in Dhenkanal district and six in Cuttack district. The state had to prepare a zonal master plan, and a monitoring committee chaired by the Dhenkanal Collector reports each year to the Chief Wildlife Warden.\n\nThe sanctuary is part of a larger elephant landscape that includes the Maniabandha-Jhinkala and nearby reserve forests. A 2025 paper in the journal Gajah describes elephants moving between the sanctuary and those forests, and the rescue in 2022 of a female elephant and her calf that had strayed into Jagatpur near Cuttack, where people were killed; the pair were held at the Kapilash rescue centre before being released elsewhere. To protect wildlife, the Dhenkanal Collector barred heavy goods vehicles at night in July 2024 on the Kapilash-Tangi road from Deogan to Chhatighara in Gondia block."
+    }
+  ],
+  "facts": [
+    { "label": "Area", "value": "125.5 sq km (12,559.59 ha)" },
+    { "label": "Notified", "value": "31 March 2011 (forest department)" },
+    { "label": "Forest division", "value": "Dhenkanal (Territorial)" },
+    { "label": "Eco-sensitive zone", "value": "393.87 sq km, 36 villages" },
+    { "label": "From Dhenkanal", "value": "About 21 km by road" }
+  ],
+  "sources": [
+    { "title": "Kapilash Wildlife Sanctuary", "url": "https://entrytickets-wildlife.odisha.gov.in/view_details/7", "publisher": "Forest, Environment and Climate Change Department, Odisha" },
+    { "title": "Centre notifies Eco-sensitive Zone around Kapilash Wildlife Sanctuary (11 August 2015)", "url": "https://sambadenglish.com/centre-notifies-eco-sensitive-zone-around-kapilash-wildlife-sanctuary", "publisher": "Sambad English" },
+    { "title": "Notification of an area up to 13.15 kilometers from the boundary of the Kapilash Wildlife Sanctuary in the State of Odisha as the Eco-sensitive Zone (draft, 4 July 2014)", "url": "https://indianemployees.com/gazette-notifications/details/notification-of-an-area-up-to-13-15-kilometers-from-the-boundary-of-the-kapilash-wildlife", "publisher": "Gazette of India (reproduced)" },
+    { "title": "Case Study of the Rescue and Release of a Female Elephant and Calf that Strayed into Jagatpur, Odisha, India", "url": "https://www.asesg.org/PDFfiles/2025/59-17-Gogineni.pdf", "publisher": "Gajah 59 (2025), IUCN SSC Asian Elephant Specialist Group" },
+    { "title": "Order No. 1548: restriction of heavy vehicles on Kapilash-Tangi road (July 2024)", "url": "https://dhenkanal.odisha.gov.in/sites/default/files/2024-07/Kapilas%201548.pdf", "publisher": "Collector and District Magistrate, Dhenkanal" }
+  ],
+  "district": "dhenkanal",
+  "slug": "kapilasa-wildlife-sanctuary",
+  "updated": "2026-12-03"
+}
