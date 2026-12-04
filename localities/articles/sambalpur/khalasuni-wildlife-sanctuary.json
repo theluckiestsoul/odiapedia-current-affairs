@@ -1,0 +1,75 @@
+{
+  "district": "sambalpur",
+  "slug": "khalasuni-wildlife-sanctuary",
+  "name": "Khalasuni Wildlife Sanctuary",
+  "nameOd": "ଖଲାସୁନି ବନ୍ୟପ୍ରାଣୀ ଅଭୟାରଣ୍ୟ",
+  "kind": "Wildlife sanctuary",
+  "lat": 21.3471,
+  "lon": 84.555,
+  "summary": "Khalasuni is a hilly 116 sq km wildlife sanctuary in Sambalpur district, part of the Sambalpur Elephant Reserve and next to Badrama sanctuary. It is one of the state's least visited protected areas.",
+  "sections": [
+    {
+      "heading": "The sanctuary",
+      "body": "The Odisha Reference Annual lists Khalasuni in Sambalpur district with an area of 116 sq km, and the state's wildlife write-ups describe undulating ground from 223 m to 750 m covered in virgin forest. OdishaBytes places it about 60 km north-west of Rairakhol and 50 km north-east of Sambalpur, and says it can also be reached from the Deogarh side, about 80 km away.\n\nThe 2014 Reference Annual gives the contact office as the DFO (Territorial), Redhakhol. The revised working plan of Rairakhol Forest Division says, however, that under a 2003 reorganisation Khalasuni Sanctuary was moved from Rairakhol Division to Bamra Wildlife Division, and that a narrow plain from Hirajor to Kundeijari via Naktideul separates the sanctuary from Rairakhol's forests."
+    },
+    {
+      "heading": "Wildlife",
+      "body": "Official write-ups in the Odisha Review list tiger, leopard, elephant, gaur, sambar, spotted deer, barking deer, peafowl, hornbill and a number of reptiles. OdishaBytes adds jungle cat, wolf, jackal, civet and the small Indian mongoose. Sambad English notes that Khalasuni is part of the Sambalpur Elephant Reserve, that the adjoining Badrama Wildlife Sanctuary adds to its wildlife, and that the Khalasuni-Satkosia corridor is an important elephant corridor in the state."
+    },
+    {
+      "heading": "Few visitors",
+      "body": "OdishaBytes reported in March 2021 that the forest minister had told the Odisha Assembly that Khalasuni was one of four sanctuaries, with Sunabeda, Kotgarh and Lakhari Valley, that had no tourist footfall. It also reported that trekking packages and a one-day nature camp had been planned for visitors. The Reference Annual gives October to March as the season to visit."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Area",
+      "value": "116 sq km"
+    },
+    {
+      "label": "Elevation",
+      "value": "223 m to 750 m"
+    },
+    {
+      "label": "Elephant reserve",
+      "value": "Sambalpur Elephant Reserve"
+    },
+    {
+      "label": "Neighbour",
+      "value": "Badrama Wildlife Sanctuary"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Odisha Reference Annual 2014: National Parks and Wildlife Sanctuaries in Odisha",
+      "url": "https://magazines.odisha.gov.in/orissaannualreference/2014/pdf/24-25.pdf",
+      "publisher": "Odisha Reference Annual"
+    },
+    {
+      "title": "Odisha Reference Annual 2014: Wildlife of Odisha",
+      "url": "https://magazines.odisha.gov.in/orissaannualreference/2014/pdf/20-23.pdf",
+      "publisher": "Odisha Reference Annual"
+    },
+    {
+      "title": "Wildlife of Odisha (April 2021)",
+      "url": "https://magazines.odisha.gov.in/Orissareview/2021/April/engpdf/7-11.pdf",
+      "publisher": "Odisha Review"
+    },
+    {
+      "title": "Revised Working Plan of Rairakhol Forest Division, 2021-22 to 2030-31",
+      "url": "https://odishaforest.in/admin/data/documents/div_working_plan_file_464724154.pdf",
+      "publisher": "Odisha Forest Department"
+    },
+    {
+      "title": "Tourists Skip These 4 Wildlife Sanctuaries In Odisha; Know About Them & The Facilities (16 March 2021)",
+      "url": "https://odishabytes.com/tourists-skip-these-4-wildlife-sanctuaries-in-odisha-know-about-them-the-facilities/",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "Odisha's lesser-known wildlife sanctuaries call out to tired souls seeking adventure (14 February 2018)",
+      "url": "https://sambadenglish.com/odishas-lesser-known-wildlife-sanctuaries-call-out-to-tired-souls-seeking-adventure",
+      "publisher": "Sambad English"
+    }
+  ],
+  "updated": "2026-12-04"
+}
