@@ -1,0 +1,74 @@
+{
+  "district": "kendujhar",
+  "slug": "hadgarh-wildlife-sanctuary",
+  "name": "Hadgarh Wildlife Sanctuary",
+  "nameOd": "ହାଡ଼ଗଡ଼ ବନ୍ୟପ୍ରାଣୀ ଅଭୟାରଣ୍ୟ",
+  "kind": "Wildlife sanctuary",
+  "lat": 21.2934,
+  "lon": 86.2689,
+  "summary": "Hadgarh (Hadagarh) Wildlife Sanctuary is a forested sanctuary of about 191 sq km around the Salandi dam reservoir, mostly in Keonjhar district with a part in Mayurbhanj, linked by forest to Similipal and known for its elephants.",
+  "sections": [
+    {
+      "heading": "The sanctuary",
+      "body": "The sanctuary surrounds the Hadagarh reservoir of the Salandi dam. A 2013 Zoological Survey of India study gives its area as 191.6 sq km: 116.514 sq km of Boula Reserve Forest in Keonjhar district and 75.086 sq km of Satkosia Reserve Forest in Mayurbhanj district. The reservoir inside covers 31.83 sq km, and the highest peak is Boula Pahad at 558 m. The same study dates the sanctuary to 1978, while a 2013 Times of India report says it was declared in 1988.\n\nThe ZSI study describes dry peninsular sal forest and northern dry mixed deciduous forest, rainfall of about 1,717 to 2,369 mm a year, and forest that continues into the Similipal forests to the north and, more thinly, toward Kuldiha sanctuary in Balasore district. The 2013 Times of India report calls this connection an elephant corridor."
+    },
+    {
+      "heading": "Wildlife",
+      "body": "The Odisha Review lists tiger, leopard, fishing cat, jungle cat, hyena, elephant, langur and pangolin, and mentions the Baula hill range and the reservoir valley. In its field survey the ZSI team found elephants common throughout the sanctuary but saw only a single leopard, two fishing cats, three jungle cats, three mouse deer and a solitary sloth bear, and found no sign of tigers there; a 2005-06 census had reported a single tiger from the Keonjhar wildlife division."
+    },
+    {
+      "heading": "Elephant deaths",
+      "body": "In 2013 the Times of India reported that forest officials put the sanctuary's elephants at 17, after the carcasses of three elephants were found in the Chakraturtha, Kaliamba and Boula areas and about 12 kg of tusks were seized from Purunia village, raising fears of poaching. In June 2022 Sambad English reported that a 30-year-old tusker died after falling off a hill while fighting another tusker in the sanctuary, which was then under the Anandapur Wildlife Division; a herd of eight elephants was roaming the area. For the dam itself, see Hadgarh Dam."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Area",
+      "value": "About 191 sq km (191.6 sq km per ZSI)"
+    },
+    {
+      "label": "Declared",
+      "value": "1978 (ZSI); a 2013 news report says 1988"
+    },
+    {
+      "label": "Districts",
+      "value": "Keonjhar and Mayurbhanj"
+    },
+    {
+      "label": "Reservoir",
+      "value": "Salandi dam, 31.83 sq km"
+    },
+    {
+      "label": "Highest point",
+      "value": "Boula Pahad, 558 m"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Vertebrate (Birds and Mammals) Faunal Composition of Hadgarh Wildlife Sanctuary, Orissa (Occasional Paper No. 341, 2013)",
+      "url": "https://zsi.gov.in/PDFVolumes/occpapers/341/index.pdf",
+      "publisher": "Zoological Survey of India"
+    },
+    {
+      "title": "Odisha Reference Annual 2014: Wildlife of Odisha",
+      "url": "https://magazines.odisha.gov.in/orissaannualreference/2014/pdf/20-23.pdf",
+      "publisher": "Odisha Reference Annual"
+    },
+    {
+      "title": "Wildlife of Odisha (April 2021)",
+      "url": "https://magazines.odisha.gov.in/Orissareview/2021/April/engpdf/7-11.pdf",
+      "publisher": "Odisha Review"
+    },
+    {
+      "title": "Poaching scare after jumbo deaths at Hadagarh forest (3 May 2013)",
+      "url": "https://indiaenvironmentportal.org.in/news-clippings/poaching-scare-after-jumbo-deaths-at-hadagarh-forest",
+      "publisher": "India Environment Portal (Times of India)"
+    },
+    {
+      "title": "Tusker killed in fight with another jumbo in Odisha (11 June 2022)",
+      "url": "https://sambadenglish.com/tusker-killed-in-fight-with-another-jumbo-in-odisha",
+      "publisher": "Sambad English"
+    }
+  ],
+  "updated": "2026-12-04"
+}

@@ -256,36 +256,41 @@
  {
   "district": "khordha",
   "slug": "kanjia-lake",
-  "name": "Kanjia lake",
-  "status": "candidate",
-  "nameOd": "କାଞ୍ଜିଆ ହ୍ରଦ , ଓଡିଶା",
-  "kind": "Lake",
+  "name": "Kanjia Lake",
+  "status": "published",
+  "nameOd": "କାଞ୍ଜିଆ ହ୍ରଦ",
+  "kind": "Lake and wetland",
   "lat": 20.4013,
   "lon": 85.8197,
   "source": "wikidata",
-  "sourceRef": "Q13430219"
+  "sourceRef": "Q13430219",
+  "rev": "2026-12-04"
  },
  {
   "district": "sambalpur",
   "slug": "khalasuni-wildlife-sanctuary",
   "name": "Khalasuni Wildlife Sanctuary",
-  "status": "candidate",
-  "kind": "Protected area",
+  "status": "published",
+  "kind": "Wildlife sanctuary",
   "lat": 21.3471,
   "lon": 84.555,
   "source": "wikidata",
-  "sourceRef": "Q129677593"
+  "sourceRef": "Q129677593",
+  "rev": "2026-12-04",
+  "nameOd": "ଖଲାସୁନି ବନ୍ୟପ୍ରାଣୀ ଅଭୟାରଣ୍ୟ"
  },
  {
   "district": "kendujhar",
   "slug": "hadgarh-wildlife-sanctuary",
   "name": "Hadgarh Wildlife Sanctuary",
-  "status": "candidate",
-  "kind": "Protected area",
+  "status": "published",
+  "kind": "Wildlife sanctuary",
   "lat": 21.2934,
   "lon": 86.2689,
   "source": "wikidata",
-  "sourceRef": "Q18125400"
+  "sourceRef": "Q18125400",
+  "rev": "2026-12-04",
+  "nameOd": "ହାଡ଼ଗଡ଼ ବନ୍ୟପ୍ରାଣୀ ଅଭୟାରଣ୍ୟ"
  },
  {
   "district": "puri",

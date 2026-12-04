@@ -1,0 +1,66 @@
+{
+  "district": "khordha",
+  "slug": "kanjia-lake",
+  "name": "Kanjia Lake",
+  "nameOd": "କାଞ୍ଜିଆ ହ୍ରଦ",
+  "kind": "Lake and wetland",
+  "lat": 20.4013,
+  "lon": 85.8197,
+  "summary": "Kanjia Lake is the natural lake inside Nandankanan on the northern edge of Bhubaneswar, with the zoo on one side and the State Botanical Garden on the other. It was named a Wetland of National Importance in 2006.",
+  "sections": [
+    {
+      "heading": "The lake and Nandankanan",
+      "body": "Nandankanan's own history says the site for the zoo was chosen in the Chandaka forest because it had a good natural water body, Kanjia lake. The zoo was laid out on parts of the Jujhagarh and Krushnanagar demarcated protected forests, and the State Botanical Garden came up on the other side of the lake in 1963. On 3 August 1979 the zoological park, Kanjia Lake and the botanical garden were notified together as the Nandankanan Wildlife Sanctuary, covering 4.37 sq km.\n\nSources give different sizes for the lake. Nandankanan's 2024-25 annual report and the director's message call Kanjia (66 ha) and Kiakani (25 ha) the park's two major wetlands, while a 2020 paper in the Journal of the Indian Botanical Society gives Kanjia's water spread as 105 ha. The paper places the lake south of the head of the Mahanadi delta, between 20°23' and 20°25' N and 85°48' and 85°50' E. Both the zoo and the paper say the Union environment ministry declared Kanjia a Wetland of National Importance in 2006."
+    },
+    {
+      "heading": "Silt, weeds and restoration",
+      "body": "In February 2017, at a World Wetlands Day function, the state government approved an action plan and sanctioned Rs 44 lakh to restore the lake, with the work to be done by the Chilika Development Authority. Nandankanan's then director, Sisir Kumar Acharya, said a major part of the lake was filled with silt and covered with weeds, that its water level had dropped because of heavy sedimentation, and that it would be dredged.\n\nNandankanan's 2024-25 annual report lists deweeding of Kanjia Lake among that year's works and records the opening of a Kanjia Wetland Discovery Trail along the lake."
+    },
+    {
+      "heading": "Life in the lake",
+      "body": "A study of the lake's algae, published in 2020, recorded 50 species from 32 genera, 16 families and 10 orders of blue-green algae, green algae and diatoms. Green algae were the most common, and 17 of the species were recorded from the lake for the first time."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Inside",
+      "value": "Nandankanan Wildlife Sanctuary (notified 3 August 1979)"
+    },
+    {
+      "label": "Area",
+      "value": "66 ha (Nandankanan); 105 ha water spread (2020 paper)"
+    },
+    {
+      "label": "Status",
+      "value": "Wetland of National Importance since 2006"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Director's Desk",
+      "url": "https://www.nandankanan.org/directors-desk.php",
+      "publisher": "Nandankanan Zoological Park"
+    },
+    {
+      "title": "Annual Activity Report 2024-25, Nandankanan Biological Park, Bhubaneswar, Odisha",
+      "url": "https://cza.nic.in/uploads/documents/reports/hindi/AR_nandankanan_2425.pdf",
+      "publisher": "Central Zoo Authority"
+    },
+    {
+      "title": "Algal diversity of Kanjiahata lake, Nandankanan, Odisha, India",
+      "url": "https://indianjournals.com/article/jibs-99-1and2-002",
+      "publisher": "The Journal of Indian Botanical Society"
+    },
+    {
+      "title": "Odisha govt to restore Kanjia Lake on capital city outskirts (2 February 2017)",
+      "url": "https://sambadenglish.com/odisha-govt-restore-kanjia-lake-capital-city-outskirts",
+      "publisher": "Sambad English"
+    },
+    {
+      "title": "Govt approves renovation of Kanjia Lake (2 February 2017)",
+      "url": "https://odishatv.in/odisha-news/body-slider/govt-approves-renovation-of-kanjia-lake-192160",
+      "publisher": "OdishaTV"
+    }
+  ],
+  "updated": "2026-12-04"
+}
