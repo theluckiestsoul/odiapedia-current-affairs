@@ -1,0 +1,74 @@
+{
+  "district": "kandhamal",
+  "slug": "kotgarh-wildlife-sanctuary",
+  "name": "Kotgarh Wildlife Sanctuary",
+  "nameOd": "କୋଟଗଡ଼ ବନ୍ୟପ୍ରାଣୀ ଅଭୟାରଣ୍ୟ",
+  "kind": "Wildlife sanctuary",
+  "lat": 19.8768,
+  "lon": 83.7531,
+  "summary": "Kotgarh (Kotagarh) Wildlife Sanctuary is a sal-forest sanctuary of about 399.5 sq km in the Balliguda area of southern Kandhamal district, declared in 1981 and part of an elephant corridor running toward Kalahandi and Rayagada.",
+  "sections": [
+    {
+      "heading": "The sanctuary",
+      "body": "Kotgarh, spelled Kotagarh in most government papers, lies in the Balliguda Forest Division of Kandhamal district. A 2017 draft notification of the Union environment ministry places it about 350 km from Bhubaneswar, 135 km from Phulbani and 100 km from Rayagada, and an Odisha Tourism brochure puts it about 125 km from Daringbadi. The Odisha Reference Annual and Odisha Tourism both date the sanctuary to 1981.\n\nThe 2017 notification gives its area as 399.5 sq km: 10 forest blocks covering 269.5 sq km and 130 sq km of revenue land. The state's representative told the ministry's eco-sensitive zone committee in February 2017 that this was a revised area, and a table in the Odisha Reference Annual 2014 gives 399.05 sq km. The Balliguda forest division's RTI manual lists a Kotagarh range, with an office at Kotagarh, and a Belghar range among its units."
+    },
+    {
+      "heading": "Forests and wildlife",
+      "body": "The ministry's notification describes the forest as North Indian peninsular sal forest, with a small patch of silver grey wood (Terminalia tomentosa) and dry bamboo brakes. It records 165 species of trees, 132 of herbs, 48 of climbers, 43 of mammals and 44 of birds. The animals it names include elephant, wild boar, bear, leopard, barking deer, hare, sambar and pangolin, along with hornbills and peafowl. A census table in the division's RTI manual, with no year given, counts five leopards and ten elephants in the Kotagarh range.\n\nSources differ on which large animals live here. The Odisha Review's \"Wildlife of Odisha\" lists tiger, elephant, gaur, sambar, spotted deer, peafowl and red jungle fowl, and mentions a wooden bungalow at Belghar. The 2017 notification names neither tiger nor gaur. A 2018 Sambad English feature on lesser-known sanctuaries mentions coffee gardens, pine jungles and ghat roads, and calls elephants a major attraction."
+    },
+    {
+      "heading": "Elephant corridor and eco-sensitive zone",
+      "body": "According to the 2017 notification, the northern and southwestern parts of the sanctuary are part of the Kotagarh-Chandrapur elephant corridor, the route elephants take from Kalahandi Forest Division and Lakhari Valley Sanctuary through the Muniguda range of Rayagada Forest Division. The same draft proposes an eco-sensitive zone of 1,400.78 sq km around the sanctuary, extending 2 to 10 km from its boundary. It was published on 27 October 2017 for public objections; the ministry's list of notifications still shows it as a draft."
+    }
+  ],
+  "facts": [
+    { "label": "Declared", "value": "1981" },
+    { "label": "Area", "value": "399.5 sq km (399.05 sq km in the Odisha Reference Annual 2014)" },
+    { "label": "Forest division", "value": "Balliguda, Kandhamal district" },
+    { "label": "Forest type", "value": "Peninsular sal forest" },
+    { "label": "Eco-sensitive zone", "value": "1,400.78 sq km (draft, 2017)" }
+  ],
+  "sources": [
+    {
+      "title": "Draft notification S.O. 3433(E): Eco-sensitive Zone around Kotagarh Wildlife Sanctuary (27 October 2017)",
+      "url": "https://moef.gov.in/uploads/2017/06/kotagarh.pdf",
+      "publisher": "Ministry of Environment, Forest and Climate Change"
+    },
+    {
+      "title": "Minutes of the 24th Expert Committee meeting on Eco-Sensitive Zones (February 2017)",
+      "url": "https://moef.gov.in/uploads/2017/06/Minutes%20of%2024th%20ESZ%20Expert%20Committee.pdf",
+      "publisher": "Ministry of Environment, Forest and Climate Change"
+    },
+    {
+      "title": "Wildlife Conservation with Peoples' Participation (Odisha Reference Annual 2011)",
+      "url": "https://magazines.odisha.gov.in/orissaannualreference/ORA-2011/pdf/23-26.pdf",
+      "publisher": "Odisha Reference Annual"
+    },
+    {
+      "title": "National Parks and Wildlife Sanctuaries in Odisha (Odisha Reference Annual 2014)",
+      "url": "https://magazines.odisha.gov.in/orissaannualreference/2014/pdf/24-25.pdf",
+      "publisher": "Odisha Reference Annual"
+    },
+    {
+      "title": "Wildlife of Odisha (April 2021)",
+      "url": "https://magazines.odisha.gov.in/Orissareview/2021/April/engpdf/7-11.pdf",
+      "publisher": "Odisha Review"
+    },
+    {
+      "title": "Odisha by Road (Reaching for the Hills)",
+      "url": "https://odishatourism.gov.in/content/dam/tourism/odishatourismbrochures/ReachingfortheHills.pdf",
+      "publisher": "Odisha Tourism"
+    },
+    {
+      "title": "RTI manual: Divisional Forest Officer, Balliguda, Kandhamal",
+      "url": "https://rtiodisha.gov.in/Pages/printAllManual/office_id:2429/lang:",
+      "publisher": "RTI Odisha, Government of Odisha"
+    },
+    {
+      "title": "Odisha's lesser-known wildlife sanctuaries call out to tired souls seeking adventure (14 February 2018)",
+      "url": "https://sambadenglish.com/odishas-lesser-known-wildlife-sanctuaries-call-out-to-tired-souls-seeking-adventure",
+      "publisher": "Sambad English"
+    }
+  ],
+  "updated": "2026-12-05"
+}

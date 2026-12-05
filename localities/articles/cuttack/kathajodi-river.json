@@ -1,0 +1,117 @@
+{
+  "district": "cuttack",
+  "slug": "kathajodi-river",
+  "name": "Kathajodi River",
+  "nameOd": "କାଠଯୋଡ଼ି ନଦୀ",
+  "kind": "River",
+  "lat": 20.4415,
+  "lon": 85.8878,
+  "summary": "The Kathajodi (also Kathjori or Katjuri) is the main southern distributary of the Mahanadi. It branches off at Naraj and runs along the south side of Cuttack, which stands on the strip of land between the two rivers.",
+  "sections": [
+    {
+      "heading": "Course",
+      "body": "The Mahanadi enters the coastal plain at Naraj, upstream of Cuttack, and there gives off the Kathajodi. Cuttack's district administration describes Naraj as standing at the origin of the Kathajodi, and its 2024 district survey report says the city is flanked by the Mahanadi on the north and the Kathajodi on the south. A 2016 \"State of India's Rivers\" report on Odisha says the Kathajodi then throws off the Kuakhai, Devi and Surua, which flow on into Puri district, and that the Kathajodi itself reaches the sea as the Jatadhar. The Puri district gazetteer of the early 20th century likewise calls the Devi a branch of the Katjuri. Government papers sometimes call the Kathajodi a tributary, but the river is a distributary that carries Mahanadi water away toward the sea."
+    },
+    {
+      "heading": "Naraj weir and barrage",
+      "body": "A history of irrigation in Odisha published by the Central Water Commission records that the head of the Kathjori was widening after every flood before 1856, and that in 1854 the commissioner E.V. Samuells proposed a weir across it. Spur works at Naraj began in 1856 and were completed in 1860, and the anicuts at Naraj, across the Kathjori, and at Jobra, across the Mahanadi, were started in autumn 1863. The old Naraj anicut was replaced by a new barrage built between 1996 and 2003 under a World Bank-funded project. The same history notes that the barrage gates can send sediment-laden water down the Mahanadi arm, so that less silt enters the Kathajodi."
+    },
+    {
+      "heading": "Bridges and roads",
+      "body": "The 2.88 km Netaji Subhas Chandra Bose Setu across the Kathajodi, built for about Rs 114 crore, was opened on 19 July 2017 and links the Judicial Academy area of Cuttack with Trisulia across the river; OdishaTV described it in 2025 as Odisha's first three-lane bridge. In May 2023 Sambad English reported that the Odisha Bridge and Construction Corporation had invited tenders for a further four-lane bridge from Trisulia to Belview Square, estimated at Rs 220 crore, and in December 2024 the works minister said two new bridges would be built on the river. A six-lane ring road runs about 7 km along the Kathajodi from Khannagar to Judicial Academy Chhak."
+    },
+    {
+      "heading": "Sewage, sand mining and a drying river",
+      "body": "A 2016 petition in the Orissa High Court by a Khannagar puja committee complained of untreated sewage being released into the Kathajodi. In March 2022 the court asked the state pollution control board and the Cuttack Municipal Corporation for water-quality reports from the discharge point at Khannagar, and the corporation told the court the sewage would be diverted to the treatment plant at Matagajpur. A 2024 study in Environmental Monitoring and Assessment reported poor water quality at several of its sampling sites on the river.\n\nIn November 2023 the High Court barred sand quarrying in the river by machines or suction, noting the authorities' own admission of excess mining, and said criminal proceedings should be initiated against a former Cuttack collector over a false affidavit on the issue. A 2024 OdishaBytes report quoted residents saying the river stays dry for most of the year apart from flood days. During Durga Puja in 2024 the city built three makeshift ponds along the Kathajodi at Devigada for immersing idols, filled with pumps because the river was low."
+    }
+  ],
+  "facts": [
+    { "label": "Branches from", "value": "Mahanadi at Naraj" },
+    { "label": "Distributaries", "value": "Kuakhai, Devi and Surua (per a 2016 river report)" },
+    { "label": "Regulator", "value": "Naraj barrage (1996-2003), replacing the 1860s anicut" },
+    { "label": "Main bridge", "value": "Netaji Subhas Chandra Bose Setu, 2.88 km, opened 2017" }
+  ],
+  "sources": [
+    {
+      "title": "District Survey Report of Cuttack District (draft, November 2024)",
+      "url": "https://cuttack.odisha.gov.in/sites/default/files/2024-11/DRAFT%20DSR%20CUTTACK.pdf",
+      "publisher": "Collectorate, Cuttack"
+    },
+    {
+      "title": "Naraj",
+      "url": "https://cuttack.odisha.gov.in/en/node/17726",
+      "publisher": "Cuttack district administration"
+    },
+    {
+      "title": "State of India's Rivers for India Rivers Week 2016: Odisha",
+      "url": "https://indiariversblog.wordpress.com/wp-content/uploads/2017/05/state-of-river-report-odisha.pdf",
+      "publisher": "India Rivers Week"
+    },
+    {
+      "title": "Bihar and Orissa District Gazetteers: Puri",
+      "url": "https://archive.org/download/in.ernet.dli.2015.281288/2015.281288.Bihar-And_text.pdf",
+      "publisher": "Internet Archive (Digital Library of India)"
+    },
+    {
+      "title": "History of Irrigation Development in Orissa",
+      "url": "https://cwc.gov.in/sites/default/files/18-history-irrigation-development-orissa.pdf",
+      "publisher": "Central Water Commission"
+    },
+    {
+      "title": "CM inaugurates Kathajodi-Trisulia Bridge (19 July 2017)",
+      "url": "https://odishabytes.com/cm-inaugurates-kathajodi-trisulia-bridge",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "Odisha's first three-lane bridge is now a lifeline for Cuttack-Bhubaneswar twin city; know its history (29 April 2025)",
+      "url": "https://odishatv.in/news/odisha/odisha-first-three-lane-bridge-is-now-a-lifeline-for-cuttack-bhubaneswar-twin-city-know-its-history-261618",
+      "publisher": "OdishaTV"
+    },
+    {
+      "title": "Odisha to build another bridge over Kathajodi river in Cuttack (7 May 2023)",
+      "url": "https://sambadenglish.com/odisha-to-build-another-bridge-over-kathajodi-river-in-cuttack",
+      "publisher": "Sambad English"
+    },
+    {
+      "title": "2 new bridges on Kathajodi River to enhance connectivity in Cuttack (23 December 2024)",
+      "url": "https://odishatv.in/news/odisha/2-new-bridges-on-kathajodi-river-to-enhance-connectivity-in-cuttack-251790",
+      "publisher": "OdishaTV"
+    },
+    {
+      "title": "Six-lane Cuttack ring road corridor to be expanded further; know Rs 245 crore work details (15 May 2025)",
+      "url": "https://odishatv.in/news/odisha/six-lane-cuttack-ring-road-corridor-to-be-expanded-further-know-rs-245-crore-work-details-263041",
+      "publisher": "OdishaTV"
+    },
+    {
+      "title": "Untreated sewage discharge into Mahanadi distributary will soon stop: CMC tells HC (29 March 2022)",
+      "url": "https://theprint.in/india/untreated-sewage-discharge-into-mahanadi-distributary-will-soon-stop-cmc-tells-hc/893125",
+      "publisher": "ThePrint (PTI)"
+    },
+    {
+      "title": "Orissa HC Seeks Water Quality Report Of Kathjodi River From OSPCB & CMC (25 March 2022)",
+      "url": "https://odishabytes.com/orissa-hc-seeks-water-quality-report-of-kathjodi-river-from-ospcb-cmc/",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "Assessment of the surface water quality and primary health risk in urban wastewater and its receiving river Kathajodi, Cuttack of eastern India (2024)",
+      "url": "https://link.springer.com/10.1007/s10661-024-12683-2",
+      "publisher": "Environmental Monitoring and Assessment (Springer)"
+    },
+    {
+      "title": "Illegal Sand mining on Kathajodi: False affidavit by Collector; permission of mechanized mining: Orissa HC rebukes State, warns legal action (5 December 2023)",
+      "url": "https://www.scconline.com/blog/post/2023/12/05/illegal-sand-mining-on-kathajodi-false-affidavit-by-collector-orissa-hc-warns-legal-action-legal-news/",
+      "publisher": "SCC Online"
+    },
+    {
+      "title": "Who Killed Cuttack's Kathajodi?",
+      "url": "https://odishabytes.com/who-killed-river-kathajodi/",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "Over 120 Idols Of Maa Durga To Be Immersed At Devigada In Odisha's Cuttack (13 October 2024)",
+      "url": "https://odishabytes.com/over-120-idols-of-maa-durga-to-be-immersed-at-devigada-in-odishas-cuttack/",
+      "publisher": "OdishaBytes"
+    }
+  ],
+  "updated": "2026-12-05"
+}
