@@ -1,0 +1,74 @@
+{
+  "district": "mayurbhanj",
+  "slug": "joranda-falls",
+  "name": "Joranda Falls",
+  "nameOd": "ଜୋରନ୍ଦା ଜଳପ୍ରପାତ",
+  "kind": "Waterfall",
+  "lat": 21.9372,
+  "lon": 86.4042,
+  "summary": "Joranda is a tall single-drop waterfall in the forests of Similipal Tiger Reserve in Mayurbhanj district. With Barehipani, about 5 km away, it is one of the two waterfalls most visitors to Similipal come to see.",
+  "sections": [
+    {
+      "heading": "The waterfall",
+      "body": "Odisha Tourism describes Joranda as plunging nearly 150 m in a single uninterrupted drop into a rugged gorge, set deep in the sal forests of the Similipal Tiger Reserve. The Mayurbhanj district website and the Odisha Reference Annual 2014 also give its height as 150 m, and an Odisha Tourism brochure says it falls almost 500 feet to form a pool before the water runs off through the forest. Older pages on similipal.org, the reserve's booking site, give a higher figure of 181 m (594 ft), while a newer page on the same site says 150 m.\n\nOdisha Tourism places Barehipani Waterfall about 5 km from Joranda and calls the two the most popular of Similipal's many falls. Visitors see Joranda from a designated viewpoint. The sources consulted do not name the stream that forms it."
+    },
+    {
+      "heading": "Visiting",
+      "body": "Joranda lies on the tourist route through the reserve and is the first stop on Odisha Tourism's one-day Similipal tour, which also takes in Barehipani, the Nawana valley and the Chahala salt lick. Odisha Tourism's page for the falls gives the approach by road from Baripada via Lulung, about 68 km from Baripada railway station, and says pre-booking is mandatory. Similipal closes to tourists every monsoon. When it reopened on 1 November 2026, OdishaBytes reported that visitors to Joranda and Barehipani had to leave the falls by 4 pm, that online booking was compulsory, and that entry was capped at 60 four-wheelers a day through the Kaliani (Jashipur) and Pithabata (Lulung) gates. For the wider park and Odisha's other falls, see the Similipal National Park and Waterfalls of Odisha travel guides."
+    }
+  ],
+  "facts": [
+    { "label": "Height", "value": "About 150 m (Odisha Tourism, district site); 181 m on older similipal.org pages" },
+    { "label": "Type", "value": "Single drop" },
+    { "label": "Location", "value": "Similipal Tiger Reserve, Mayurbhanj district" },
+    { "label": "Nearby", "value": "Barehipani Waterfall, about 5 km" }
+  ],
+  "sources": [
+    {
+      "title": "Odisha Tourism: Joranda Waterfall Similipal Tiger Reserve",
+      "url": "https://odishatourism.gov.in/w/joranda-waterfall",
+      "publisher": "Odisha Tourism"
+    },
+    {
+      "title": "Odisha Tourism: Barehipani Waterfall Similipal",
+      "url": "https://odishatourism.gov.in/en/places/barehipani-waterfall",
+      "publisher": "Odisha Tourism"
+    },
+    {
+      "title": "Tiger Trails & Royalty",
+      "url": "https://odishatourism.gov.in/content/dam/tourism/odishatourismbrochures/TigerTrails%26Royalty.pdf",
+      "publisher": "Odisha Tourism"
+    },
+    {
+      "title": "Similipal one day tour package",
+      "url": "https://apps.odishatourism.gov.in/tour/similipal-one-day-tour-package",
+      "publisher": "Odisha Tourism"
+    },
+    {
+      "title": "Similipal | Mayurbhanj",
+      "url": "https://mayurbhanj.odisha.gov.in/en/tourism/tourist-places/similipal",
+      "publisher": "Mayurbhanj district administration"
+    },
+    {
+      "title": "Odisha Reference Annual 2014: Wildlife of Odisha",
+      "url": "https://magazines.odisha.gov.in/orissaannualreference/2014/pdf/20-23.pdf",
+      "publisher": "Odisha Reference Annual"
+    },
+    {
+      "title": "Flora & Fauna",
+      "url": "https://similipal.org/attractions.php",
+      "publisher": "Similipal Tiger Reserve"
+    },
+    {
+      "title": "Barehipani and Joranda Waterfalls | Similipal's Signature Falls",
+      "url": "https://similipal.org/barehipani-joranda-waterfalls/",
+      "publisher": "Similipal Tiger Reserve"
+    },
+    {
+      "title": "Similipal National Park In Odisha Reopens For Tourists; Check New Guidelines (1 November 2026)",
+      "url": "https://odishabytes.com/similipal-national-park-in-odisha-reopens-for-tourists-check-new-guidelines/",
+      "publisher": "OdishaBytes"
+    }
+  ],
+  "updated": "2026-12-05"
+}

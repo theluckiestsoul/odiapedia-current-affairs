@@ -309,24 +309,27 @@
   "district": "kandhamal",
   "slug": "kotgarh-wildlife-sanctuary",
   "name": "Kotgarh Wildlife Sanctuary",
-  "status": "candidate",
-  "kind": "Protected area",
+  "status": "published",
+  "kind": "Wildlife sanctuary",
   "lat": 19.8768,
   "lon": 83.7531,
   "source": "wikidata",
-  "sourceRef": "Q51137829"
+  "sourceRef": "Q51137829",
+  "nameOd": "କୋଟଗଡ଼ ବନ୍ୟପ୍ରାଣୀ ଅଭୟାରଣ୍ୟ",
+  "rev": "2026-12-05"
  },
  {
   "district": "cuttack",
   "slug": "kathajodi-river",
   "name": "Kathajodi River",
-  "status": "candidate",
+  "status": "published",
   "nameOd": "କାଠଯୋଡ଼ି ନଦୀ",
-  "kind": "Lagoon",
+  "kind": "River",
   "lat": 20.4415,
   "lon": 85.8878,
   "source": "wikidata",
-  "sourceRef": "Q6376091"
+  "sourceRef": "Q6376091",
+  "rev": "2026-12-05"
  },
  {
   "district": "khordha",
@@ -345,13 +348,14 @@
   "district": "mayurbhanj",
   "slug": "joranda-falls",
   "name": "Joranda Falls",
-  "status": "candidate",
+  "status": "published",
   "nameOd": "ଜୋରନ୍ଦା ଜଳପ୍ରପାତ",
   "kind": "Waterfall",
   "lat": 21.9372,
   "lon": 86.4042,
   "source": "wikidata",
-  "sourceRef": "Q6276257"
+  "sourceRef": "Q6276257",
+  "rev": "2026-12-05"
  },
  {
   "district": "khordha",
