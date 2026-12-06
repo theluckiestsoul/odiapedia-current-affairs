@@ -361,12 +361,12 @@
   "district": "khordha",
   "slug": "sisupalgarh",
   "name": "Sisupalgarh",
-  "status": "candidate",
+  "status": "rejected",
   "nameOd": "ଶିଶୁପାଳଗଡ଼",
   "kind": "Archaeological site",
   "lat": 20.2266,
   "lon": 85.8531,
-  "note": "ASI-protected: check odiapedia.com/monuments first and link rather than duplicate",
+  "note": "Covered by /history/sisupalgarh (dedicated English and Odia article on the ancient fortified city)",
   "source": "wikidata",
   "sourceRef": "Q3485360"
  },
@@ -374,25 +374,27 @@
   "district": "balasore",
   "slug": "kuldiha-wildlife-sanctuary",
   "name": "Kuldiha Wildlife Sanctuary",
-  "status": "candidate",
+  "status": "published",
   "nameOd": "କୁଲଡିହା ବନ୍ୟଜନ୍ତୁ ସଂରକ୍ଷଣାଳୟ",
   "kind": "Protected area",
   "lat": 21.3333,
   "lon": 86.5,
   "source": "wikidata",
-  "sourceRef": "Q15723901"
+  "sourceRef": "Q15723901",
+  "rev": "2026-12-06"
  },
  {
   "district": "angul",
   "slug": "rengali-dam",
   "name": "Rengali Dam",
-  "status": "candidate",
+  "status": "published",
   "nameOd": "ରେଙ୍ଗାଳୀ ବନ୍ଧ",
   "kind": "Dam",
   "lat": 21.2767,
   "lon": 85.0325,
   "source": "wikidata",
-  "sourceRef": "Q7313195"
+  "sourceRef": "Q7313195",
+  "rev": "2026-12-06"
  },
  {
   "district": "jajpur",
