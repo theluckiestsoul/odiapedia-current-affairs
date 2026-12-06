@@ -1,0 +1,70 @@
+{
+  "district": "balasore",
+  "slug": "kuldiha-wildlife-sanctuary",
+  "name": "Kuldiha Wildlife Sanctuary",
+  "nameOd": "କୁଲଡିହା ବନ୍ୟଜନ୍ତୁ ସଂରକ୍ଷଣାଳୟ",
+  "kind": "Protected area",
+  "lat": 21.3333,
+  "lon": 86.5,
+  "summary": "Kuldiha is a 272.75 sq km wildlife sanctuary of hill forest in the Nilgiri area of Balasore district, notified in 1984. It is linked to Similipal through the Sukhupada and Nato hills and is known for elephants, the Rissia reservoir and the Gohirabhol nature camp.",
+  "sections": [
+    {
+      "heading": "The sanctuary",
+      "body": "Kuldiha was notified as a wildlife sanctuary on 4 January 1984 under the Wildlife (Protection) Act, 1972, with an area of 272.75 sq km, according to the state forest department's sanctuary page and a 2013 Zoological Survey of India paper. It is made up of the Kuldiha, Devgiri and Tenda reserved forests and adjoining forests of the Nilgiri subdivision. It first came under the Baripada forest division and, since 1 October 2003, has been managed by the Balasore Wildlife Division, which has a Kuldiha range.\n\nThe sanctuary lies in the south-western part of the division, bordering the Nilgiri forests to the north and the Mayurbhanj forests to the west. The Odisha Reference Annual and the Zoological Survey of India both say it is linked to Similipal through the Sukhupada and Nato hill ranges, and the forest department counts it as part of the Mayurbhanj Elephant Reserve, connected to the Similipal Biosphere Reserve through the Hadgarh Wildlife Sanctuary. The ZSI paper lists hills from 169 m to 682 m, the highest being Devgiri Pahar (682 m), followed by Ranga Matia Pahar (629 m) and Kuldiha Pahar (606 m) near the Kuldiha rest house. The Budhabalanga river and a tributary flow through the west and north, and the Rissia dam inside the sanctuary was built for irrigation."
+    },
+    {
+      "heading": "Forests and wildlife",
+      "body": "The forests are a mix of northern tropical semi-evergreen forest, coastal sal and moist mixed deciduous forest; the forest department's page also lists mixed dry deciduous forest. The Balasore Wildlife Division names trees such as sal, mango, Saraca asoca, Dillenia pentagyna and Bridelia retusa.\n\nThe forest department lists the Asiatic elephant, leopard, gaur, mouse deer, pangolin, ratel and giant squirrel, and birds such as the hill myna, woodpeckers, hornbills and eagles. The 2014 Odisha Reference Annual also names the tiger and sambar. A Zoological Survey of India survey carried out in 2009 and 2010 (Murmu, Mazumdar and Chaudhuri, 2013) recorded mammals including the Indian elephant, sloth bear, Indian pangolin, spotted deer, barking deer, mouse deer and Indian giant squirrel, along with many water birds at the reservoir. It saw two to three elephant herds, and found pangolin burrows but no pangolins. The paper names cattle grazing, firewood collection, fishing in the Rissia reservoir, forest fires during mahua collection and summer water shortage as pressures on the sanctuary."
+    },
+    {
+      "heading": "Visiting",
+      "body": "The sanctuary reopens to tourists every year on 1 November, a ranger told OdishaTV in 2025. That season two waterfalls, Gadasimulia and Mechkund, were opened to visitors and deer brought from Nandankanan were released into the forest. OdishaTV also reported that Kuldiha has a single gate for entry and exit, that visitors must use their own vehicles inside, and that facilities are more limited than at Similipal. The forest department's eco-tourism portal describes the Gohirabhol nature camp near the Rissia dam, with nine tents, a dining hall, boating and watchtowers, and gives the season as October to May; the 2014 Odisha Reference Annual gave October to March. OdishaBytes reported in 2020 that overnight stays near the gate, at Jadachua and Rissia, need advance booking and that a watchtower at Garsimulia overlooks a stream where elephants bathe. The Odisha Reference Annual suggests a trek from Nilgiri through the Kuldiha forests."
+    }
+  ],
+  "facts": [
+    { "label": "Area", "value": "272.75 sq km" },
+    { "label": "Notified", "value": "4 January 1984" },
+    { "label": "Managed by", "value": "Balasore Wildlife Division (Kuldiha range)" },
+    { "label": "Highest hill", "value": "Devgiri Pahar, 682 m (ZSI)" },
+    { "label": "Linked to", "value": "Similipal, via the Sukhupada and Nato hills and Hadgarh Wildlife Sanctuary" },
+    { "label": "Season", "value": "Opens 1 November; October to May per the forest department" }
+  ],
+  "sources": [
+    {
+      "title": "Kuldiha Wildlife Sanctuary",
+      "url": "https://entrytickets-wildlife.odisha.gov.in/view_details/6",
+      "publisher": "Forest Department, Government of Odisha"
+    },
+    {
+      "title": "Balasore Wildlife Division",
+      "url": "https://wildlife.odisha.gov.in/wildlifeunits/wildlifeunitsbalasore",
+      "publisher": "Odisha Wildlife Organisation"
+    },
+    {
+      "title": "Mammal and Avi-Fauna of Kuldiha Wildlife Sanctuary, Orissa (Occasional Paper No. 344, 2013)",
+      "url": "https://zsi.gov.in/PDFVolumes/occpapers/344/index.pdf",
+      "publisher": "Zoological Survey of India"
+    },
+    {
+      "title": "Odisha Reference Annual 2014: Wildlife of Odisha",
+      "url": "https://magazines.odisha.gov.in/orissaannualreference/2014/pdf/20-23.pdf",
+      "publisher": "Odisha Reference Annual"
+    },
+    {
+      "title": "Odisha Reference Annual 2014: National Parks and Wildlife Sanctuaries in Odisha",
+      "url": "https://magazines.odisha.gov.in/orissaannualreference/2014/pdf/24-25.pdf",
+      "publisher": "Odisha Reference Annual"
+    },
+    {
+      "title": "Kuldiha Wildlife Sanctuary in Odisha's Balasore opens for tourists with two waterfalls and deer as new attractions (1 November 2025)",
+      "url": "https://odishatv.in/odisha/kuldiha-wildlife-sanctuary-in-odishas-balasore-opens-for-tourists-with-two-waterfalls-and-deer-as-new-attractions-10612237",
+      "publisher": "OdishaTV"
+    },
+    {
+      "title": "Kuldiha Sanctuary Reopens For Tourists (1 November 2020)",
+      "url": "https://odishabytes.com/kuldiha-sanctuary-reopens-for-tourists/",
+      "publisher": "OdishaBytes"
+    }
+  ],
+  "updated": "2026-12-06"
+}

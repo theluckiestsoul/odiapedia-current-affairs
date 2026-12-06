@@ -1,0 +1,79 @@
+{
+  "district": "angul",
+  "slug": "rengali-dam",
+  "name": "Rengali Dam",
+  "nameOd": "ରେଙ୍ଗାଳୀ ବନ୍ଧ",
+  "kind": "Dam",
+  "lat": 21.2767,
+  "lon": 85.0325,
+  "summary": "Rengali Dam is a 1,040 m masonry gravity dam on the Brahmani river near Rengali village in Angul district. Completed in 1985, it holds back a reservoir of about 414 sq km and serves flood control, a 250 MW power station and the Rengali irrigation canals.",
+  "sections": [
+    {
+      "heading": "The dam and reservoir",
+      "body": "The dam and its power station stand near Rengali village in the Talcher subdivision of Angul district, about 65 km upstream of Talcher town and about 80 km from Angul, according to the Odisha Hydro Power Corporation (OHPC), which runs the power station. OMMCOM News places it in the Kaniha block. The Planning Commission approved the project in 1973, and OHPC says construction of the main dam was completed in 1985; a JICA evaluation also dates the dam to 1985.\n\nOHPC describes a gravity dam of masonry and concrete, 1,040 m long and up to 70.5 m high above its foundation, built in 51 blocks between two hill ranges. The 24 central blocks form the spillway, with 24 radial gates each 15.5 m by 14.8 m. Together with a 4.6 m dyke near Khindo village, the dam forms a reservoir covering about 414 sq km at its maximum level. OHPC's own pages differ on that level, giving both 125.4 m and 123.5 m; recent news reports use 123.5 m as the full reservoir level, while a 2021 OdishaBytes report gave 125.5 m. OHPC gives the catchment as 25,250 sq km (one page prints 25.250) and the average annual inflow as 14,900 million cubic meters."
+    },
+    {
+      "heading": "Power, flood control and irrigation",
+      "body": "The power house just below the dam has five 50 MW units, 250 MW in all, with Kaplan turbines and generators made by BHEL. OHPC credits the project with protecting 2,600 sq km from floods, benefiting about 10.8 lakh people, and with irrigation of 2.70 lakh hectares. Water for irrigation is diverted at the Samal barrage, about 45 km downstream, into the Rengali left and right bank canals. The Odisha Review (July 2012) gives the left bank canal a length of 141 km and a design command of 114,300 hectares in Angul, Dhenkanal and Jajpur districts. A Japanese ODA loan funded a section of that canal in Dhenkanal district, completed in March 2017; JICA's 2019 evaluation found it irrigated about 26,200 hectares against 29,176 planned.\n\nDuring the monsoon the dam's gates are opened as the Brahmani rises, and riverside villages downstream are warned. In July 2025 OMMCOM News reported three gates open, with the reservoir at 120.62 m against a full level of 123.5 m, and in August 2026 OdishaBytes reported a third gate opened with the level at 122.72 m."
+    }
+  ],
+  "facts": [
+    { "label": "River", "value": "Brahmani" },
+    { "label": "Type", "value": "Masonry gravity dam" },
+    { "label": "Length", "value": "1,040 m" },
+    { "label": "Height", "value": "70.5 m above foundation" },
+    { "label": "Spillway gates", "value": "24 radial gates" },
+    { "label": "Main dam completed", "value": "1985" },
+    { "label": "Power", "value": "5 × 50 MW = 250 MW (OHPC)" },
+    { "label": "Reservoir", "value": "About 414 sq km at maximum level" }
+  ],
+  "sources": [
+    {
+      "title": "Welcome To Rengali Hydro Electric Project",
+      "url": "https://ohpcltd.com/Rengali/index",
+      "publisher": "Odisha Hydro Power Corporation"
+    },
+    {
+      "title": "Rengali (Dam & Apurtenant Work)",
+      "url": "https://ohpcltd.com/Rengali/dam",
+      "publisher": "Odisha Hydro Power Corporation"
+    },
+    {
+      "title": "Rengali: Project Features",
+      "url": "https://ohpcltd.com/Rengali/project",
+      "publisher": "Odisha Hydro Power Corporation"
+    },
+    {
+      "title": "Rengali power station technical data",
+      "url": "https://ohpcltd.com/Rengali/silent",
+      "publisher": "Odisha Hydro Power Corporation"
+    },
+    {
+      "title": "Achievements of Water Resources Department (Odisha Review, July 2012)",
+      "url": "https://magazines.odisha.gov.in/Orissareview/2012/July/engpdf/4-12.pdf",
+      "publisher": "Odisha Review"
+    },
+    {
+      "title": "FY2018 Ex-Post Evaluation of Japanese ODA Loan Project \"Rengali Irrigation Project (I) (II) (III)\"",
+      "url": "https://www2.jica.go.jp/en/evaluation/pdf/2018_ID-P154_4_f.pdf",
+      "publisher": "JICA"
+    },
+    {
+      "title": "Three Gates Of Rengali Dam Opened As Water Level Rises In Brahmani (26 July 2025)",
+      "url": "https://ommcomnews.com/odisha-news/three-gates-of-rengali-dam-opened-as-water-level-rises-in-brahmani/",
+      "publisher": "OMMCOM News"
+    },
+    {
+      "title": "Another Gate Of Odisha's Rengali Dam Opened Amid Heavy Rains (15 August 2026)",
+      "url": "https://odishabytes.com/another-gate-of-odishas-rengali-dam-opened-amid-heavy-rains/",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "Season's First Floodwater Released From Rengali Dam In Odisha's Angul (4 August 2021)",
+      "url": "https://odishabytes.com/seasons-first-floodwater-released-from-rengali-dam-in-odishas-angul/",
+      "publisher": "OdishaBytes"
+    }
+  ]
+,
+  "updated": "2026-12-06"
+}
