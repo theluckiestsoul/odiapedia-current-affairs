@@ -1,0 +1,86 @@
+{
+  "district": "balasore",
+  "slug": "talasari-beach",
+  "name": "Talasari beach",
+  "nameOd": "ତାଳସାରି ବେଳାଭୂମି",
+  "kind": "Beach",
+  "lat": 21.623,
+  "lon": 87.4059,
+  "summary": "Talasari, also spelled Talsari, is a coastal village and beach in Bhograi block of Balasore district, near the Odisha-West Bengal border and the mouth of the Subarnarekha. Odisha lists it with the neighboring Udaypur beach as one tourist spot.",
+  "sections": [
+    {
+      "heading": "The beach",
+      "body": "The Balasore district website lists Talsari and Udaypur together as one beach, noting its long sandy stretches, red crabs and casuarina trees, and Odisha Tourism's beach brochure names it the Talasari-Udaypur Beach. The Odisha Reference Annual includes Talasari Sea Beach among the identified tourist centers of Balasore district.\n\nA 2006 survey by the Zoological Survey of India describes Talsari as a small coastal village close to the Odisha-West Bengal border, criss-crossed by canals that join the tributaries of the Subarnarekha where the river meets the Bay of Bengal. A large mud flat is submerged at high tide, a natural mangrove patch lies south-west of the village, and the intertidal beach on the eastern side runs for more than 600 m. Digha, in West Bengal, is about 12 km away."
+    },
+    {
+      "heading": "Shore life",
+      "body": "The same survey recorded 90 species of intertidal animals at Talsari, more than half of them mollusks, along with crabs, horseshoe crabs, sea cucumbers, worms and sea stars. It noted that Talsari has sandy beach, mud flat, rocky and mangrove habitats, while Digha is almost entirely sandy, and that some species appeared to have moved from Digha to Talsari because of tourist pressure. The authors named tourism, specimen collecting, aquaculture, the collection of tiger prawn seed, mollusk fishing and a new fishing harbor as threats to this fauna."
+    },
+    {
+      "heading": "Fishing, cyclones and the border",
+      "body": "Talsari has a fish landing center. A 2021 paper in the journal Local Environment reported extensive damage to fishing and tourism infrastructure there after Cyclone Yaas in May 2021, coming on top of Cyclone Amphan in 2020 and the COVID-19 lockdown.\n\nThe Udaypur end of the beach lies on a disputed stretch of the state border, where the Subarnarekha forms the boundary without physical demarcation. News reports describe disputes over a planned Odisha marine police station in 2014, a West Bengal signboard in 2018, and boundary-wall work that the Balasore administration stopped in September 2021. In 2018 Odisha said its forest and tourism departments would develop Udaypur beach. In September 2025 OdishaTV reported that tourist numbers had fallen and that police near the Talasari Marine Police Station were trying to curb illegal liquor trade there; the Jaleswar police officer quoted said about 40 percent of the beach belongs to Odisha and 60 percent to West Bengal."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Block",
+      "value": "Bhograi"
+    },
+    {
+      "label": "River",
+      "value": "Subarnarekha (mouth)"
+    },
+    {
+      "label": "Nearby",
+      "value": "Udaypur beach; Digha (West Bengal), about 12 km"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tourist Places",
+      "url": "https://balasore.odisha.gov.in/en/tourism/tourist-places",
+      "publisher": "District Balasore, Government of Odisha"
+    },
+    {
+      "title": "Beaches",
+      "url": "https://odishatourism.gov.in/content/dam/tourism/odishatourismbrochures/Beaches.pdf",
+      "publisher": "Odisha Tourism"
+    },
+    {
+      "title": "Odisha Reference Annual 2017: Identified Tourist Centres in Odisha",
+      "url": "https://magazines.odisha.gov.in/orissaannualreference/ORA-2017/pdf/page-300-312.pdf",
+      "publisher": "Odisha Reference Annual"
+    },
+    {
+      "title": "A report on intertidal macrofauna of Talsari (Balasore: Orissa)",
+      "url": "https://zsi.gov.in/PDFVolumes/records/106/03/0131-0141.pdf",
+      "publisher": "Records of the Zoological Survey of India"
+    },
+    {
+      "title": "A report on the impacts of cyclone Yaas over a fish landing centre vulnerable to cyclonic storms and natural hazards–Talsari, Northern Odisha",
+      "url": "https://researcher.manipal.edu/en/publications/a-report-on-the-impacts-of-cyclone-yaas-over-a-fish-landing-centr/",
+      "publisher": "Local Environment"
+    },
+    {
+      "title": "Work on marine PS at Udayapur stopped after WB opposes Odisha govt move (3 July 2014)",
+      "url": "https://sambadenglish.com/work-marine-ps-udayapur-stopped-wb-opposes-odisha-govt-move/",
+      "publisher": "Sambad English"
+    },
+    {
+      "title": "Odisha Asks West Bengal To Remove Signboard From Udaypur Beach (21 July 2018)",
+      "url": "https://odishabytes.com/odisha-asks-west-bengal-to-remove-signboard-from-udaypur-beach/",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "West Bengal Intrudes Into Odisha, Balasore Admin Stops Unauthorised Construction (8 September 2021)",
+      "url": "https://odishatv.in/news/miscellaneous/west-bengal-intrudes-into-odisha-balasore-admin-stops-unauthorised-construction-159292",
+      "publisher": "OdishaTV"
+    },
+    {
+      "title": "Odisha's Udaypur beach turns into illegal liquor hub, locals raise alarm (16 September 2025)",
+      "url": "https://odishatv.in/news/odisha/odisha-s-udaypur-beach-turns-into-illegal-liquor-hub-locals-raise-alarm-272373",
+      "publisher": "OdishaTV"
+    }
+  ],
+  "updated": "2026-12-07"
+}
