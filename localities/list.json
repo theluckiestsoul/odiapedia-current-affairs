@@ -400,25 +400,28 @@
   "district": "jajpur",
   "slug": "pushpagiri",
   "name": "Pushpagiri",
-  "status": "candidate",
+  "status": "rejected",
   "nameOd": "ପୁଷ୍ପଗିରି ମହାବିହାର",
   "kind": "Archaeological site",
   "lat": 20.7227,
   "lon": 86.1903,
   "source": "wikidata",
-  "sourceRef": "Q14474090"
+  "sourceRef": "Q14474090",
+  "note": "Covered by /travel/odisha-buddhist-trail-itinerary (Day 3: Langudi Hill section on the site identified with Pushpagiri)",
+  "rev": "2026-12-07"
  },
  {
   "district": "balasore",
   "slug": "talasari-beach",
   "name": "Talasari beach",
-  "status": "candidate",
+  "status": "published",
   "nameOd": "ତାଳସାରି ବେଳାଭୂମି",
   "kind": "Beach",
   "lat": 21.623,
   "lon": 87.4059,
   "source": "wikidata",
-  "sourceRef": "Q12070554"
+  "sourceRef": "Q12070554",
+  "rev": "2026-12-07"
  },
  {
   "district": "puri",
@@ -437,13 +440,15 @@
   "district": "khordha",
   "slug": "odisha-state-museum",
   "name": "Odisha State Museum",
-  "status": "candidate",
+  "status": "rejected",
   "nameOd": "ଓଡ଼ିଶା ରାଜ୍ୟ ସଂଗ୍ରହାଳୟ",
   "kind": "Museum",
   "lat": 20.2562,
   "lon": 85.8415,
   "source": "wikidata",
-  "sourceRef": "Q7077853"
+  "sourceRef": "Q7077853",
+  "note": "Covered by /travel/bhubaneswar (section \"Odisha State Museum and Ekamra Haat\")",
+  "rev": "2026-12-07"
  },
  {
   "district": "gajapati",
