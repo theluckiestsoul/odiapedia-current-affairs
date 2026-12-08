@@ -1,0 +1,80 @@
+{
+  "district": "gajapati",
+  "slug": "mahendragiri",
+  "name": "Mahendragiri",
+  "nameOd": "ମହେନ୍ଦ୍ରଗିରି",
+  "kind": "Mountain and biodiversity heritage site",
+  "summary": "Mahendragiri is a peak of the Eastern Ghats in Gajapati district, about 1,500 m high, known for its ancient temples linked to the Pandavas, its Shivaratri pilgrimage and a forest that Odisha declared a biodiversity heritage site in 2022.",
+  "sections": [
+    {
+      "heading": "The mountain",
+      "body": "Mahendragiri rises in Gajapati district in southern Odisha. Deccan Chronicle gives its height as 1,501 m (4,925 ft) and calls it the highest Eastern Ghats peak in the state after Deomali; Down To Earth describes the range as more than 1,500 m above sea level. The hill is held to be the place where Parashurama performed austerities, and it has recently been included in the state's Ramayan tourism circuit.\n\nThe Saora (Saura) and Kondh people live in and around the hills, and the state's biodiversity notification describes the area as a critical habitat for both communities. Deccan Chronicle names the local community as the Sabar."
+    },
+    {
+      "heading": "Temples on the summit",
+      "body": "The top of the hill has a group of old stone temples traditionally linked to the Pandavas. Three of them, the Bhima temple, the Kunti temple and the Yudhisthira temple, are centrally protected monuments of the Archaeological Survey of India. News reports also list a Hanuman temple, the Gokarneswar temple and a pond called Lalita Puskarini, and a larger Parashurama temple has been proposed."
+    },
+    {
+      "heading": "Shivaratri a day early",
+      "body": "Mahendragiri is best known for its Maha Shivaratri gathering, which is held on the hilltop one day before Shivaratri is observed elsewhere in India. A traveller's account published on Odisha Tourism's blog describes devotees walking up the rough hill road to the Gokarneswar temple, said to have been built by the Pandavas during their exile, and spending the night on the summit before offering prayers after sunrise. The story told is that the Pandavas left Mahendragiri on the morning of Shivaratri after praying to Shiva. The same account gives the walk from the parking point as 6 km in one place and 7 km in another."
+    },
+    {
+      "heading": "Biodiversity heritage site",
+      "body": "In November 2022 the Odisha government declared 4,250 hectares of Mahendragiri, made up of the Idongiri and Mahendra reserve forests, a biodiversity heritage site under the Biological Diversity Act. It was the second such site in the state after Mandasaru in Kandhamal, and the Union environment ministry later listed it among Odisha's three notified sites along with Mandasaru and Gandhamardan.\n\nAccording to the notification as reported, the hills hold about 1,348 plant species, including 1,042 flowering plants, two gymnosperms, 60 bryophytes, 53 lichens and 72 macrofungi, and 388 animal species, including 27 mammals, 165 birds, 23 snakes, 19 lizards, 15 amphibians, 3 turtles, 100 butterflies and 36 moths. The area is described as the only high-altitude dry evergreen shola forest in Odisha and as holding about 40 per cent of the higher plant species reported from the state."
+    },
+    {
+      "heading": "Tourism and conservation",
+      "body": "In December 2025 the state opened 10 eco-retreat cottages at Mahendragiri, inaugurated by Deputy Chief Minister Pravati Parida, as part of a plan to develop the hill as a place where nature and pilgrimage meet. Environmentalists have objected to the pace of construction. Down To Earth reported in September 2025 on proposals for a large temple complex and a corridor linking the Kunti temple to another hilltop, and on long-standing calls, made by the Wildlife Institute of India in the 1980s and by a state committee in 2014, to declare Mahendragiri a biosphere reserve, which had not happened."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Height",
+      "value": "About 1,501 m"
+    },
+    {
+      "label": "Range",
+      "value": "Eastern Ghats"
+    },
+    {
+      "label": "Biodiversity heritage site",
+      "value": "Notified November 2022, 4,250 ha"
+    },
+    {
+      "label": "ASI monuments",
+      "value": "Bhima, Kunti and Yudhisthira temples"
+    },
+    {
+      "label": "Festival",
+      "value": "Maha Shivaratri, a day before the rest of India"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Biodiversity Heritage Site Tag For Mahendragiri, Second In Odisha (26 November 2022)",
+      "url": "https://odishabytes.com/biodiversity-heritage-site-tag-for-mahendragiri-second-in-odisha",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "Environmentalists flag unchecked tourism push in ecologically sensitive Mahendragiri hills (24 September 2025)",
+      "url": "https://www.downtoearth.org.in/environment/environmentalists-flag-unchecked-tourism-push-in-ecologically-sensitive-mahendragiri-hills",
+      "publisher": "Down To Earth"
+    },
+    {
+      "title": "Scenic Mahendragiri In Odisha Set To Emerge As Confluence Of Nature And Spirituality (16 December 2025)",
+      "url": "https://www.deccanchronicle.com/news/current-affairs/scenic-mahendragiri-in-odisha-set-to-emerge-as-confluence-of-nature-and-spirituality-1924265",
+      "publisher": "Deccan Chronicle"
+    },
+    {
+      "title": "Sustainable Tourism in Biodiversity Heritage Sites (31 July 2023)",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1944380",
+      "publisher": "Press Information Bureau, Ministry of Environment, Forest and Climate Change"
+    },
+    {
+      "title": "Maha Shivaratri at Mahendragiri",
+      "url": "https://apps.odishatourism.gov.in/blog-detail/maha-shivaratri-at-mahendragiri-",
+      "publisher": "Odisha Tourism blog"
+    }
+  ],
+  "updated": "2026-12-08"
+}

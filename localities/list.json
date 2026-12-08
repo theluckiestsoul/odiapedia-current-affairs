@@ -454,25 +454,25 @@
   "district": "gajapati",
   "slug": "mahendragiri",
   "name": "Mahendragiri",
-  "status": "candidate",
+  "status": "published",
   "nameOd": "ମହେନ୍ଦ୍ରଗିରି",
-  "kind": "Mountain",
-  "lat": 18.9665,
-  "lon": 84.3649,
+  "kind": "Mountain and biodiversity heritage site",
   "source": "wikidata",
-  "sourceRef": "Q6733785"
+  "sourceRef": "Q6733785",
+  "rev": "2026-12-08"
  },
  {
   "district": "khordha",
   "slug": "bindusagar-lake",
   "name": "Bindusagar Lake",
-  "status": "candidate",
+  "status": "rejected",
   "nameOd": "ବିନ୍ଦୁସାଗର",
   "kind": "Lake",
   "lat": 20.2421,
   "lon": 85.8352,
   "source": "wikidata",
-  "sourceRef": "Q4914068"
+  "sourceRef": "Q4914068",
+  "note": "Covered by /history/lingaraj-temple (section \"Bindusagar and the festivals\") and /travel/bhubaneswar"
  },
  {
   "district": "puri",
@@ -490,12 +490,11 @@
   "district": "angul",
   "slug": "sankarjang",
   "name": "Sankarjang",
-  "status": "candidate",
+  "status": "published",
   "kind": "Archaeological site",
-  "lat": 20.8689,
-  "lon": 84.9886,
   "source": "wikidata",
-  "sourceRef": "Q7418676"
+  "sourceRef": "Q7418676",
+  "rev": "2026-12-08"
  },
  {
   "district": "sundargarh",

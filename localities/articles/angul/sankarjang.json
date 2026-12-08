@@ -1,0 +1,59 @@
+{
+  "district": "angul",
+  "slug": "sankarjang",
+  "name": "Sankarjang",
+  "kind": "Archaeological site",
+  "summary": "Sankarjang is a prehistoric burial site in the Athmallik hills of Angul district, where twenty polished stone bars found in 1971 were later identified as parts of lithophones, possibly the earliest known musical instruments in India.",
+  "sections": [
+    {
+      "heading": "The site",
+      "body": "Sankarjang lies in the Jarapada police station area, on the eastern edge of the Athmallik hills, about 300 m south-east of Jiminia hill and some 200 m above sea level on lateritic ground. When it was studied in the 1980s the area was in Dhenkanal district, from which Angul district was later formed. The main group has about 53 low earth mounds, each 6 to 10 m across and 1 to 1.5 m high and flattened by erosion, spread over about 500 by 500 m, with a smaller group of about 15 mounds some 200 m to the west. A track crossing the Pandiani brook leads to them."
+    },
+    {
+      "heading": "Discovery and excavation",
+      "body": "In September 1971 a herdsman, Somnath Biswal, found large ground stone objects that rain had washed out of a mound near his house. The finds went to the State Museum in Bhubaneswar. In 1972 P. K. Ray of the State Archaeology department test-excavated three of the mounds and found burials, or perhaps ossuaries, holding the remains of several people, together with ground and roughed-out stone axes and adzes, copper bangles and small finds such as stone beads. The stone tools and metal objects lay together in the graves and are taken to be of the same date. The archaeologists Paul Yule and Martin Bemmann visited the site in 1985 and 1986 but could not find the settlement that went with the cemetery."
+    },
+    {
+      "heading": "Stone bars that ring",
+      "body": "The most remarkable finds are 20 long bars of basalt and similar stone, between about 16 and 41 cm long. Some are only roughly knapped, while the finest are crisply shaped and polished almost to a metallic sheen. They have no cutting edge, so they are not axes. Yule and Bemmann found that every bar rings clearly when struck at one end, and that the bars carry visible wear at the striking end. They recorded the sounds, which were analyzed at a phonetics institute in Bonn, and found primary tones ranging from roughly 975 Hz to 4,100 Hz.\n\nIn a 1988 paper the two scholars concluded that the bars were the sounding keys of lithophones, probably laid across a wooden or bamboo frame like a xylophone, and that the different types point to more than one instrument. They called this the oldest certain identification of a musical instrument in the subcontinent, while framing the question of the earliest musical instrument in India with a question mark in their title."
+    },
+    {
+      "heading": "Dating",
+      "body": "Ground stone tools of this kind are usually linked with the Neolithic, but in Odisha they continued to be made later, and the copper ornaments show the burials belong to a metal-using period. Yule and Bemmann reported radiocarbon dates on bone from the mounds, among the first for Odisha's prehistory: one gave a calibrated date in the eighth century BC, while the other sample had too little organic matter to be relied on. They placed the site provisionally in the late second or early first millennium BC."
+    },
+    {
+      "heading": "Where the finds are",
+      "body": "The stone bars and other finds are in the collection of the Odisha State Museum in Bhubaneswar, where the best pieces were on permanent display when Yule and Bemmann published them. The whereabouts of at least one bar recorded only in photographs were unknown by then."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Found",
+      "value": "September 1971, by a herdsman"
+    },
+    {
+      "label": "Excavated",
+      "value": "1972, State Archaeology (P. K. Ray)"
+    },
+    {
+      "label": "Mounds",
+      "value": "About 53 in the main group"
+    },
+    {
+      "label": "Key finds",
+      "value": "20 stone bars (lithophones), stone axes and adzes, copper bangles"
+    },
+    {
+      "label": "Finds held at",
+      "value": "Odisha State Museum, Bhubaneswar"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Lithophones from Orissa: The Earliest Musical Instruments in India? (Paul Yule and Martin Bemmann, Archaeologia Musicalis, 1988)",
+      "url": "https://d-nb.info/1219146447/34",
+      "publisher": "Deutsche Nationalbibliothek"
+    }
+  ],
+  "updated": "2026-12-08"
+}
