@@ -1,0 +1,72 @@
+{
+  "district": "kalahandi",
+  "slug": "karlapat-wildlife-sanctuary",
+  "name": "Karlapat Wildlife Sanctuary",
+  "nameOd": "କର୍ଲାପାଟ ଅଭୟାରଣ୍ୟ",
+  "kind": "Wildlife sanctuary",
+  "summary": "Karlapat is a wildlife sanctuary of sal and mixed deciduous forest about 17 km from Bhawanipatna in Kalahandi district, notified in 1992 and known for its elephants, which use it as a corridor between Kotgarh and Lakhari Valley.",
+  "sections": [
+    {
+      "heading": "The sanctuary",
+      "body": "The Odisha government notified Karlapat Wildlife Sanctuary on 15 October 1992 over 147.66 sq km, an area that included 38 revenue villages. A later notification of the state Forest, Environment and Climate Change Department, issued after the Standing Committee of the National Board for Wildlife recommended it on 29 December 2022, redrew the boundary to 193.998 sq km by adding new forest blocks and leaving out human-dominated areas; 18 revenue villages remain inside. The rationalized sanctuary is made up of the Karlapat, Nehela, Jugasaipatna, Jerka and Sagada reserved forests and three protected forests, and falls in the Bhawanipatna, Lanjigarh, Thuamul-Rampur and Junagarh police station areas. Older sources give other figures: the Odisha Reference Annual 2014 lists 147.66 sq km, with October to February as the visiting season and the Divisional Forest Officer (Territorial), Bhawanipatna, as the contact, while a 2021 Down To Earth report put it at 175 sq km.\n\nThe Union Environment Ministry's 2019 draft eco-sensitive zone notification places the sanctuary about 17 km from Bhawanipatna, the district headquarters, and proposed a zone of up to 10 km around it covering 939.58 sq km. The zone has no width on the southern side, which borders bauxite deposits."
+    },
+    {
+      "heading": "Forests and wildlife",
+      "body": "The same notification describes moist peninsular sal forest, mixed deciduous forest and bamboo brakes, with patches of Boswellia and dry sal forest. It records 31 species of mammals, 45 of birds, 17 of reptiles, 4 of amphibians and 10 of fish, among them chital, sambar, barking deer, wild pig, sloth bear, hyena, leopard, tiger and the Indian elephant, and birds such as hornbills, pheasants and kingfishers. Karlapat is noted for its elephants and serves as a main corridor linking the Kotgarh sanctuary in Kandhamal with Lakhari Valley in Gajapati, though the herds live in fragmented habitat. The notification lists farm expansion, encroachment, repeated fires and grazing as threats and says carnivore numbers are falling."
+    },
+    {
+      "heading": "The 2021 elephant deaths",
+      "body": "In February 2021 elephants began dying along the Ghusurigudi nullah inside the sanctuary, the first near Tentulipada village on 1 February. Down To Earth counted six deaths in two weeks; the Tribune reported seven after the body of a calf was found. Post-mortems by a team from the Odisha University of Agriculture and Technology pointed to haemorrhagic septicaemia, and a central Project Elephant team attributed the deaths to the bacterium Pasteurella multocida, thought to have contaminated the water. The forest department posted about 80 staff to keep herds away from the water body, treated stagnant water with bleaching powder, and vaccinated cattle in Karlapat, Tentulipadar, Jakam and other villages in and around the sanctuary."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Notified",
+      "value": "15 October 1992"
+    },
+    {
+      "label": "Area",
+      "value": "147.66 sq km as notified; 193.998 sq km after rationalization"
+    },
+    {
+      "label": "From Bhawanipatna",
+      "value": "About 17 km (MoEFCC, 2019)"
+    },
+    {
+      "label": "Eco-sensitive zone (draft)",
+      "value": "0 to 10 km, 939.58 sq km"
+    },
+    {
+      "label": "Visiting season",
+      "value": "October to February (Odisha Reference Annual 2014)"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Draft notification S.O. 2894(E): Eco-sensitive zone around Karlapat Wildlife Sanctuary (9 August 2019)",
+      "url": "https://moef.gov.in/uploads/2019/08/karlapat.pdf",
+      "publisher": "Ministry of Environment, Forest and Climate Change"
+    },
+    {
+      "title": "Notification on rationalization of the boundary of Karlapat Wildlife Sanctuary",
+      "url": "https://forest.odisha.gov.in/sites/default/files/2023-05/8958.pdf",
+      "publisher": "Forest, Environment and Climate Change Department, Government of Odisha"
+    },
+    {
+      "title": "Odisha Reference Annual 2014: National Parks and Wildlife Sanctuaries in Odisha",
+      "url": "https://magazines.odisha.gov.in/orissaannualreference/2014/pdf/24-25.pdf",
+      "publisher": "Government of Odisha"
+    },
+    {
+      "title": "Six elephants die of haemorrhagic septicaemia in a fortnight in Odisha's Karlapat Sanctuary (14 February 2021)",
+      "url": "https://www.downtoearth.org.in/news/wildlife-and-biodiversity/six-elephants-die-of-haemorrhagic-septicaemia-in-a-fortnight-in-odisha-s-karlapat-sanctuary-75532",
+      "publisher": "Down To Earth"
+    },
+    {
+      "title": "Elephant deaths in Odisha caused by bacteria: Central investigation team (24 February 2021)",
+      "url": "https://www.tribuneindia.com/news/nation/elephant-deaths-in-odisha-caused-by-bacteria-central-investigation-team-216885",
+      "publisher": "The Tribune"
+    }
+  ],
+  "updated": "2026-12-09"
+}

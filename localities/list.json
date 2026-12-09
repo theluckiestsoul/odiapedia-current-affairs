@@ -533,13 +533,12 @@
   "district": "puri",
   "slug": "chandrabhaga-beach",
   "name": "Chandrabhaga beach",
-  "status": "candidate",
+  "status": "published",
   "nameOd": "ଚନ୍ଦ୍ରଭାଗା",
   "kind": "Beach",
-  "lat": 19.8545,
-  "lon": 86.0746,
   "source": "wikidata",
-  "sourceRef": "Q24952226"
+  "sourceRef": "Q24952226",
+  "rev": "2026-12-09"
  },
  {
   "district": "khordha",
@@ -558,25 +557,23 @@
   "district": "kalahandi",
   "slug": "karlapat-wildlife-sanctuary",
   "name": "Karlapat Wildlife Sanctuary",
-  "status": "candidate",
+  "status": "published",
   "nameOd": "କର୍ଲାପାଟ ଅଭୟାରଣ୍ୟ",
-  "kind": "Protected area",
-  "lat": 19.6867,
-  "lon": 83.0626,
+  "kind": "Wildlife sanctuary",
   "source": "wikidata",
-  "sourceRef": "Q6372473"
+  "sourceRef": "Q6372473",
+  "rev": "2026-12-09"
  },
  {
   "district": "kendujhar",
   "slug": "sanaghagara-waterfall",
   "name": "Sanaghagara Waterfall",
-  "status": "candidate",
+  "status": "published",
   "nameOd": "ସାନଘାଗରା ଜଳପ୍ରପାତ",
   "kind": "Waterfall",
-  "lat": 21.6328,
-  "lon": 85.5569,
   "source": "wikidata",
-  "sourceRef": "Q38180"
+  "sourceRef": "Q38180",
+  "rev": "2026-12-09"
  },
  {
   "district": "dhenkanal",

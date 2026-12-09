@@ -1,0 +1,69 @@
+{
+  "district": "puri",
+  "slug": "chandrabhaga-beach",
+  "name": "Chandrabhaga beach",
+  "nameOd": "ଚନ୍ଦ୍ରଭାଗା",
+  "kind": "Beach",
+  "summary": "Chandrabhaga is the beach on the Konark coast of Puri district where lakhs of pilgrims gather for the Magha Saptami holy dip, and which was picked in 2018 as the first Indian beach to be developed to Blue Flag standards.",
+  "sections": [
+    {
+      "heading": "Magha Saptami and the lost river",
+      "body": "Chandrabhaga takes its name from a river that, according to local belief, once flowed past the precincts of the Konark Sun Temple and has now almost disappeared. A 2019 PTI report placed the bank of the \"presently non-existent\" river about 2 km from the temple; a 2024 OdishaBytes report says part of the old riverbed is dug out each year into a holy pond. The place is tied to the legend of Samba, the son of Krishna, who is said to have been cured of leprosy after bathing here and worshipping the Sun for 12 days. Odiapedia tells that story in full in its article on the Samba legend.\n\nOn Magha Saptami, the bright seventh day of the month of Magha, pilgrims bathe at the beach before sunrise and pray to the Sun god. The night before, three Shiva deities are carried in procession to the Chandrabhaga Tirtha Mandap from nearby villages; OdishaTV names them as Trivenishwar of Madhipur, Aishaneshwar of Santhapur and Dakshineshwar of Kurujanga. Many pilgrims stay overnight in huts on the fairground, cook rice and dried-fish curry in earthen pots and then break the pots, and go on to pray at the Navagraha shrine in the Sun Temple complex. Reports describe the crowd as thousands in 2019 and lakhs on 25 January 2026, when OdishaTV covered the festival; none gives a counted figure."
+    },
+    {
+      "heading": "The Blue Flag pilot",
+      "body": "In June 2018 Sambad English reported that the beach would be developed to meet the international Blue Flag criteria under a pilot run by the Odisha government and the Union Environment Ministry's Integrated Coastal Zone Management Project, through its Society for Integrated Coastal Management (SICOM). The work covered a stretch of about 1.1 km and focused on solid waste management, awareness among beach users, safety and security, and testing of bathing water. Planned facilities included bio-toilets in bamboo huts, changing rooms and showers, a grey-water treatment plant, an off-grid solar unit, free drinking water, a composting unit, LED street lights, a jogging track, outdoor fitness equipment, wheelchairs, lifeguards, CCTV and a watchtower. The State Pollution Control Board was to test the water and the Konark Notified Area Council was to handle daily upkeep.\n\nSambad English and OdishaTV reported on 4 and 5 June 2018 that Chandrabhaga, the first of 13 beaches in the national pilot to complete the process, was to receive the certification on World Environment Day, making it the first in Asia. SICOM's project head said a beach had to comply with 33 environmental and tourism conditions set by the Copenhagen-based Foundation for Environmental Education. Both reports were written before the ceremony."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Location",
+      "value": "Konark coast, Puri district"
+    },
+    {
+      "label": "Festival",
+      "value": "Magha Saptami holy dip (January or February)"
+    },
+    {
+      "label": "From the Sun Temple",
+      "value": "Old riverbank about 2 km away (PTI, 2019)"
+    },
+    {
+      "label": "Blue Flag pilot",
+      "value": "Begun under SICOM, Union Environment Ministry; reported June 2018"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Odisha's Chandrabhaga beach to get makeover for 'Blue Flag' status (2 June 2018)",
+      "url": "https://sambadenglish.com/odishas-chandrabhaga-beach-to-get-makeover-for-blue-flag-status",
+      "publisher": "Sambad English"
+    },
+    {
+      "title": "Cheers! Odisha's Chandrabhaga beach becomes Asia's first to get 'Blue Flag' tag (4 June 2018)",
+      "url": "https://sambadenglish.com/cheers-odishas-chandrabhaga-beach-becomes-asias-first-to-get-blue-flag-tag",
+      "publisher": "Sambad English"
+    },
+    {
+      "title": "Odisha's Chandrabhaga beach becomes Asia's first to get Blue Flag certification (5 June 2018)",
+      "url": "https://odishatv.in/odisha/odishas-chandrabhaga-beach-becomes-first-in-asia-to-get-blue-flag-certification-300299",
+      "publisher": "OdishaTV"
+    },
+    {
+      "title": "Thousands take holy dip near Konark on Magha Mela (12 February 2019)",
+      "url": "https://www.business-standard.com/article/pti-stories/thousands-take-holy-dip-near-konark-on-magha-mela-119021200584_1.html",
+      "publisher": "Business Standard (PTI)"
+    },
+    {
+      "title": "Devotees Take Dip At Chandrabhaga In Odisha On Magha Saptami; Know Its Significance (16 February 2024)",
+      "url": "https://odishabytes.com/devotees-take-dip-at-chandrabhaga-in-odisha-on-magha-saptami-know-its-significance/",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "Magha Saptami: Lakhs gather at Konark's Chandrabhaga beach in Odisha to pray to Lord Surya (25 January 2026)",
+      "url": "https://odishatv.in/odisha/magha-saptami-lakhs-gather-at-konarks-chandrabhaga-beach-in-odisha-to-pray-to-lord-surya-11028515",
+      "publisher": "OdishaTV"
+    }
+  ],
+  "updated": "2026-12-09"
+}
