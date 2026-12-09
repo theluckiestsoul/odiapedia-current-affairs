@@ -1,0 +1,58 @@
+{
+  "district": "gajapati",
+  "slug": "lakhari-valley-wildlife-sanctuary",
+  "name": "Lakhari Valley Wildlife Sanctuary",
+  "nameOd": "ଲଖାରି ବନ୍ୟଜନ୍ତୁ ସଂରକ୍ଷଣାଳୟ",
+  "kind": "Wildlife sanctuary",
+  "summary": "Lakhari Valley is a wildlife sanctuary of about 186 sq km in the Eastern Ghats of Gajapati district, run from Paralakhemundi, where recent surveys have recorded leopard, sambar, chital and small cats in forest damaged in the past by timber smuggling.",
+  "sections": [
+    {
+      "heading": "The sanctuary",
+      "body": "The Odisha Reference Annual lists Lakhari Valley in Gajapati district with an area of 185.78 sq km, gives October to March as the best season, and names the Divisional Forest Officer (Territorial), Paralakhemundi, as the contact office. A 2010 report in DNA describes it as spread over about 186 sq km across Ganjam and Gajapati districts. Sources disagree on the name too: a 2026 field report spells it both Lakhari and Lakheri."
+    },
+    {
+      "heading": "Wildlife",
+      "body": "A conservation project of the Centre for Wildlife Studies, Bangalore, supported by the Rufford Foundation, received a permit to survey Odisha's Eastern Ghats from July 2025 to June 2028 and covered Lakhari Valley in 12 survey grids, including Chandragiri, Baligonda, Kamarakhali, Dhepaguda, Lakheri, Sugada, Kumutipankhal, Katamati and Pitakari. Its 2026 interim report records leopard in four of these grids, sambar and chital at Baligonda, and the rusty-spotted cat at Kumutipankhal, along with barking deer, palm civet, small Indian civet, porcupine, ruddy mongoose, grey langur, rhesus macaque, hare and jungle cat. The project's main concern is hunting and the illegal wildlife trade, with the Indian pangolin as its focus species."
+    },
+    {
+      "heading": "Threats and local people",
+      "body": "The 2010 DNA report described the sanctuary as being in shambles after timber smugglers destroyed much of its thick forest, and said officials were counting on young people from nearby villages to protect it and to develop it for eco-tourism. According to the report, larger animals had become rare and elephants had been moving out of the valley; forest staff took schoolchildren from surrounding villages to Nandankanan Zoo as part of their conservation outreach."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Area",
+      "value": "185.78 sq km (Odisha Reference Annual)"
+    },
+    {
+      "label": "Contact office",
+      "value": "DFO (Territorial), Paralakhemundi"
+    },
+    {
+      "label": "Season",
+      "value": "October to March"
+    },
+    {
+      "label": "Recorded wildlife",
+      "value": "Leopard, sambar, chital, rusty-spotted cat, jungle cat"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Odisha Reference Annual 2011: National Parks and Wildlife Sanctuaries in Odisha",
+      "url": "https://magazines.odisha.gov.in/orissaannualreference/ORA-2011/pdf/21-22.pdf",
+      "publisher": "Government of Odisha"
+    },
+    {
+      "title": "Building multi-stakeholder engagement for mitigating hunting and wildlife trade in India's Northern Eastern Ghats (interim report, 2026)",
+      "url": "https://media.rufford.org/media/project_reports/37984-2_Rufford_interim_report_2026.pdf",
+      "publisher": "Rufford Foundation / Centre for Wildlife Studies"
+    },
+    {
+      "title": "Lakhari wildlife sanctuary officials counting on local people (3 January 2010)",
+      "url": "https://www.dnaindia.com/india/report-lakhari-wildlife-sanctuary-officials-counting-on-local-people-1330332",
+      "publisher": "DNA"
+    }
+  ],
+  "updated": "2026-12-09"
+}

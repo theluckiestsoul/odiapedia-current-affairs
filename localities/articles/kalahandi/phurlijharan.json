@@ -1,0 +1,59 @@
+{
+  "district": "kalahandi",
+  "slug": "phurlijharan",
+  "name": "Phurlijharan",
+  "nameOd": "ଫୁରଲିଝରଣ",
+  "kind": "Waterfall",
+  "summary": "Phurlijharan is a perennial waterfall about 30 ft high in the forest near Bhawanipatna, the headquarters of Kalahandi district, known for the rainbows its spray makes in sunlight and long used as a picnic spot.",
+  "sections": [
+    {
+      "heading": "The waterfall",
+      "body": "The Kalahandi district administration describes Phurlijharan as a perennial waterfall about 30 ft high, 15 km from Bhawanipatna, the district headquarters, which is also the nearest railway station. Sunlight falling on the spray of the fall makes many-coloured rainbows, and the evergreen forest around it draws groups of picnickers. A 2021 opinion piece on tourism in Kalahandi gives the distance from Bhawanipatna as about 12 km rather than 15, and says the fall has been developed as a spot for local visitors while also drawing people from far away."
+    },
+    {
+      "heading": "Eco-tourism plans",
+      "body": "In August 2021 a meeting chaired by Odisha's Chief Secretary, which approved a ₹30 crore action plan for eco-tourism in the state's forests, decided to develop the Phurlijharan waterfall spot in Kalahandi Forest Division, together with the Rabandhara waterfall spot in the same division and a night-stay camp at the Jakham eco-site. The meeting noted that visitors to the state's eco-tourism destinations had grown from 11,500 in 2017-18 to 57,000 in 2020-21.\n\nLocal writers have proposed linking Phurlijharan with the Karlapat Wildlife Sanctuary and Bhawanipatna as a Kalahandi tourist circuit, and have called for better roads and cottages in the area."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Height",
+      "value": "About 30 ft (district administration)"
+    },
+    {
+      "label": "From Bhawanipatna",
+      "value": "15 km (district site); about 12 km in another account"
+    },
+    {
+      "label": "Flow",
+      "value": "Perennial"
+    },
+    {
+      "label": "Nearest railway station",
+      "value": "Bhawanipatna"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Places of Interest | Kalahandi",
+      "url": "https://kalahandi.odisha.gov.in/en/tourism/places-of-interest",
+      "publisher": "Kalahandi district administration"
+    },
+    {
+      "title": "Eco-tourism provides alternative livelihood for poor in remote areas of Odisha (7 August 2021)",
+      "url": "https://www.freepressjournal.in/business/eco-tourism-provides-alternative-livelihood-for-poor-in-remote-areas-of-odisha",
+      "publisher": "Free Press Journal (PTI)"
+    },
+    {
+      "title": "Eco Retreats Gains Currency (6 August 2021)",
+      "url": "https://tathya.in/eco-retreats-gains-currency/",
+      "publisher": "Tathya"
+    },
+    {
+      "title": "Infrastructure Development for Tourism in Kalahandi: What are The Needs! (22 January 2021)",
+      "url": "https://www.samacharjustclick.com/infrastructure-development-for-tourism-in-kalahandi-what-are-the-needs/",
+      "publisher": "Samachar Just Click"
+    }
+  ],
+  "updated": "2026-12-09"
+}
