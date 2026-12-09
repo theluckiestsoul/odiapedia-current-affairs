@@ -1,0 +1,64 @@
+{
+  "district": "sundargarh",
+  "slug": "tribal-museum-rourkela",
+  "name": "Tribal Museum Rourkela",
+  "kind": "Museum",
+  "town": "rourkela",
+  "summary": "The Tribal Museum in Rourkela, opened by President Droupadi Murmu on 21 April 2026, presents the tribal communities of Sundargarh district and Odisha's 13 particularly vulnerable tribal groups through hut displays and large interactive media installations.",
+  "sections": [
+    {
+      "heading": "Opening",
+      "body": "President Droupadi Murmu inaugurated the Tribal Museum during a day-long visit to Rourkela on 21 April 2026, as part of the Adi Parba 2026 programme. On the same day she opened a planetarium and science centre, the Nirmal Munda Parivesh Path and an integrated command and control centre in the city; news reports put the combined value of the projects at ₹158 crore, without giving a separate figure for the museum. The Governor, Hari Babu Kambhampati, Chief Minister Mohan Charan Majhi and Union Tribal Affairs Minister Jual Oram were present during the visit.\n\nIn her speech at Rourkela the President spoke of Sundargarh's forests, hills, waterfalls and rivers, and said the art and culture of the district had enriched the culture of Odisha as a whole."
+    },
+    {
+      "heading": "Displays",
+      "body": "The museum's interactive installations were made for Rourkela Smart City Limited by the Vadodara firm Myth Interactives, according to the firm's own project pages. The largest is a projection wall in the first-floor galleries, nearly 120 feet long and 8 feet high, showing the traditions and surroundings of Odisha's 13 particularly vulnerable tribal groups (PVTGs).\n\nA display of tribal huts is accompanied by touch kiosks on eight communities: the Chuktia Bhunjia, Saora, Santal, Oraon, Munda, Kisan, Paudi Bhuyan and Gadaba. The kiosks cover their dress, ornaments, work, beliefs, music and dance, and can be used in Odia, English and Hindi. The same firm also made an interactive demographic map for the museum."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Opened",
+      "value": "21 April 2026, by President Droupadi Murmu"
+    },
+    {
+      "label": "Developed for",
+      "value": "Rourkela Smart City Limited"
+    },
+    {
+      "label": "Highlight",
+      "value": "120-ft interactive wall on Odisha's 13 PVTGs"
+    },
+    {
+      "label": "Languages",
+      "value": "Odia, English and Hindi (kiosks)"
+    }
+  ],
+  "sources": [
+    {
+      "title": "President of India inaugurates Planetarium and Science Centre, Nirmal Munda Parivesh Path, Tribal Museum and Integrated Command and Control Centre at Rourkela (21 April 2026)",
+      "url": "https://www.presidentofindia.gov.in/press_releases/president-india-inaugurates-planetarium-and-science-centre-nirmal-munda-parivesh",
+      "publisher": "President's Secretariat"
+    },
+    {
+      "title": "President Murmu Inaugurate Rs 158 Cr Projects In Rourkela; Highlights Tribal Heritage, Inclusive Development (21 April 2026)",
+      "url": "https://odishabytes.com/president-murmu-inaugurate-rs-158-cr-projects-in-rourkela-highlights-tribal-heritage-inclusive-development/amp/",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "Murmu unveils Tribal Museum (22 April 2026)",
+      "url": "https://www.thehansindia.com/news/national/murmu-unveils-tribal-museum-1068142",
+      "publisher": "The Hans India"
+    },
+    {
+      "title": "Adi Sanskriti: An Interactive Projection Wall on the 13 PVTGs of Odisha",
+      "url": "https://mythinteractives.com/portfolio_page/adi-sanskriti-rourkela/",
+      "publisher": "Myth Interactives"
+    },
+    {
+      "title": "Sundargarh's Tribal Diversity: Interactive Kiosks on 8 Tribal Communities of Sundargarh District",
+      "url": "https://mythinteractives.com/portfolio_page/sundargarhs-tribal-diversity/",
+      "publisher": "Myth Interactives"
+    }
+  ],
+  "updated": "2026-12-09"
+}

@@ -500,36 +500,34 @@
   "district": "sundargarh",
   "slug": "tribal-museum-rourkela",
   "name": "Tribal Museum Rourkela",
-  "status": "candidate",
+  "status": "published",
   "kind": "Museum",
-  "lat": 22.2604,
-  "lon": 84.8536,
   "source": "wikidata",
-  "sourceRef": "Q139664107"
+  "sourceRef": "Q139664107",
+  "rev": "2026-12-09",
+  "town": "rourkela"
  },
  {
   "district": "kalahandi",
   "slug": "phurlijharan",
   "name": "Phurlijharan",
-  "status": "candidate",
+  "status": "published",
   "nameOd": "ଫୁରଲିଝରଣ",
   "kind": "Waterfall",
-  "lat": 19.7815,
-  "lon": 83.1111,
   "source": "wikidata",
-  "sourceRef": "Q22976458"
+  "sourceRef": "Q22976458",
+  "rev": "2026-12-09"
  },
  {
   "district": "gajapati",
   "slug": "lakhari-valley-wildlife-sanctuary",
   "name": "Lakhari Valley Wildlife Sanctuary",
-  "status": "candidate",
+  "status": "published",
   "nameOd": "ଲଖାରି ବନ୍ୟଜନ୍ତୁ ସଂରକ୍ଷଣାଳୟ",
-  "kind": "Protected area",
-  "lat": 19.3031,
-  "lon": 84.3239,
+  "kind": "Wildlife sanctuary",
   "source": "wikidata",
-  "sourceRef": "Q15725165"
+  "sourceRef": "Q15725165",
+  "rev": "2026-12-09"
  },
  {
   "district": "puri",
