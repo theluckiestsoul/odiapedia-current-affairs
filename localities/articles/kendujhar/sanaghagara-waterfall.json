@@ -1,0 +1,78 @@
+{
+  "district": "kendujhar",
+  "slug": "sanaghagara-waterfall",
+  "name": "Sanaghagara Waterfall",
+  "nameOd": "ସାନଘାଗରା ଜଳପ୍ରପାତ",
+  "kind": "Waterfall",
+  "summary": "Sanaghagara is a waterfall on the Machhakandana stream near Anjar village, a few kilometres from Kendujhar town on the national highway, long a popular picnic spot with a boating lake, gardens and a small tribal museum.",
+  "sections": [
+    {
+      "heading": "The waterfall",
+      "body": "The Kendujhar district administration describes Sanaghagara as lying about 8 km from Kendujhar town on the national highway towards Sambalpur, though its own directions give 6 km by road; OdishaBytes also gives about 6 km, near Anjar village, and Outlook Traveller about 5 km. The district calls the highway NH-6, while OdishaBytes calls it NH-49. The district site says the spot covers 488 hectares at about 1,950 ft above sea level, in a V-shaped valley of dolerite rock, and that its water reaches the Baitarani river through the Machhakandana nala. OdishaBytes describes the stream falling from a large rock and splitting into two at the bottom.\n\nThe name means the smaller waterfall, as Odisha Tourism notes: it is the lesser twin of Badaghagara, which lies a few kilometres away on the same stream. No official source publishes its height. Kendujhar town has the nearest railway station, and Bhubaneswar the nearest airport, about 230 km away according to the district."
+    },
+    {
+      "heading": "Facilities",
+      "body": "A 2019 OdishaBytes report credits the Sanaghagara Development Society with a rose garden, a flower park, a children's park and an artificial lake with boating, and notes an OTDC Panthasala and police and forest guest houses nearby. On 6 August 2017 the district forest department opened an eco-tourism center at Anjara near the falls, with five rest rooms with solar lighting built at a cost of over ₹1 crore, according to OdishaTV. In February 2019 the state's School and Mass Education Minister, Badri Narayan Patra, opened year-round boating, made possible by a new check dam, along with a tribal museum and a children's game zone; OdishaTV and OdishaBytes disagree on whether this was on a Saturday or a Sunday. Odisha Tourism lists a Sanaghagara nature camp offering boating, bird watching and treks.\n\nThe site drew crowds every winter, but OdishaBytes reported in July 2020 that its gate had been barricaded for four months during the COVID-19 outbreak and that facilities built at great cost were suffering from lack of maintenance. Outlook Traveller advises visitors to obey the no-bathing warning."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Stream",
+      "value": "Machhakandana, draining to the Baitarani"
+    },
+    {
+      "label": "From Kendujhar town",
+      "value": "About 8 km (district); 6 km or 5 km in other accounts"
+    },
+    {
+      "label": "Elevation",
+      "value": "About 1,950 ft above sea level (district)"
+    },
+    {
+      "label": "Area",
+      "value": "488 ha (district)"
+    },
+    {
+      "label": "Nearest railway station",
+      "value": "Kendujhar"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Sanaghagara Waterfall | Kendujhar",
+      "url": "https://kendujhar.odisha.gov.in/en/tourism/tourist-places/sanaghagara-waterfall",
+      "publisher": "Kendujhar district administration"
+    },
+    {
+      "title": "Sanaghagra Nature Camp",
+      "url": "https://apps.odishatourism.gov.in/visit/sanaghagra-nature-camp",
+      "publisher": "Odisha Tourism"
+    },
+    {
+      "title": "Odisha's Sanaghagara Waterfalls, Where Nature's Bounty Mesmerises (1 December 2019)",
+      "url": "https://odishabytes.com/odishas-sanaghagara-waterfalls-where-natures-bounty-mesmerises/amp",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "New facilities come up for tourists at Sanaghagara (3 February 2019)",
+      "url": "https://odishatv.in/odisha/new-facilities-come-up-for-tourists-at-sanaghagara-350745",
+      "publisher": "OdishaTV"
+    },
+    {
+      "title": "Boating Facility Introduced At Sanaghagara In Keonjhar (3 February 2019)",
+      "url": "https://odishabytes.com/boating-facility-begins-in-sanaghagara-in-keonjhar/amp/?nonamp=1",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "COVID-19 Locks Out Tourism At Iconic Spots In Odisha's Keonjhar (31 July 2020)",
+      "url": "https://odishabytes.com/covid-19-locks-out-tourism-at-iconic-spots-in-odishas-keonjhar/",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "Explore The Five Most Scenic Waterfalls of Odisha (6 July 2018)",
+      "url": "https://site.outlookindia.com/traveller/destinations/explore-five-scenic-waterfalls-odisha/",
+      "publisher": "Outlook Traveller"
+    }
+  ],
+  "updated": "2026-12-09"
+}
