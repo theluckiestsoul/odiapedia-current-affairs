@@ -1,0 +1,68 @@
+{
+  "district": "koraput",
+  "slug": "deomali",
+  "name": "Deomali",
+  "nameOd": "ଦେଓମାଳୀ",
+  "kind": "Mountain",
+  "summary": "Deomali is the highest peak of Odisha, in the Eastern Ghats of Koraput district, about 60 km from Koraput town. Sources give its height as 1,672 m, though the district website lists 1,762 m.",
+  "sections": [
+    {
+      "heading": "The peak",
+      "body": "Deomali rises in the Eastern Ghats of Koraput district and is described as the highest point in Odisha. The Koraput district website places it in the Purvaghat range, 60 km from Koraput. Incredible India says about 70 km, and the district's own tourism booklet, Koraput Odyssey (2016), gives 60 km from Koraput and 82 km from Jeypore. Media India and The Hindu place it in the Chandragiri-Pottangi sub-range of the Eastern Ghats.\n\nThe height is given differently. Koraput Odyssey, Incredible India, Media India and The Hindu all give 1,672 m above sea level, while the Odia page of the Koraput district website prints 1,762 m. The 1,672 m figure is the more widely repeated one. The sources do not name a block."
+    },
+    {
+      "heading": "Getting there and the climb",
+      "body": "Koraput Odyssey says the road leaves National Highway 26 at Kunduli and, after about 20 km of winding road, reaches Deomali. The Hindu reports that the peak is easily reached by vehicle, that the walk to the top took its writer about 40 minutes, and that the nearest place to stay is Similiguda; Koraput Odyssey warns that the track is quite slippery on the way down. The Hindu also notes gazebo huts used as viewpoints near the peak. The Koraput district website tags it as a place for hill climbers."
+    },
+    {
+      "heading": "Surroundings",
+      "body": "Incredible India describes the peak as surrounded by deep green forest, and the booklet mentions views of the Deomali range and of the tribal villages at its foot. Media India names the Paraja, Bhumia, Kandha, Bhotia and Mali communities in the surrounding villages and says the hill is believed to hold limestone, bauxite and gemstones; that is a claim about resources, not a report of mining. The Hindu calls these bauxite hills with little vegetation on them, and lists birds seen there, among them red-wattled lapwing, pipits, egrets, pond herons, black drongos, long-tailed shrikes and Asian pied starlings. Media India gives October to March as the best season; no official source does."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Range",
+      "value": "Eastern Ghats (Chandragiri-Pottangi sub-range)"
+    },
+    {
+      "label": "Height",
+      "value": "1,672 m in most sources; 1,762 m on the district website"
+    },
+    {
+      "label": "From Koraput",
+      "value": "About 60 km (district site and Koraput Odyssey); about 70 km (Incredible India)"
+    },
+    {
+      "label": "Road",
+      "value": "Off NH 26 at Kunduli, about 20 km of winding road"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ଦେଓମାଳୀ (Deomali)",
+      "url": "https://koraput.odisha.gov.in/tourism/tourist-places/deomali",
+      "publisher": "Koraput district website, Government of Odisha"
+    },
+    {
+      "title": "Visit Deomali, Koraput",
+      "url": "https://www.incredibleindia.gov.in/en/odisha/koraput/deomali-hills",
+      "publisher": "Incredible India, Ministry of Tourism"
+    },
+    {
+      "title": "Koraput Odyssey (A Journey into the Tribal Hinterland)",
+      "url": "https://koraput.odisha.gov.in/sites/default/files/2023-07/Koraput%20Odyssey.pdf",
+      "publisher": "District Council of Culture, Koraput"
+    },
+    {
+      "title": "Deomali: A hidden treasure in the Eastern Ghats of Odisha (28 November 2025)",
+      "url": "https://mediaindia.eu/tourism/deomali-a-hidden-treasure-in-the-eastern-ghats-of-odisha/",
+      "publisher": "Media India Group"
+    },
+    {
+      "title": "Deomali, the highest peak of Odisha, has become a hot weekend destination",
+      "url": "https://www.inkl.com/news/deomali-the-highest-peak-of-odisha-has-become-a-hot-weekend-destination",
+      "publisher": "The Hindu, via inkl"
+    }
+  ],
+  "updated": "2026-12-12"
+}
