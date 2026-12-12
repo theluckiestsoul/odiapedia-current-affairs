@@ -1,0 +1,50 @@
+{
+  "district": "puri",
+  "slug": "balukhand-konark-wildlife-sanctuary",
+  "name": "Balukhand-Konark Wildlife Sanctuary",
+  "nameOd": "ବାଲୁଖଣ୍ଡ-କୋଣାର୍କ ବନ୍ୟଜନ୍ତୁ ଅଭୟାରଣ୍ୟ",
+  "kind": "Wildlife sanctuary",
+  "summary": "Balukhand-Konark Wildlife Sanctuary is a strip of coastal forest and plantation between Puri and Konark, crossed by the Puri-Konark Marine Drive. It is known for its spotted deer and blackbuck and for olive ridley turtles nesting on its beach, and it was badly damaged by Cyclone Fani in 2019.",
+  "sections": [
+    {
+      "heading": "Location and extent",
+      "body": "The sanctuary lies along the sea coast between Puri and Konark, in the Puri (Wildlife) forest division. The state's wildlife entry-ticket portal describes it as running from Banki Muhan near Puri to Keluni Muhan near Daluakani, with the Puri-Konark Marine Drive passing through it and its entry point about 3 km from Puri. Small rivers cross it: the portal names the Nuanai, Kusabhadra, Kadua and Prachi, while a 2009 Kalpavriksh case study describes the Kushabhadra and Nuanai as the main freshwater sources for nearby villages.\n\nSources differ on its size and history. The official portal, Incredible India and news reports give an area of 87 sq km, while the Kalpavriksh study gives 71.72 sq km (7,172 hectares) and a 2019 OdishaTV report 72 sq km. The portal gives the date of notification as 1 September 1987; Kalpavriksh says the area was first declared on 23 April 1984 and the notification revised on 1 September 1987, and that no final notification had been issued at the time of its study."
+    },
+    {
+      "heading": "Plants and animals",
+      "body": "Much of the sanctuary is a sandy tract planted with casuarina and cashew. According to Kalpavriksh, the forest department planted these about four decades before the sanctuary was declared, and Australian acacia and eucalyptus were added later; jamun, ficus, neem, karanj and polang grow mostly along the rivers. The official portal also mentions mangrove forest.\n\nThe area is best known for its spotted deer and blackbuck. Other animals listed by the state include monkeys, squirrels, jungle cats, hyenas, jackals and mongooses, with monitor lizards, snakes and many birds. Olive ridley sea turtles nest on the beach. A forest officer told Kalpavriksh that the 2005 census counted around 110 blackbuck and more than 2,000 spotted deer."
+    },
+    {
+      "heading": "Cyclone Fani",
+      "body": "Cyclone Fani, which made landfall near Puri on 3 May 2019, devastated the sanctuary. Down To Earth reported that around 60 lakh trees, mostly casuarina and cashew, were uprooted, while OdishaBytes put the loss at 80 lakh trees. OdishaTV reported that about 50 of the sanctuary's 72 sq km had been severely damaged and that restoring the canopy might take years; the plan described then was casuarina on the sea-facing side, wind-resistant trees in the middle, and more meadows.\n\nEstimates of the deer population before the storm ranged from about 4,000 (Down To Earth, OdishaBytes) to about 5,000 (Deccan Herald). Many deer went missing at first, and the forest department planned to search with drones, but within two weeks forest officers said most spotted deer had come back; only one carcass was reported."
+    },
+    {
+      "heading": "Blackbuck brought back",
+      "body": "By 2024 the blackbuck, or krushnasara, had almost vanished from the sanctuary. The Principal Chief Conservator of Forests, Susanta Nanda, said the sanctuary had been set up mainly to protect blackbuck, and that the animals were lost because their habitat was turned into farmland and stray dogs attacked them. In June 2024 the forest department released ten blackbuck, six of them female, brought from Nandankanan Zoo, into a 30-hectare enclosure for about a month of quarantine, with more to follow if the effort succeeded."
+    },
+    {
+      "heading": "Visiting",
+      "body": "The state portal lists a nature camp at Nuania with six tents and boat rides on the Nuanai river near its mouth, and says there is no accommodation inside the sanctuary. It gives November to February as the best season. The nearest railway station is Puri and the nearest airport Bhubaneswar, about 60 km away by the portal's figure."
+    }
+  ],
+  "facts": [
+    { "label": "Location", "value": "Coast between Puri and Konark, Puri district" },
+    { "label": "Forest division", "value": "Puri (Wildlife)" },
+    { "label": "Area", "value": "87 sq km (official); 71.72 sq km in a 2009 study" },
+    { "label": "Notified", "value": "1 September 1987 (first declared 23 April 1984, per Kalpavriksh)" },
+    { "label": "Known for", "value": "Spotted deer, blackbuck, olive ridley nesting" },
+    { "label": "Road", "value": "Puri-Konark Marine Drive passes through it" }
+  ],
+  "sources": [
+    { "title": "Balukhand-Konark Wildlife Sanctuary", "url": "https://entrytickets-wildlife.odisha.gov.in/view_details/2", "publisher": "Odisha Forest Department, wildlife entry-ticket portal" },
+    { "title": "Wildlife of Odisha (Odisha Reference Annual 2014)", "url": "https://magazines.odisha.gov.in/orissaannualreference/2014/pdf/20-23.pdf", "publisher": "Government of Odisha" },
+    { "title": "Balukhand Konark Sanctuary", "url": "https://kalpavriksh.org/balukhand-konark-sanctuary/", "publisher": "Kalpavriksh" },
+    { "title": "Balukhand Konark Sanctuary", "url": "https://www.incredibleindia.org/content/incredible-india-v2/en/destinations/puri/balukhand-konark-sanctuary.html", "publisher": "Incredible India" },
+    { "title": "Cyclone Fani damages Odisha's seaside Balukhanda Sanctuary (17 May 2019)", "url": "https://www.downtoearth.org.in/news/wildlife-biodiversity/cyclone-fani-damages-odisha-s-seaside-balukhanda-sanctuary-64610", "publisher": "Down To Earth" },
+    { "title": "4K Spotted Deer That Braved Fani Return To Konark-Balukhand Sanctuary (13 May 2019)", "url": "https://odishabytes.com/spotted-deer-brave-cyclone-fani-along-the-coast-back-in-habitat/amp", "publisher": "OdishaBytes" },
+    { "title": "Ravaged by Fani, Balukhand may take years to get back its canopy (17 May 2019)", "url": "https://odishatv.in/odisha-news/ravaged-by-fani-balukhand-may-take-years-to-get-back-its-canopy-371263", "publisher": "OdishaTV" },
+    { "title": "Drones to find missing deer of ravaged Odisha sanctuary (16 May 2019)", "url": "https://www.deccanherald.com/national/east-and-northeast/drones-to-find-missing-deer-of-ravaged-odisha-sanctuary-734212.html", "publisher": "Deccan Herald" },
+    { "title": "10 blackbucks released into Balukhand Wildlife Sanctuary (19 June 2024)", "url": "https://odishatv.in/news/odisha/10-blackbucks-released-into-balukhand-wildlife-sanctuary-237526", "publisher": "OdishaTV" }
+  ],
+  "updated": "2026-12-12"
+}
