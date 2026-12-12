@@ -1,0 +1,72 @@
+{
+  "district": "dhenkanal",
+  "slug": "sapua-dam",
+  "name": "Sapua Dam",
+  "kind": "Dam",
+  "summary": "Sapua Dam is an earth dam on the Sapua river near Nahada village in Hindol block of Dhenkanal district, built as a medium irrigation project and more recently promoted as a picnic and tourist spot.",
+  "sections": [
+    {
+      "heading": "The dam",
+      "body": "Sapua Dam stands on the Sapua river near Nahada village in Hindol block of Dhenkanal district. The state Water Resources Department's Tier-I Emergency Action Plan for the dam (October 2019) puts the dam site 15 km from Hindol and 42 km from Dhenkanal town. It describes an earth dam 1,290 m long, with a labyrinth-type spillway 34.5 m wide that has no gates, set at the extreme left end of the dam. The plan lists the full reservoir level as 168.50 m and the minimum drawdown level as 161.10 m.\n\nThe plan is not consistent with itself on two points. Its text gives the maximum height of the dam as 25.25 m, while a summary annexure gives 26.75 m. The text also says the dam was completed in 2001, while the annexure gives 2006. A 2020 OdishaBytes report also says 2006. The plan lists a catchment of 52 sq km."
+    },
+    {
+      "heading": "Irrigation and downstream area",
+      "body": "According to the emergency action plan, Sapua is an irrigation project with a gross command area of 1,400 hectares and a culturable command area of 950 hectares. OdishaBytes describes it as a medium irrigation project built across a stream called Sapua in the Mahanadi basin. The plan names Hindol, Odapada and Dhenkanal blocks of Dhenkanal district, and Athagarh block of Cuttack district, as the areas that would be affected if the dam failed."
+    },
+    {
+      "heading": "A picnic spot",
+      "body": "In May 2020 OdishaBytes reported that the reservoir was being looked at as a new tourist destination, about 90 km from Bhubaneswar in Hindol block. The report says the name Sapua means snake and that the dam's outline resembles a snake. Travel blogs describe boating and picnics; those details are not confirmed by an official source, so check locally before planning a visit."
+    }
+  ],
+  "facts": [
+    {
+      "label": "River",
+      "value": "Sapua"
+    },
+    {
+      "label": "Block",
+      "value": "Hindol, Dhenkanal district"
+    },
+    {
+      "label": "Type",
+      "value": "Earth dam"
+    },
+    {
+      "label": "Length",
+      "value": "1,290 m"
+    },
+    {
+      "label": "Spillway",
+      "value": "Ungated labyrinth, 34.5 m wide"
+    },
+    {
+      "label": "Height",
+      "value": "25.25 m or 26.75 m (the plan gives both)"
+    },
+    {
+      "label": "Completed",
+      "value": "2001 or 2006 (sources differ)"
+    },
+    {
+      "label": "Catchment",
+      "value": "52 sq km"
+    },
+    {
+      "label": "Culturable command area",
+      "value": "950 ha"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tier-I Emergency Action Plan, Sapua Dam (October 2019)",
+      "url": "https://dowr.odisha.gov.in/sites/default/files/2021-11/Sapua%20EAP.pdf",
+      "publisher": "Odisha Water Resources Department"
+    },
+    {
+      "title": "Sapua Dam, New Tourist Destination On Horizon In Odisha (27 May 2020)",
+      "url": "https://odishabytes.com/sapua-dam-new-tourist-destination-on-horizon",
+      "publisher": "OdishaBytes"
+    }
+  ],
+  "updated": "2026-12-12"
+}

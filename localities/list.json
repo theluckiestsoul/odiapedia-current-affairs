@@ -579,35 +579,34 @@
   "district": "dhenkanal",
   "slug": "sapua-dam",
   "name": "Sapua Dam",
-  "status": "candidate",
+  "status": "published",
   "kind": "Dam",
-  "lat": 20.59,
-  "lon": 85.29,
   "source": "wikidata",
-  "sourceRef": "Q115803059"
+  "sourceRef": "Q115803059",
+  "rev": "2026-12-12"
  },
  {
   "district": "koraput",
   "slug": "deomali",
   "name": "Deomali",
-  "status": "candidate",
+  "status": "published",
   "nameOd": "ଦେଓମାଳୀ",
   "kind": "Mountain",
-  "lat": 18.6756,
-  "lon": 82.9817,
   "source": "wikidata",
-  "sourceRef": "Q15724311"
+  "sourceRef": "Q15724311",
+  "rev": "2026-12-12"
  },
  {
   "district": "gajapati",
   "slug": "devagiri-hill",
   "name": "Devagiri hill",
-  "status": "candidate",
+  "status": "thin",
   "kind": "Mountain",
   "lat": 18.8961,
   "lon": 84.1208,
   "source": "wikidata",
-  "sourceRef": "Q19891304"
+  "sourceRef": "Q19891304",
+  "note": "Listed under Gajapati, but every source that gives a district places Devagiri hill in Rayagada district near K. Singpur; no official or independent source found (only an old undated directory page and Wikipedia). Not enough verified material."
  },
  {
   "district": "puri",
