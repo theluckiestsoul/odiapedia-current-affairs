@@ -1,0 +1,93 @@
+{
+  "district": "sundargarh",
+  "slug": "mandira-dam",
+  "name": "Mandira Dam",
+  "kind": "Dam",
+  "summary": "Mandira Dam is a reservoir dam on the Sankh river near Kansbahal in Sundargarh district, built in the late 1950s to supply water to the Rourkela Steel Plant and its township. Its construction displaced over a thousand families, and their rehabilitation has remained a matter of dispute for decades.",
+  "sections": [
+    {
+      "heading": "Location and purpose",
+      "body": "The Sundargarh district administration describes Mandira Dam as lying near Kansbahal, built across the Sankh river, with its water used by the Rourkela Steel Plant. It gives the distance from Rourkela as 26 km by road and names Rourkela as the nearest railway station. A 2006 documentation of displacement around Rourkela, published by the German groups sarini and Adivasi-Koordination, places the dam about 30 km from Rourkela and says it was built to supply water to both the steel plant and its township.\n\nThe Central Water Commission's reservoir storage monitoring list, as given in a 2025 Lok Sabha answer, includes Mandira Dam with a live storage capacity of 0.309 billion cubic meters at full reservoir level. The commission's Brahmani basin water year book lists Mandira as an existing storage structure in that basin. The district's sand survey report notes the Mandira reservoir catchment in the central part of the district, with hilly terrain of roughly 200 to 600 m around it, and lists the dam among Sundargarh's tourist spots."
+    },
+    {
+      "heading": "Construction",
+      "body": "According to the sarini publication, construction began in February 1957 and was completed in June 1959; it cites the 1975 Orissa district gazetteer as saying the Hirakud Dam Organisation built the dam for Hindustan Steel Limited, the public company that then ran the Rourkela plant. The district administration says only that construction began after 1957. The same publication records the land acquired for the reservoir as 11,923.98 acres across 31 villages, though another section of it gives about 11,964 acres."
+    },
+    {
+      "heading": "Displacement and rehabilitation",
+      "body": "Figures for the people displaced by the dam differ between sources. The district administration says 2,400 families were displaced and only 843 resettled. The sarini publication quotes the gazetteer figure of 941 families (8,785 persons) and a 1995 official letter giving 1,193 families, of whom 639 moved to six resettlement colonies (Lachhda, Jhandapahar, Laing, Usra, Jaidega and Bankibahal) while the rest chose to return to their old villages. A July 2026 Rajya Sabha answer by the Ministry of Steel also gives 1,193 families displaced from Mandira, alongside 2,901 from Rourkela, and says the steel plant gave hiring preference to displaced persons, without a legal obligation to do so.\n\nComplaints have continued. The sarini publication reproduces letters from colony committees in the 1990s and 2000s alleging that jobs meant for oustees went to people who were not displaced. In July 2022 The Statesman reported that the National Human Rights Commission had sought an action taken report from the state on the rehabilitation of people displaced by the Rourkela Steel Plant and Mandira dam, after a petition alleged that some families had not received possession of land given to them on lease and that resettlement colonies had been encroached upon."
+    }
+  ],
+  "facts": [
+    {
+      "label": "River",
+      "value": "Sankh (Brahmani basin)"
+    },
+    {
+      "label": "Nearby town",
+      "value": "Kansbahal"
+    },
+    {
+      "label": "Purpose",
+      "value": "Water supply to Rourkela Steel Plant and township"
+    },
+    {
+      "label": "Built",
+      "value": "February 1957 to June 1959 (sarini, citing gazetteer)"
+    },
+    {
+      "label": "Live storage",
+      "value": "0.309 BCM at FRL (CWC list, Lok Sabha 2025)"
+    },
+    {
+      "label": "From Rourkela",
+      "value": "26 km by road (district); about 30 km (sarini)"
+    },
+    {
+      "label": "Families displaced",
+      "value": "1,193 (Ministry of Steel); 2,400 (district)"
+    },
+    {
+      "label": "Nearest railway station",
+      "value": "Rourkela (district)"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Mandira Dam | Sundargarh",
+      "url": "https://sundargarh.odisha.gov.in/en/node/47570",
+      "publisher": "Sundargarh district administration"
+    },
+    {
+      "title": "Rehabilitation of Families Affected by Steel Projects in Odisha (Rajya Sabha Starred Question No. 147, 31 July 2026)",
+      "url": "https://steel.gov.in/sites/default/files/2026-08/rs%20147.pdf",
+      "publisher": "Ministry of Steel, Government of India"
+    },
+    {
+      "title": "Reservoir Storage Monitoring System (Lok Sabha Unstarred Question No. 3207, 7 August 2025)",
+      "url": "https://eparlib.sansad.in/bitstream/123456789/2994953/1/AU3207_fUe2GF.pdf",
+      "publisher": "Lok Sabha Digital Library"
+    },
+    {
+      "title": "Adivasis of Rourkela: Looking Back on 50 Years of Indo-German Economic Cooperation (2006)",
+      "url": "https://www.adivasi-koordination.de/wpdev/wp-content/uploads/2020/02/adivasis-of-rourkela-looking-back-on-50-years-of.pdf",
+      "publisher": "sarini and Adivasi-Koordination"
+    },
+    {
+      "title": "NHRC seeks report on RSP, Mandira dam rehabilitation project (29 July 2022)",
+      "url": "https://www.thestatesman.com/cities/bhubaneshwar/nhrc-seeks-report-rsp-mandira-dam-rehabilitation-project-1503094750.html",
+      "publisher": "The Statesman"
+    },
+    {
+      "title": "Water Year Book (June 2019 - May 2020), Brahmani Basin",
+      "url": "https://cwc.gov.in/sites/default/files/brahmani-wyb-includig-sediment-2019-20compressed.pdf",
+      "publisher": "Central Water Commission"
+    },
+    {
+      "title": "District Survey Report (Sand) of Sundargarh District",
+      "url": "https://sundargarh.odisha.gov.in/sites/default/files/2023-07/2022030226.pdf",
+      "publisher": "District Environment Impact Assessment Authority, Sundargarh"
+    }
+  ],
+  "updated": "2026-12-13"
+}

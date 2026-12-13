@@ -1,0 +1,101 @@
+{
+  "district": "koraput",
+  "slug": "kolab-dam",
+  "name": "Kolab Dam (Upper Kolab Project)",
+  "kind": "Dam",
+  "summary": "The Upper Kolab dam impounds the Kolab, a tributary of the Godavari, about 20 km by road from Koraput town. Built as a multipurpose project from 1976, it feeds a hydroelectric station run by the Odisha Hydro Power Corporation, irrigates farmland in Koraput district through canals, and supplies drinking water to nearby towns.",
+  "sections": [
+    {
+      "heading": "History",
+      "body": "According to the Odisha Hydro Power Corporation (OHPC), the Government of Madras carried out preliminary investigations of the site before April 1936, and the Odisha government made detailed investigations after 1961. The Planning Commission approved the power component in August 1975 and the irrigation component in June 1976. Excavation began in 1976 under the state Irrigation and Power Department at an estimated cost of Rs 74.63 crore, and the overall estimate had risen to about Rs 300.9 crore by the 1983 revision. OHPC says the major works of Stage I were completed in 1993.\n\nPart of the irrigation component was financed by a Japanese ODA loan. A 2003 ex-post evaluation for the Japan Bank for International Cooperation records a loan agreement in December 1988 and completion in July 1998, about five years behind the target of March 1993, mainly because of delays in land acquisition and tree-felling approvals."
+    },
+    {
+      "heading": "Dam and reservoir",
+      "body": "OHPC gives the dam a length of 1,823 m and a maximum height of 70 m, with the top of the dam at 862.5 m. The overflow spillway is 169.2 m long and is fitted with 11 radial gates, each 12.2 m by 12.2 m. The full reservoir level is 858.0 m and the minimum drawdown level 844.0 m. Gross storage is given as 1,215 million cubic meters and live storage as 935 million cubic meters, with a water spread of 114.32 sq km at full reservoir level. The Koraput district administration describes the reservoir as lying at about 3,000 ft above sea level, 20 km by road from Koraput, and notes that it is used for weekend picnics and boating.\n\nIn October 2025 Ommcom News reported that the reservoir had reached 856.84 m, with live storage at 88.25 percent, and that the collectors of Koraput, Nabarangapur and Malkangiri and of Dantewada in Chhattisgarh had been alerted ahead of possible releases through the spillway."
+    },
+    {
+      "heading": "Power generation",
+      "body": "OHPC describes the project as aiming to generate 95 MW of firm power. Stage I comprised three 80 MW generating units, a 220 kV switchyard and the water conductor system, and in Stage II a fourth unit was installed and commissioned. Water reaches the powerhouse through a horseshoe-shaped tunnel 3,924 m long with a finished diameter of 6 m. A tail race 900 m long carries it into the Sati nalla stream, which is held back by the Satiguda earthen dam to form the Satiguda pond. OHPC states that power is fed into the grid at the Jeypore substation."
+    },
+    {
+      "heading": "Irrigation and water supply",
+      "body": "OHPC states that the project was planned to irrigate 47,985 ha and to supply drinking water to Damanjodi, Koraput, Sunabeda and Jeypore. The JBIC evaluation describes a left main canal (Jeypore) of 58.8 km and a right main canal (Padmapur) of 12.6 km, with a total command of about 48,000 ha. In the section financed by Japan, the wet-season irrigated area reached 14,036 ha in 1999 and 2000, about 92 percent of the target, but the dry-season area fell well short. The evaluators attributed the shortfall to higher water use than planned, upstream allocation problems and drought in 2002, and raised concerns about maintenance funding, siltation and poor supply at the tail ends of canals."
+    }
+  ],
+  "facts": [
+    {
+      "label": "River",
+      "value": "Kolab (Godavari basin)"
+    },
+    {
+      "label": "Operator (power)",
+      "value": "Odisha Hydro Power Corporation"
+    },
+    {
+      "label": "From Koraput",
+      "value": "20 km by road (district administration)"
+    },
+    {
+      "label": "Dam length / height",
+      "value": "1,823 m / 70 m"
+    },
+    {
+      "label": "Full reservoir level",
+      "value": "858.0 m"
+    },
+    {
+      "label": "Live storage",
+      "value": "935 million cubic meters"
+    },
+    {
+      "label": "Generating units",
+      "value": "4 x 80 MW"
+    },
+    {
+      "label": "Planned irrigation",
+      "value": "47,985 ha (OHPC)"
+    },
+    {
+      "label": "Work began",
+      "value": "1976"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Upper Kolab Hydro Electric Project",
+      "url": "https://ohpcltd.com/Upperkolab",
+      "publisher": "Odisha Hydro Power Corporation Ltd."
+    },
+    {
+      "title": "Upper Kolab (Dam & Apurtenant Work)",
+      "url": "https://ohpcltd.com/Upperkolab/dam",
+      "publisher": "Odisha Hydro Power Corporation Ltd."
+    },
+    {
+      "title": "Upper Kolab: Water conductor",
+      "url": "https://ohpcltd.com/Upperkolab/water_conductor",
+      "publisher": "Odisha Hydro Power Corporation Ltd."
+    },
+    {
+      "title": "Upper Kolab: Project",
+      "url": "https://ohpcltd.com/Upperkolab/project",
+      "publisher": "Odisha Hydro Power Corporation Ltd."
+    },
+    {
+      "title": "KOLAB | Koraput",
+      "url": "https://koraput.odisha.gov.in/en/tourism/tourist-places/kolab",
+      "publisher": "Koraput district administration"
+    },
+    {
+      "title": "Upper Kolab Irrigation Project Field Survey: July 2003",
+      "url": "https://www.jica.go.jp/english/our_work/evaluation/oda_loan/post/2004/pdf/2-40_full.pdf",
+      "publisher": "Japan Bank for International Cooperation (via JICA)"
+    },
+    {
+      "title": "Three Odisha Districts Put On High Alert As Upper Kolab Reservoir Water Level Hits 856.84m (2 October 2025)",
+      "url": "https://ommcomnews.com/odisha-news/three-odisha-districts-put-on-high-alert-as-upper-kolab-reservoir-water-level-hits-856-84m/",
+      "publisher": "Ommcom News"
+    }
+  ],
+  "updated": "2026-12-13"
+}

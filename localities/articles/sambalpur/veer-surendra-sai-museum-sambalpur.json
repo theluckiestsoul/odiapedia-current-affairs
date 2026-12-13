@@ -1,0 +1,81 @@
+{
+  "district": "sambalpur",
+  "slug": "veer-surendra-sai-museum-sambalpur",
+  "name": "Veer Surendra Sai Museum, Sambalpur",
+  "nameOd": "ବୀର ସୁରେନ୍ଦ୍ର ସାଏ ସଂଗ୍ରହାଳୟ, ସମ୍ବଲପୁର",
+  "kind": "Museum",
+  "summary": "The Veer Surendra Sai Museum is a museum of the history and culture of Sambalpur and western Odisha, housed in the restored Victoria Town Hall, a colonial building completed in 1904. It was opened in April 2026 after restoration by INTACH and is named after the freedom fighter Veer Surendra Sai.",
+  "sections": [
+    {
+      "heading": "The Victoria Town Hall",
+      "body": "According to a member of the Sambalpur chapter of INTACH quoted by PTI in 2017, the hall was one of the buildings named after Queen Victoria following her death in 1901. Its foundation stone was laid in 1902, it was designed by J. B. Leven Thorpey, superintending engineer of the Central Provinces, and it was inaugurated in 1904 by J. P. Hewety, Chief Commissioner of the Central Provinces. Outlook Traveller, citing L. S. S. O'Malley's gazetteer of Sambalpur, says it was built in 1904 to commemorate Victoria's reign with money raised by subscription, and OdishaBytes reports that kings, zamindars and local businessmen contributed Rs 9,417 in 1902.\n\nAfter independence the building was renamed the Veer Surendra Sai (VSS) Town Hall. Over the years it housed the Zilla School, a women's college, the former Trust Fund College and an office of the Sambalpur Development Authority."
+    },
+    {
+      "heading": "Restoration",
+      "body": "PTI reported that restoration began on 22 May 2017, with the state tourism department sanctioning Rs 1.44 crore and INTACH given the work; the then collector said the building would become a cultural center with a museum. In October 2022 OdishaBytes reported the cost as an estimated Rs 1.24 crore, said the work had been due by July 2021 but was delayed by the second wave of COVID-19, and that the museum was expected to open by December 2022. INTACH had by then begun collecting objects and invited the public to donate artefacts. The opening came later than planned, in April 2026."
+    },
+    {
+      "heading": "The museum",
+      "body": "Union Education Minister and Sambalpur MP Dharmendra Pradhan inaugurated the museum on 15 April 2026, according to Argus News, which locates it at Dalaipara in Sambalpur. OdishaTV reported the project cost as Rs 1.24 crore and described it as a joint effort of the Culture and Tourism Department, the district administration and INTACH.\n\nThe displays include archival photographs, artistic installations and curated material on the social, cultural and historical development of Sambalpur. Besides Surendra Sai, the museum honors the freedom fighters Chhabila Sai, Udanta Sai and Madhu Gadatia. Other sections cover Sambalpuri handloom, with weaving tools and textile designs, as well as ornaments such as katria and bandria, old musical instruments, traditional toys, the food of western Odisha, and festivals including Nuakhai, Puajiuntia, Bhaijiuntia, Sital Sasthi, Dhanu Yatra and Balijatra."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Building",
+      "value": "Victoria Town Hall (later VSS Town Hall)"
+    },
+    {
+      "label": "Foundation stone",
+      "value": "1902"
+    },
+    {
+      "label": "Building inaugurated",
+      "value": "1904"
+    },
+    {
+      "label": "Locality",
+      "value": "Dalaipara, Sambalpur (Argus News)"
+    },
+    {
+      "label": "Restoration",
+      "value": "INTACH, from May 2017"
+    },
+    {
+      "label": "Cost",
+      "value": "Rs 1.44 crore sanctioned (2017); Rs 1.24 crore (2022, 2026 reports)"
+    },
+    {
+      "label": "Museum opened",
+      "value": "15 April 2026"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Renovation of Victoria town hall begins (23 May 2017)",
+      "url": "https://www.business-standard.com/article/pti-stories/renovation-of-victoria-town-hall-begins-117052300504_1.html",
+      "publisher": "Business Standard (PTI)"
+    },
+    {
+      "title": "Victoria Town Hall In Sambalpur To Showcase Western Odisha Culture As A Museum (28 October 2022)",
+      "url": "https://odishabytes.com/victoria-town-hall-in-sambalpur-to-showcase-western-odisha-culture-as-a-museum",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "Colonial Era Town Hall In Sambalpur Renovated (30 October 2022)",
+      "url": "https://www.outlooktraveller.com/explore/culture/colonial-era-town-hall-in-sambalpur-renovated",
+      "publisher": "Outlook Traveller"
+    },
+    {
+      "title": "Sambalpur Gets New Museum Honouring Freedom Fighter Veer Surendra Sai (15 April 2026)",
+      "url": "https://argusenglish.in/odisha/sambalpur-gets-new-museum-honouring-freedom-fighter-veer-surendra-sai",
+      "publisher": "Argus News"
+    },
+    {
+      "title": "Sambalpur's historic Victoria Town Hall reopens as Veer Surendra Sai museum (18 April 2026)",
+      "url": "https://odishatv.in/odisha/sambalpurs-historic-victoria-town-hall-reopens-as-veer-surendra-sai-museum-11738858",
+      "publisher": "OdishaTV"
+    }
+  ],
+  "updated": "2026-12-13",
+  "town": "sambalpur"
+}

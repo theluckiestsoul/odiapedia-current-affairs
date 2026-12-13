@@ -1,0 +1,98 @@
+{
+  "district": "khordha",
+  "slug": "nalbana-bird-sanctuary",
+  "name": "Nalbana Bird Sanctuary",
+  "kind": "Wildlife sanctuary",
+  "summary": "Nalbana (Nalabana) Bird Sanctuary is a reed-covered island in the middle of Chilika Lake that was given sanctuary status in 1987. Covering about 15.5 sq km, it holds the largest concentration of wintering waterbirds counted in the lagoon. Official sources variously place it in Puri district or across Khurda, Puri and Ganjam.",
+  "sections": [
+    {
+      "heading": "Location and status",
+      "body": "Nalbana is an island in the central part of Chilika Lake, the brackish-water lagoon on the east coast of Odisha that is separated from the Bay of Bengal. The Chilika Development Authority describes it as lying in the heart of the lake and dates its sanctuary status to 1987. The state Wildlife Organisation lists the protected area as the Chilika-Nalabana Sanctuary, notified on 17 December 1987 with an area of 15.53 sq km, of which the core is about 6 sq km. Down To Earth gives the area as 15.59 sq km, and the Incredible India portal describes it as about 16 sq km.\n\nThe name is usually explained as meaning \"forest of reeds\", a reference to the vegetation that covers the island. The state wildlife portal and the Key Biodiversity Areas factsheet both note that the island is largely submerged during the monsoon months."
+    },
+    {
+      "heading": "District and administration",
+      "body": "Sources differ on which district the sanctuary belongs to. The Odisha Wildlife Organisation's page lists the districts as Khurda, Puri and Ganjam, and places it under the Chilika (Wildlife) Division, whose Divisional Forest Officer sits at Balugaon in Khurda district. The Odisha Reference Annual 2014 table of national parks and sanctuaries lists \"Chilika (Nalaban)\" under Puri district, and the central government's Incredible India portal also files it under Puri. The Odisha Review (April 2021) describes the Chilika sanctuary as lying in Puri, Ganjam and Khurda districts. Odiapedia lists the sanctuary under Khordha."
+    },
+    {
+      "heading": "Birds",
+      "body": "According to the state wildlife portal, the core of the sanctuary attracts around 400,000 waterfowl, and the island holds about 60 percent of the migratory birds that come to the lagoon each year. The Chilika Development Authority names the Spoon-billed Sandpiper, Black-tailed Godwit and White-bellied Sea Eagle among the birds seen there. The Key Biodiversity Areas factsheet for the wider Chilika site, last assessed in 2004, singles out Pallas's Fish-Eagle among globally threatened species and calls the Spoon-billed Sandpiper and Asian Dowitcher especially important records.\n\nIn the annual census, Nalbana regularly records the largest gathering in the lake. Down To Earth reported 3,43,226 birds there in January 2025, slightly fewer than the 3,47,280 counted a year earlier, out of 11,27,228 birds of 196 species counted across Chilika. OdishaBytes reported that the January 2026 count at Nalbana rose to 3,97,587 birds of 106 species, while the lake total reached 11,32,200."
+    },
+    {
+      "heading": "Visiting",
+      "body": "The state wildlife portal says that tourism inside the sanctuary is not permitted under its management plan, and that visitors can view it from the boundary during a boat trip on Chilika or a visit to the Kalijai temple. It names Balugaon as the nearest railway station and Bhubaneswar as the nearest airport, about 120 km away, with roughly two hours by road from Bhubaneswar and an hour by boat. The Incredible India portal describes guided boat excursions to the area."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Location",
+      "value": "Island in Chilika Lake"
+    },
+    {
+      "label": "Notified",
+      "value": "17 December 1987 (Odisha Wildlife Organisation)"
+    },
+    {
+      "label": "Area",
+      "value": "15.53 sq km (core about 6 sq km)"
+    },
+    {
+      "label": "Districts (official sources)",
+      "value": "Khurda, Puri and Ganjam (wildlife portal); Puri (Reference Annual 2014)"
+    },
+    {
+      "label": "Forest division",
+      "value": "Chilika (Wildlife) Division, Balugaon"
+    },
+    {
+      "label": "Birds counted (Jan 2026)",
+      "value": "3,97,587 of 106 species (OdishaBytes)"
+    },
+    {
+      "label": "Nearest railway station",
+      "value": "Balugaon"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Chilika-Nalabana Sanctuary",
+      "url": "https://wildlife.odisha.gov.in/protectedareas/ProtectedareasChilikaNalaban",
+      "publisher": "Odisha Wildlife Organisation, Forest Department, Government of Odisha"
+    },
+    {
+      "title": "Nalabana Island || Chilika Development Authority",
+      "url": "https://www.chilika.com/nalabana-island.php",
+      "publisher": "Chilika Development Authority"
+    },
+    {
+      "title": "Odisha Reference Annual 2014: National Parks and Wildlife Sanctuaries in Odisha",
+      "url": "https://magazines.odisha.gov.in/orissaannualreference/2014/pdf/24-25.pdf",
+      "publisher": "Information and Public Relations Department, Government of Odisha"
+    },
+    {
+      "title": "Wildlife of Odisha (Odisha Review, April 2021)",
+      "url": "https://magazines.odisha.gov.in/Orissareview/2021/April/engpdf/7-11.pdf",
+      "publisher": "Information and Public Relations Department, Government of Odisha"
+    },
+    {
+      "title": "Nalaban Bird Sanctuary, Puri: Wetland Haven | Incredible India",
+      "url": "https://www.incredibleindia.gov.in/en/odisha/puri/nalaban-bird-sanctuary",
+      "publisher": "Ministry of Tourism, Government of India"
+    },
+    {
+      "title": "Nalabana Bird Sanctuary (Chilika Lake) (18335)",
+      "url": "https://www.keybiodiversityareas.org/site/factsheet/18335",
+      "publisher": "Key Biodiversity Areas Partnership"
+    },
+    {
+      "title": "Fewer birds visit Odisha's Chilika Lake this winter, census reveals (20 January 2025)",
+      "url": "https://www.downtoearth.org.in/environment/fewer-birds-visit-odishas-chilika-lake-this-winter-census-reveals",
+      "publisher": "Down To Earth"
+    },
+    {
+      "title": "Odisha's Chilika Welcomes 11.32 Lakh Birds Of 196 Species This Winter (19 January 2026)",
+      "url": "https://odishabytes.com/odishas-chilika-welcomes-11-32-lakh-birds-of-196-species-this-winter/",
+      "publisher": "OdishaBytes"
+    }
+  ],
+  "updated": "2026-12-13"
+}

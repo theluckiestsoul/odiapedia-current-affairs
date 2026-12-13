@@ -1,0 +1,61 @@
+{
+  "district": "angul",
+  "slug": "black-diamond-museum-angul",
+  "name": "Black Diamond Museum and Library, Angul",
+  "nameOd": "ବ୍ଲାକ୍ ଡାୟମଣ୍ଡ ମ୍ୟୁଜିୟମ୍ ଏବଂ ଲାଇବ୍ରେରି",
+  "kind": "Museum",
+  "summary": "The Black Diamond complex in Angul is a museum and library on coal, planned by the Angul district administration with Mahanadi Coalfields Limited (MCL) from 2020. Since January 2024, entry to the complex, which also has an interpretation center, a conference hall and an auditorium, has been booked through an online reservation system.",
+  "sections": [
+    {
+      "heading": "Plan",
+      "body": "In December 2020 OdishaBytes reported that the Angul district administration planned a museum and library called \"Black Diamond\" at Angul. The project was to be built jointly by Mahanadi Coalfields Limited (MCL) and an unnamed national-level company, at a cost of Rs 25 crore on 3.5 acres of land. The plan was for a three-story, fully digitized building whose museum would display equipment once used in coal mining and trace coal from its discovery to its use, together with an international library of books by Indian and foreign authors. The foundation was expected to be laid in 2020 and construction to take about 18 months. The report compared it with the coal museum built by Coal India Limited in Assam, which it said was not fully digitized."
+    },
+    {
+      "heading": "The complex and entry",
+      "body": "An Angul district administration notice says the collector and district magistrate, Siddharth Shankar Swain, launched an online reservation system for entry into the Black Diamond Complex on 1 January 2024. The notice lists the bookable facilities as general entry, the international library, an interpretation center, a conference hall and an auditorium with 400 seats. Visits are booked in one-hour slots between 9 am and 5 pm, with up to 30 people per slot, and the complex is closed on Thursdays for maintenance. Fees depend on the option chosen, and children under seven do not pay. The system runs on the National Informatics Centre's ServicePlus platform; a confirmation slip with a QR code is generated after booking and checked at the complex."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Theme",
+      "value": "Coal and coal mining"
+    },
+    {
+      "label": "Developers (2020 plan)",
+      "value": "Mahanadi Coalfields Limited with a national-level company"
+    },
+    {
+      "label": "Planned cost",
+      "value": "Rs 25 crore (2020 report)"
+    },
+    {
+      "label": "Site area",
+      "value": "3.5 acres (2020 report)"
+    },
+    {
+      "label": "Online booking launched",
+      "value": "1 January 2024"
+    },
+    {
+      "label": "Facilities",
+      "value": "Museum, international library, interpretation center, conference hall, 400-seat auditorium"
+    },
+    {
+      "label": "Weekly closure",
+      "value": "Thursday"
+    }
+  ],
+  "sources": [
+    {
+      "title": "'Black Diamond' Museum To Come Up At Odisha's Angul (1 December 2020)",
+      "url": "https://odishabytes.com/black-diamond-museum-to-come-up-at-odishas-angul",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "Online Reservation System for entry into the Black Diamond Complex, Angul, Odisha (1 January 2024)",
+      "url": "https://cdnbbsr.s3waas.gov.in/s316ba72172e6a4f1de54d11ab6967e371/uploads/2024/01/2024010642.pdf",
+      "publisher": "Angul district administration"
+    }
+  ],
+  "updated": "2026-12-13"
+}
