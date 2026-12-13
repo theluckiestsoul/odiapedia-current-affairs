@@ -1,0 +1,66 @@
+{
+  "district": "gajapati",
+  "slug": "gandahati-waterfall",
+  "name": "Gandahati Waterfall",
+  "kind": "Waterfall",
+  "summary": "Gandahati is a perennial forest waterfall about 27 km from Paralakhemundi in Gajapati district, about 20 m high and fed from the Mahendragiri range. A long-standing picnic spot, it nearly dried up for the first time in the summer of 2024.",
+  "sections": [
+    {
+      "heading": "The waterfall",
+      "body": "The Gajapati district administration describes Gandahati as one of the muthas (old revenue divisions) of the Paralakhemundi zamindari and as the district's main and most popular waterfall, about 27 km from Paralakhemundi, the district headquarters. Its page places it in Rayagada block, gives the height of the fall as 20 m and its altitude as 180.5 m, and puts the area of the waterfall zone at 1,212.40 ha. Outlook Traveller also gives about 27 km by road from Paralakhemundi, while OdishaBytes gives 30 km from Paralakhemundi and 153 km from Berhampur. The Odisha Reference Annual 2017 lists Gandahati among the identified tourist centers of Gajapati district as a scenic spot and waterfall with hills and forest.\n\nOutlook Traveller describes the water tumbling over a broad rock wall in thick forest. The name is said to come from the herds of elephants that once lived there; the district notes that they are no longer found. Animals it lists for the area include leopard, sambar and peafowl."
+    },
+    {
+      "heading": "Getting there and visitors",
+      "body": "Paralakhemundi has the nearest railway station, 27 km away, though the district notes that few trains serve it. The district gives the nearest airports as Visakhapatnam, about 170 km from Paralakhemundi, and Bhubaneswar, about 280 km by road. It describes the source of water as perennial and says visitors come throughout the year, calling it a picnic spot for people from near and far."
+    },
+    {
+      "heading": "Drying up in 2024",
+      "body": "In April 2024 OdishaBytes reported that the waterfall had shrunk to a thin streak of water running down the rock, which local people said they had never seen before, even at the height of summer. Residents blamed low rainfall in the Mahendragiri hills, the source of its water. A local farmer quoted in the report linked the change to cashew plantations, which he said had replaced about 90% of the natural forest in the area, and another resident warned that a planned rubber plantation would make things worse; the report presents these as local views rather than established findings."
+    }
+  ],
+  "facts": [
+    {
+      "label": "From Paralakhemundi",
+      "value": "About 27 km (district); 30 km (OdishaBytes)"
+    },
+    {
+      "label": "Height",
+      "value": "About 20 m (district)"
+    },
+    {
+      "label": "Water",
+      "value": "Perennial, from the Mahendragiri range"
+    },
+    {
+      "label": "Nearest railway station",
+      "value": "Paralakhemundi"
+    },
+    {
+      "label": "Nearest airport",
+      "value": "Visakhapatnam, about 170 km"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Gandahati Waterfalls | Gajapati",
+      "url": "https://gajapati.odisha.gov.in/en/tourism/tourist-places/waterfalls",
+      "publisher": "Gajapati district administration"
+    },
+    {
+      "title": "Odisha Reference Annual 2017: District Place Importance (pp. 300-312)",
+      "url": "https://magazines.odisha.gov.in/orissaannualreference/ORA-2017/pdf/page-300-312.pdf",
+      "publisher": "Government of Odisha"
+    },
+    {
+      "title": "Dried Up Gandahati Waterfall In Odisha's Gajapati Turns Away Tourists This Summer (27 April 2024)",
+      "url": "https://odishabytes.com/dried-up-gandahati-waterfall-in-odishas-gajapati-turns-away-tourists-this-summer/amp",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "Paralakhemundi Off The Beaten Track In Odisha (19 September 2022)",
+      "url": "https://www.outlooktraveller.com/amp/story/explore/city-breaks/paralakhemundi-off-the-beaten-track-in-odisha",
+      "publisher": "Outlook Traveller"
+    }
+  ],
+  "updated": "2026-12-13"
+}
