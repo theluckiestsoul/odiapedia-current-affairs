@@ -1,0 +1,82 @@
+{
+  "district": "khordha",
+  "slug": "ashok-nagar",
+  "name": "Ashok Nagar",
+  "kind": "Locality",
+  "town": "bhubaneswar",
+  "summary": "Ashok Nagar is an early residential area of Bhubaneswar's new capital in the Unit-II neighborhood near Janpath, with a large stock of old government quarters. Since 2025 the state government has been clearing some 410 quarters in Ashok Nagar and Unit-II to build a guest house for district visitors and a multipurpose building.",
+  "sections": [
+    {
+      "heading": "Origins",
+      "body": "A 2019 OdishaBytes feature on Bhubaneswar's locality names lists Ashok Nagar, with Saheed Nagar and Bapuji Nagar, among the \"newly created nagars\" of the new capital in which the government allotted residential plots. These areas were meant to be purely residential, the article says, but later turned into business hubs. A 2025 state government order, as reported by Ommcom News, describes the area as \"Unit-II, Ashok Nagar\", tying it to one of the numbered neighborhood units of the capital; a 2023 essay by PK Das in Question of Cities notes that the first six units, planned under Otto Koenigsberger's scheme, are the oldest parts of the city."
+    },
+    {
+      "heading": "Government quarters",
+      "body": "Much of the area is made up of government housing. In May 2020 OdishaBytes reported a state plan to build high-rise residential and commercial complexes in the Unit-2 area, with quarters numbered VA-13/1 to VA-36/4 to be demolished. In July 2022 Chief Minister Naveen Patnaik told the Assembly in a written reply that 410 government quarters at Unit-2 would be razed and redeveloped under a public-private partnership, and that 124 quarters there were vacant and unallotted.\n\nIn June 2025 OdishaTV reported that demolition under the capital redevelopment project would begin with about 410 quarters in the Ashok Nagar and Unit-2 localities. Occupants were served eviction notices giving them six months to vacate, and the works minister said about 1,500 new quarters would be built in place of old ones across the city. The report added that more than 90 illegally occupied quarters in Unit-8 and Ashok Nagar had earlier been cleared and sealed by the Bhubaneswar Municipal Corporation and the Bhubaneswar Development Authority."
+    },
+    {
+      "heading": "Atithi Bhawan",
+      "body": "In June 2025 the General Administration and Public Grievance Department approved an Atithi Bhawan (guest house) at Unit-II, Ashok Nagar, on about three acres. Sambad English reported that it is meant for people from the districts who come to Bhubaneswar for official work or medical treatment, as part of a wider plan announced by the revenue minister for 30 guest houses in the capital, one for each district, with 100 rooms each. OdishaTV reported that a multipurpose vertical building and an IT complex were also planned at the same location."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Type",
+      "value": "Residential locality of Bhubaneswar"
+    },
+    {
+      "label": "Planning unit",
+      "value": "Unit-II"
+    },
+    {
+      "label": "Quarters to be redeveloped",
+      "value": "About 410 (Ashok Nagar and Unit-2)"
+    },
+    {
+      "label": "Vacant quarters (2022)",
+      "value": "124 in Unit-2"
+    },
+    {
+      "label": "Planned building",
+      "value": "Atithi Bhawan, about 3 acres (approved June 2025)"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Story Behind Bhubaneswar's Localities: Heard Of Master Canteen's Samosa? (13 April 2019)",
+      "url": "https://odishabytes.com/the-curious-names-of-bhubaneswar-localities/amp/",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "How Bhubaneswar's master plan was overtaken by unsustainable development (27 January 2023)",
+      "url": "https://questionofcities.org/?p=8532",
+      "publisher": "Question of Cities"
+    },
+    {
+      "title": "Odisha Government Plans Major High-Rise Projects In Bhubaneswar (29 May 2020)",
+      "url": "https://odishabytes.com/odisha-government-plans-major-high-rise-projects-in-bhubaneswar/amp",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "410 Govt Quarters At Unit-2 In Odisha Capital To Be Razed, Redeveloped: Govt In Assembly (25 July 2022)",
+      "url": "https://odishabytes.com/410-govt-quarters-at-unit-2-in-odisha-capital-to-be-razed-redeveloped-govt-in-assembly/",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "Capital Redevelopment Project: 410 govt quarters to be demolished in Bhubaneswar (17 June 2025)",
+      "url": "https://odishatv.in/news/odisha/capital-redevelopment-project-410-govt-quarters-to-be-demolished-in-bhubaneswar-265795",
+      "publisher": "OdishaTV"
+    },
+    {
+      "title": "'Atithi Bhawan' for visitors to come up in Bhubaneswar as Odisha govt approves project (16 June 2025)",
+      "url": "https://sambadenglish.com/latest-news/atithi-bhawan-for-visitors-to-come-up-in-bhubaneswar-as-odisha-govt-approves-project-9368722",
+      "publisher": "Sambad English"
+    },
+    {
+      "title": "Odisha Govt Approves Construction Of 'Atithi Bhawan' In Bhubaneswar (16 June 2025)",
+      "url": "https://ommcomnews.com/?p=687086",
+      "publisher": "Ommcom News"
+    }
+  ],
+  "updated": "2026-12-14"
+}

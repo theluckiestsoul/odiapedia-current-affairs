@@ -1,0 +1,81 @@
+{
+  "district": "khordha",
+  "slug": "rasulgarh",
+  "name": "Rasulgarh",
+  "kind": "Locality",
+  "town": "bhubaneswar",
+  "summary": "Rasulgarh is a locality of Bhubaneswar on National Highway 16, centred on Rasulgarh Square. It is known for its flyover on the Bhubaneswar-Cuttack highway, opened in 2015, and for a large community Durga Puja, and it is the planned starting point of a proposed expressway to Raghunathpur.",
+  "sections": [
+    {
+      "heading": "Name and policing",
+      "body": "In a 2019 OdishaBytes article on the names of Bhubaneswar's localities, writer Taranisen Pattnaik derived Rasulgarh from \"Wasuligarh\", which he described as a toll gate set up to collect tax from passersby during the Mughal period in Odisha. No other source read for this article gives an origin for the name.\n\nFor policing the area comes under Mancheswar police station of the Bhubaneswar-Cuttack Police Commissionerate, which lists Rasulgarh OP as its one outpost. The station, set up on 28 August 1991 and based at Mancheswar Industrial Estate, covers about 32.5 sq km and a population of about 1.5 lakh."
+    },
+    {
+      "heading": "Flyover and roads",
+      "body": "The Rasulgarh flyover was built as part of the six-laning of the 67 km Bhubaneswar-Chandikhol section of the Kolkata-Chennai highway, a Rs 1,047 crore project carried out on a design, build, finance, operate and transfer basis by Shree Jagannath Expressways Private Limited, with Rs 205 crore from the National Highways Authority of India (NHAI). The NHAI signed the agreement in August 2010, and work dragged on for more than four years because of encroachment and land problems. The flyover opened partially on 1 October 2015 for traffic from Bhubaneswar towards Cuttack.\n\nIn February 2023 the Commissionerate Police barred vehicles coming from Vani Vihar towards Cuttack or Puri from using the flyover while a road overbridge was built on NH-16, sending them over a new overbridge at VSS Nagar and along the service road through Rasulgarh Square to Palasuni. In October 2025 Swarajya, citing The New Indian Express, reported that the state government was planning a four-lane expressway from Rasulgarh to Raghunathpur as an alternative to the congested Jayadev Vihar-Nandankanan road; its alignment had not been fixed."
+    },
+    {
+      "heading": "Durga Puja",
+      "body": "The Rasulgarh Durga Puja Parichalana Committee organises the locality's Durga Puja. In 2019, its 27th year, OdishaBytes reported a flower-decorated gate and pandal 80 ft high and 155 ft wide made by about 75 artisans from Kolkata, a 25 ft image made by artisans from Cuttack, a Meena Bazaar with food stalls from different districts, and spending of about Rs 35 lakh. The committee said it had not held a Ravan Podi (burning of a Ravana effigy) for six years, to limit pollution."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Type",
+      "value": "Locality of Bhubaneswar"
+    },
+    {
+      "label": "Highway",
+      "value": "NH-16 (Kolkata-Chennai), Rasulgarh flyover"
+    },
+    {
+      "label": "Flyover opened",
+      "value": "Partially, 1 October 2015"
+    },
+    {
+      "label": "Police",
+      "value": "Rasulgarh OP, Mancheswar police station"
+    },
+    {
+      "label": "Name origin (one account)",
+      "value": "\"Wasuligarh\", a Mughal-era toll gate"
+    },
+    {
+      "label": "Festival",
+      "value": "Rasulgarh Durga Puja (27th year in 2019)"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Story Behind Bhubaneswar's Localities: Heard Of Master Canteen's Samosa? (15 April 2019)",
+      "url": "https://odishabytes.com/the-curious-names-of-bhubaneswar-localities",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "Mancheswar Police Station",
+      "url": "https://bhubaneswarcuttackpolice.gov.in/policestations/mancheswar",
+      "publisher": "Bhubaneswar-Cuttack Police Commissionerate"
+    },
+    {
+      "title": "Rasulgarh flyover in Odisha capital opens partially for public (1 October 2015)",
+      "url": "https://sambadenglish.com/rasulgarh-flyover-in-odisha-capital-opens-partially-for-public",
+      "publisher": "Sambad English"
+    },
+    {
+      "title": "Traffic Restrictions At Rasulgarh Flyover Bridge In Bhubaneswar (1 February 2023)",
+      "url": "https://odishabytes.com/traffic-restrictions-at-rasulgarh-flyover-bridge-in-bhubaneswar/amp/",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "Odisha Government Plans New Four-Lane Expressway From Rasulgarh To Raghunathpur To Ease Bhubaneswar's Traffic Congestion (12 October 2025)",
+      "url": "https://swarajyamag.com/amp/story/news-brief/odisha-government-plans-new-four-lane-expressway-from-rasulgarh-to-raghunathpur-to-ease-bhubaneswars-traffic-congestion",
+      "publisher": "Swarajya"
+    },
+    {
+      "title": "Flower-Bedecked Pandals Await Devotees During Durga Puja In Rasulgarh (2 October 2019)",
+      "url": "https://odishabytes.com/flower-bedecked-pandals-await-devotees-during-durga-puja-in-rasulgarh/",
+      "publisher": "OdishaBytes"
+    }
+  ],
+  "updated": "2026-12-14"
+}

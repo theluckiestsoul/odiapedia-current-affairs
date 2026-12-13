@@ -1,0 +1,123 @@
+{
+  "district": "khordha",
+  "slug": "unit-1-market",
+  "name": "Unit 1 Market",
+  "kind": "Locality",
+  "town": "bhubaneswar",
+  "summary": "Unit 1 Market, with the Unit 1 Haat beside it, is the main market of Unit I, one of the original neighbourhood units of Bhubaneswar's new capital. Set up in 1957 near AG Square, it combines a market building, a daily haat with hundreds of stalls and a wholesale vegetable market, and has long been the subject of redevelopment and relocation plans.",
+  "sections": [
+    {
+      "heading": "A market of the planned capital",
+      "body": "The new capital at Bhubaneswar was planned after the Odisha government engaged Koenigsberger as town planner in 1948, and Jawaharlal Nehru laid its foundation stone on 13 April 1949. Writing in 2023, P.K. Das described Koenigsberger's neighbourhood units as self-contained areas with their own schools, dispensaries, shopping and entertainment within walking distance, with \"shopping squares\" set back from the main roads, and noted that the first six units are the oldest parts of the city.\n\nAccording to OdishaBytes, the market in Unit I was set up in 1957. The unit also held the Adivasi Exhibition Ground, where the state's annual Adivasi Mela was held after it moved from Cuttack to Bhubaneswar in 1954, until it shifted to the IDCO Exhibition Ground in Unit III in 2018."
+    },
+    {
+      "heading": "Market, haat and wholesale trade",
+      "body": "Bhubaneswar Smart City's visitor guide describes the Unit 1 Haat, on the other side of the market building, as hundreds of stalls lining both sides of the daily market, selling utensils, electronic goods, clothing, footwear, accessories, costume jewellery and new and second-hand books, and lists it as open from 10 am to 10 pm and closed on Mondays. The Incredible India tourism site lists the Unit-1 Market Building for low-priced clothes, footwear and electronics.\n\nThe complex also holds a wholesale vegetable market, a few metres from AG Square near Capital Police Station. In 2022 OdishaBytes counted about 49 wholesale vendors there, with more than 200 trucks carrying vegetables from it across the state. In 2025 Sambad English reported that the market produced nearly 30 tonnes of organic waste a day; the Bhubaneswar Municipal Corporation (BMC), which already ran a micro composting centre there, was setting up a 3,500 sq ft biogas plant with a private agency and doubling the sanitation staff from 12 to 24."
+    },
+    {
+      "heading": "Redevelopment and relocation plans",
+      "body": "In February 2022 the BMC and the Housing and Urban Development Department decided to move the wholesale vegetable market to about 10 acres at Bhagabanpur on the city's outskirts to relieve congestion around AG Square. In September 2022 OdishaBytes reported that a detailed project report was ready for a multi-storey market complex in Unit I, first planned about a decade earlier, with encroachments the main obstacle.\n\nBy October 2025, OdishaTV reported, the plan was for a modern complex on three acres for about 2,000 traders, for which 42 government quarters and two slum areas had been demolished, but the project was still on paper after 11 years. The BMC had built boundary walls at the 10-acre Bhagabanpur site at a cost of about Rs 2.5 crore, but Mayor Sulochana Das said the relocation was stalled because the state had not released further funds."
+    },
+    {
+      "heading": "Closures and fires",
+      "body": "On 28 September 2023 the Rajdhani Daily Market Traders' Association shut the haat to demand parking, drainage and the removal of encroaching temporary shops, and reopened it on 4 October after assurances from BMC officials; an association member put traders' losses at Rs 30 to 35 crore.\n\nA fire on 22 October 2025 cost more than 40 traders their shops and goods. Some traders alleged arson linked to rivalry within the market, which the head of a traders' body denied, and the BMC announced a standard operating procedure for major markets, supervised committee elections, group insurance and a ban on polythene covers and stall extensions. On 20 January 2026 another fire, in front of the vending kiosks, destroyed more than 40 shops; 13 fire tenders took nearly three hours to control it, and the BMC closed the whole market for a day while the mayor blamed vendors for ignoring fire safety rules."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Type",
+      "value": "Market and haat in Unit I, Bhubaneswar"
+    },
+    {
+      "label": "Set up",
+      "value": "1957 (OdishaBytes)"
+    },
+    {
+      "label": "Location",
+      "value": "Near AG Square and Capital Police Station"
+    },
+    {
+      "label": "Haat hours (Smart City guide)",
+      "value": "10 am to 10 pm, closed Mondays"
+    },
+    {
+      "label": "Managed by",
+      "value": "Bhubaneswar Municipal Corporation"
+    },
+    {
+      "label": "Organic waste",
+      "value": "Nearly 30 tonnes a day (2025)"
+    },
+    {
+      "label": "Wholesale relocation site",
+      "value": "Bhagabanpur, about 10 acres (planned)"
+    },
+    {
+      "label": "Major fires",
+      "value": "22 October 2025; 20 January 2026"
+    }
+  ],
+  "sources": [
+    {
+      "title": "The New Capital at Bhubaneswar (Odisha Review, April 2013)",
+      "url": "https://magazines.odisha.gov.in/Orissareview/2013/apr/engpdf/55-59.pdf",
+      "publisher": "Government of Odisha"
+    },
+    {
+      "title": "How Bhubaneswar's master plan was overtaken by unsustainable development (27 January 2023)",
+      "url": "https://questionofcities.org/?p=8532",
+      "publisher": "Question of Cities"
+    },
+    {
+      "title": "Adivasi Mela 2022",
+      "url": "https://stsc.odisha.gov.in/news/annual-adivasi-mela-2022",
+      "publisher": "ST and SC Development Department, Government of Odisha"
+    },
+    {
+      "title": "Unit Haat",
+      "url": "https://visit.bhubaneswar.me/explore/shopping/unit-haat",
+      "publisher": "Bhubaneswar Smart City"
+    },
+    {
+      "title": "Bhubaneswar: a shopper's delight",
+      "url": "https://www.incredibleindia.gov.in/en/odisha/bhubaneswar/bhubaneswar-a-shoppers-delight",
+      "publisher": "Incredible India, Ministry of Tourism"
+    },
+    {
+      "title": "Decongestion Move: Bhubaneswar's Unit 1 Wholesale Vegetable Market To Get New Address (10 February 2022)",
+      "url": "https://odishabytes.com/decongestion-move-bhubaneswars-unit-1-vegetable-market-to-get-new-address/amp",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "Bhubaneswar To Have Modern Market Complex In Unit I, Tender To Be Floated (24 September 2022)",
+      "url": "https://odishabytes.com/bhubaneswar-to-have-modern-market-complex-in-unit-i-tender-to-be-floated/amp/",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "Unit-I Market In Bhubaneswar Reopens (4 October 2023)",
+      "url": "https://odishabytes.com/unit-i-market-in-bhubaneswar-reopens/",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "Bhubaneswar's Unit-1 market to get biogas plant to tackle growing waste load (5 August 2025)",
+      "url": "https://sambadenglish.com/latest-news/bhubaneswars-unit-1-market-to-get-biogas-plant-to-tackle-growing-waste-load-9626844",
+      "publisher": "Sambad English"
+    },
+    {
+      "title": "Bhubaneswar Unit-1 market fire an 'act of revenge'; BMC plans new SOP for city markets (24 October 2025)",
+      "url": "https://odishatv.in/odisha/bhubaneswar-unit-1-market-fire-an-act-of-revenge-bmc-plans-new-sop-for-city-markets-10589592",
+      "publisher": "OdishaTV"
+    },
+    {
+      "title": "Bhubaneswar Unit-I Market Fire Mishap: Traders Use Polythene Sheets Despite BMC's Restriction (30 October 2025)",
+      "url": "https://sambadenglish.com/latest-news/bhubaneswar-unit-i-market-fire-mishap-traders-use-polythene-sheets-despite-bmcs-restriction-10605721",
+      "publisher": "Sambad English"
+    },
+    {
+      "title": "Bhubaneswar Unit-1 Market closed for a day after massive fire (20 January 2026)",
+      "url": "https://sambadenglish.com/latest-news/bhubaneswar-unit-1-market-closed-for-a-day-after-massive-fire-11014796",
+      "publisher": "Sambad English"
+    }
+  ],
+  "updated": "2026-12-14"
+}

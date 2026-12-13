@@ -1,0 +1,115 @@
+{
+  "district": "khordha",
+  "slug": "mancheswar",
+  "name": "Mancheswar",
+  "kind": "Locality",
+  "town": "bhubaneswar",
+  "summary": "Mancheswar is an industrial locality of Bhubaneswar, known for the Mancheswar Industrial Estate, the East Coast Railway's Carriage Repair Workshop, a railway station being rebuilt under the Amrit Bharat Station Scheme, and a police station of the Bhubaneswar-Cuttack Commissionerate. It is distinct from the Mancheswar near Cuttack.",
+  "sections": [
+    {
+      "heading": "Industrial estate",
+      "body": "Mancheswar Industrial Estate lies within the Bhubaneswar Municipal Corporation limits. A 2012 industrial profile of Khordha district by the MSME-Development Institute, citing figures from the Odisha Industrial Infrastructure Development Corporation (IDCO), listed 254 sheds at Mancheswar, all of them allotted, and named units such as a packaging firm and Orissa Drugs and Chemicals Ltd. as located in the estate. A 2022 study of Bhubaneswar's industrial zones by Sukanya Kumari Patro put the number of industries at about 650, called it the densest industrial area in the city, and noted that it is far larger than the nearby Rasulgarh estate. The two counts measure different things (sheds versus industries) and are not directly comparable.\n\nAn Odisha Review article on IDCO from July 2006 mentioned a proposal to upgrade facilities at Mancheswar under a central infrastructure scheme and described Tower 2000, a seven-storey building in the estate with about 94,000 square feet of built-up area. The National Skill Training Institute (NSTI) Bhubaneswar, which began in 1982 as a Model Industrial Training Institute at Choudwar near Cuttack and took its present name in 2018-19, now gives its location as Mancheswar Industrial Estate and trains instructors in trades such as fitter, electrician and welder."
+    },
+    {
+      "heading": "Carriage Repair Workshop",
+      "body": "The Carriage Repair Workshop at Mancheswar, run by East Coast Railway, overhauls passenger coaches. According to a PTI report of January 2014, it turned out its first coach in 1983. At that time Railway Board norms set its standard capacity at 100 coaches a month, including 10 air-conditioned coaches, and in November 2013 it turned out 153 coaches, its highest monthly figure. Business Standard reported in mid-2013 that the Railway Board had sanctioned Rs 25 crore in 2008-09 to raise periodic overhaul capacity to 150 coaches a month and that the workshop had overhauled its first LHB Rajdhani coach in May 2013, work earlier sent to workshops in West Bengal, Haryana and Uttar Pradesh. Railway Gazette International reported in August 2013 that a Rs 250 million modernisation had raised capacity to 150 coaches a month.\n\nIn April 2016 Sambad English reported that the workshop called itself the most productive on Indian Railways in 2015-16, with periodic overhaul output up 53 percent, and that it had trained more than 1,800 ITI and diploma holders. In January 2023 East Coast Railway's general manager inspected the workshop and opened a new section for mounting coach utilities."
+    },
+    {
+      "heading": "Railway station and police",
+      "body": "Mancheswar railway station serves the industrial area. In October 2024 The Hans India reported that it was one of 57 stations in the East Coast Railway zone chosen under the Amrit Bharat Station Scheme, that it handled 22 trains, and that plans included a new two-level station building of 760 square metres, a 12-metre-wide foot overbridge, four lifts and a parking area, with work then 35 percent complete. A UNI report of November 2026 put the investment at about Rs 15.49 crore.\n\nMancheswar police station, part of the Bhubaneswar-Cuttack Police Commissionerate, is located in the industrial estate. The commissionerate's page gives its date of establishment as 28 August 1991 and states that it covers about 32.5 square kilometres and a population of about 1.5 lakh, with an outpost at Rasulgarh."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Type",
+      "value": "Industrial locality of Bhubaneswar"
+    },
+    {
+      "label": "Industrial estate sheds (2012)",
+      "value": "254, all allotted (MSME-DI, citing IDCO)"
+    },
+    {
+      "label": "Industries (2022 study)",
+      "value": "About 650"
+    },
+    {
+      "label": "Carriage workshop first coach",
+      "value": "1983 (PTI)"
+    },
+    {
+      "label": "Workshop operator",
+      "value": "East Coast Railway"
+    },
+    {
+      "label": "Police station established",
+      "value": "28 August 1991"
+    },
+    {
+      "label": "Station upgrade",
+      "value": "Amrit Bharat Station Scheme, about Rs 15.49 crore"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Brief Industrial Profile of Khorda District (2012)",
+      "url": "https://dcmsme.gov.in/old/dips/BIPS-Khorda-2012.pdf",
+      "publisher": "MSME-Development Institute, Ministry of MSME"
+    },
+    {
+      "title": "Industrial Estate Zones of Bhubaneswar, (Odisha) (November 2022)",
+      "url": "https://rjpn.org/ijcspub/papers/IJCSP22D1192.pdf",
+      "publisher": "International Journal of Current Science"
+    },
+    {
+      "title": "IDCO: Its Role and Objectives (July 2006)",
+      "url": "https://magazines.odisha.gov.in/orissareview/july2006/engpdf/70-75.pdf",
+      "publisher": "Orissa Review, Government of Odisha"
+    },
+    {
+      "title": "About NSTI Bhubaneswar",
+      "url": "https://nstibhubaneswar.dgt.gov.in/en/about-us",
+      "publisher": "National Skill Training Institute Bhubaneswar, DGT"
+    },
+    {
+      "title": "Mancheswar Carriage Repaire Workshop emerges best (30 January 2014)",
+      "url": "https://www.business-standard.com/article/pti-stories/mancheswar-carriage-repaire-workshop-emerges-best-114013001036_1.html",
+      "publisher": "Business Standard (PTI)"
+    },
+    {
+      "title": "Mancheswar carriage workshop to ramp up capacity (30 June 2013)",
+      "url": "https://www.business-standard.com/article/companies/mancheswar-carriage-workshop-to-ramp-up-capacity-113070100021_1.html",
+      "publisher": "Business Standard"
+    },
+    {
+      "title": "Mancheswar Carriage Repair Workshop modernised (16 August 2013)",
+      "url": "https://railwaygazette.com/mancheswar-carriage-repair-workshop-modernised/38484.article",
+      "publisher": "Railway Gazette International"
+    },
+    {
+      "title": "Carriage repair workshop in Odisha capital scales new heights (2 April 2016)",
+      "url": "https://sambadenglish.com/carriage-repair-workshop-odisha-capital-scales-new-heights",
+      "publisher": "Sambad English"
+    },
+    {
+      "title": "ECoR General Manager inspected Mancheswar carriage repair workshop (10 January 2023)",
+      "url": "https://kalingatv.com/?p=393073",
+      "publisher": "Kalinga TV"
+    },
+    {
+      "title": "Mancheswar station to get a makeover (26 October 2024)",
+      "url": "https://thehansindia.com/news/national/mancheswar-station-to-get-a-makeover-917203",
+      "publisher": "The Hans India"
+    },
+    {
+      "title": "Mancheswar Railway Station gets a makeover under Amrit Bharat Scheme (16 November 2026)",
+      "url": "https://www.uniindia.com/east-india/railways-mancheswar-station-redeveloped/247758",
+      "publisher": "UNI"
+    },
+    {
+      "title": "Mancheswar Police Station",
+      "url": "https://bhubaneswarcuttackpolice.gov.in/policestations/mancheswar",
+      "publisher": "Bhubaneswar-Cuttack Police Commissionerate"
+    }
+  ],
+  "updated": "2026-12-14"
+}

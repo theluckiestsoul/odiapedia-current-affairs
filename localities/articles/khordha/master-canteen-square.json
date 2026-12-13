@@ -1,0 +1,97 @@
+{
+  "district": "khordha",
+  "slug": "master-canteen-square",
+  "name": "Master Canteen Square",
+  "kind": "Locality",
+  "town": "bhubaneswar",
+  "summary": "Master Canteen Square is a busy road junction and commercial area in central Bhubaneswar beside the city's main railway station. It takes its name from an eatery opened during the building of the new capital after 1949, has long served as a gathering place for protests, and is at the center of railway station and Smart City redevelopment plans.",
+  "sections": [
+    {
+      "heading": "Origin of the name",
+      "body": "In a 2023 Sambad English report, historian Anil Dhir traced the name to the years after 1949, when Bhubaneswar replaced Cuttack as the capital of Odisha and government buildings, including the State Assembly, were under construction. According to this account, the Punjab-based Master Construction Company, owned by Baburam Lamba, did the building work and brought in five Hans brothers from Delhi, who settled in what became known as Punjabi Colony. For the engineers and workers building government and residential quarters in the Unit-I and Unit-II areas, the brothers opened a thatched canteen named Master Canteen after the construction company. Its samosas and rasagolas became popular, and the area near the station came to be called Master Canteen Chhak.\n\nA 2019 OdishaBytes column on the names of Bhubaneswar localities gives different stories. One says a teacher, called \"master\" by his customers, opened a samosa counter there that later became Master General Store; another credits a head tailor of the Hans family known as Master. The same column notes that a fast food chain using the Master Canteen brand had opened outside the Lalchand Market Complex."
+    },
+    {
+      "heading": "Renaming proposal",
+      "body": "In May 2025 several outlets reported that the Odisha government was considering a new name for the square. OdishaTV quoted Housing and Urban Development Minister Krushna Chandra Mahapatra as saying that places carrying British-era names were being discussed and that any new name would likely honor one of Odisha's \"great sons\", with the final decision resting with Chief Minister Mohan Majhi. Sambad English and OdishaBytes reported that advocate Radhakanta Tripathy had sought the change since March 2021, suggesting names such as Kalinga, Utkal or Paika, or the freedom fighters Jayi Rajaguru and Saheed Laxman Nayak, and that the General Administration and Revenue and Disaster Management departments had been asked to examine the proposal. Businessman Sunjoy Hans, whose family started the original Master Canteen eatery in the 1940s, objected, citing the name's place in the city's history."
+    },
+    {
+      "heading": "The square and its redevelopment",
+      "body": "In a 2021 guest column for OdishaBytes, urban planner Piyush Rout described the Master Canteen roundabout on Mahatma Gandhi Road, near the State Secretariat (Lok Seva Bhavan) and the State Assembly, as a long-standing venue for public gatherings and protests, and criticized Smart City plans that he said would overhaul the site. In November 2021 Bhubaneswar Smart City Limited, the municipal corporation, the Bhubaneswar Development Authority (BDA) and the Commissionerate Police cleared roadside sheds, food carts and vending stalls near the square for a \"Smart Janpath\" scheme meant to ease traffic between the junction and the railway station and add a cycling track, lighting and seating.\n\nThe BDA lists the Bhubaneswar Town Centre project, on a 12-acre site west of the railway tracks at Master Canteen square and reached from Janpath, as the city's first planned transit-oriented development, intended to become a multimodal hub linked to the expansion of the station. In January 2025 OdishaBytes reported that the state government had granted permission for an elevated approach and exit road on the Master Canteen side of Bhubaneswar station as part of its redevelopment, for which Indian Railways was investing Rs 419 crore according to that report; an OdishaTV explainer in February 2025 gave cost figures between Rs 308 crore and Rs 419 crore and said the foundation stone had been laid on 29 December 2022."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Type",
+      "value": "Road junction and commercial area"
+    },
+    {
+      "label": "Location",
+      "value": "Beside Bhubaneswar railway station"
+    },
+    {
+      "label": "Name origin",
+      "value": "Master Canteen eatery of the Hans family (accounts differ)"
+    },
+    {
+      "label": "Renaming proposal",
+      "value": "Under consideration by the state government (May 2025)"
+    },
+    {
+      "label": "Planned development",
+      "value": "Bhubaneswar Town Centre, 12-acre transit-oriented project (BDA)"
+    }
+  ],
+  "sources": [
+    {
+      "title": "How Bhubaneswar's Master Canteen Square got its name (22 September 2023)",
+      "url": "https://sambadenglish.com/how-bhubaneswars-master-canteen-square-got-its-name",
+      "publisher": "Sambad English"
+    },
+    {
+      "title": "Story Behind Bhubaneswar's Localities: Heard Of Master Canteen's Samosa? (13 April 2019)",
+      "url": "https://odishabytes.com/the-curious-names-of-bhubaneswar-localities/amp/",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "Master Canteen in Bhubaneswar to be renamed; here's what Odisha Housing and Urban Development Minister says (31 May 2025)",
+      "url": "https://odishatv.in/news/odisha/master-canteen-in-bhubaneswar-to-be-renamed-here-s-what-odisha-housing-and-urban-development-minister-says-264542",
+      "publisher": "OdishaTV"
+    },
+    {
+      "title": "Odisha considers rechristening Master Canteen Square in Bhubaneswar (31 May 2025)",
+      "url": "https://sambadenglish.com/latest-news/odisha-considers-rechristening-master-canteen-square-in-bhubaneswar-9323324",
+      "publisher": "Sambad English"
+    },
+    {
+      "title": "Odisha Govt Mulls A New Name For Master Canteen Square In Bhubaneswar (31 May 2025)",
+      "url": "https://odishabytes.com/odisha-govt-mulls-a-new-name-for-master-canteen-square-in-bhubaneswar/amp",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "The Fall Of Bhubaneswar's Tahrir Square (27 October 2021)",
+      "url": "https://odishabytes.com/the-fall-of-bhubaneswars-tahrir-square/",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "Major Eviction Drive Near Master Canteen Square To Make Way For Smart Janpath In Bhubaneswar (11 November 2021)",
+      "url": "https://odishabytes.com/major-eviction-drive-near-master-canteen-square-to-make-way-smart-janpath-in-bhubaneswar/",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "Bhubaneswar Town Centre Project (BTC)",
+      "url": "https://www.bda.gov.in/project-details/4",
+      "publisher": "Bhubaneswar Development Authority"
+    },
+    {
+      "title": "Work Permission Granted For Elevated Approach & Exit Road For Bhubaneswar Railway Station Redevelopment (29 January 2025)",
+      "url": "https://odishabytes.com/work-permission-granted-for-elevated-approach-exit-road-for-bhubaneswar-railway-station-redevelopment/",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "Bhubaneswar railway station redevelopment: 8 things to know about the ongoing work (5 February 2025)",
+      "url": "https://odishatv.in/news/odisha/bhubaneswar-railway-station-redevelopment-8-things-about-the-ongoing-work-255192",
+      "publisher": "OdishaTV"
+    }
+  ],
+  "updated": "2026-12-14"
+}

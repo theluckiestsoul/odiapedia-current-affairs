@@ -1,0 +1,90 @@
+{
+  "district": "khordha",
+  "slug": "baramunda",
+  "name": "Baramunda",
+  "kind": "Locality",
+  "town": "bhubaneswar",
+  "summary": "Baramunda is a locality of Bhubaneswar best known for the city's main bus terminal. The old terminal, used by OSRTC and private operators, was rebuilt by the Bhubaneswar Development Authority and reopened in March 2024 as the Babasaheb Bhimrao Ambedkar Bus Terminal, which the BDA has since begun to develop as a transport and business hub.",
+  "sections": [
+    {
+      "heading": "The old bus terminal",
+      "body": "An updated detailed project report prepared for the Bhubaneswar Development Authority (BDA) by Delhi Integrated Multi Modal Transit System (DIMTS) in August 2018 describes the existing Baramunda bus terminal as covering about 15.5 acres, with an adjoining depot of about 1 acre, roughly 8 km from the city centre. It had two gates, was reached by service lanes along NH-5, and had a ground-plus-two terminal building. Buses were run by OSRTC and private operators such as the Rajdhani Association, and a survey counted an average of 919 buses a day entering and leaving (866 intercity and 53 interstate) and 29,175 passengers in a day.\n\nIn May 2018, PTI reported that the state government had decided to turn the stand into an inter-state bus terminal at an estimated investment of Rs 180 crore, with land near Khandagiri hill set aside for a temporary stand during the work. The BDA's project page says the new design was meant to handle about 2,000 buses a day, against roughly 800 at the time, and to add 20,000 sq m of commercial space."
+    },
+    {
+      "heading": "Babasaheb Bhimrao Ambedkar Bus Terminal",
+      "body": "Chief Minister Naveen Patnaik inaugurated the rebuilt terminal, named after B.R. Ambedkar, on 1 March 2024. OdishaBytes put its area at 15.5 acres and its cost at Rs 180 crore, and described a solar-powered terminal with RFID tracking of buses, a subsidised Aahaar meal centre, a health clinic and a 900 sq ft Ambedkar gallery, designed for about 30,000 passengers and 700 to 800 buses a day. Sambad English gave the area as about 17 acres and listed 44 active bus bays, six city bus bays, 111 idle bays for parking and 122 shops.\n\nThe BDA runs the terminal. In a lottery the previous September it allotted 112 shops on monthly rent to beneficiaries identified through a survey by OSRTC, which had managed the old terminal, and in January 2026 it decided to rent space on two floors to IT companies. Reporting that announcement, Sambad English described the terminal as Odisha's largest, covering 11 acres and handling over 1,500 buses and nearly 20,000 passengers a day. The published figures for area and traffic therefore vary between reports."
+    },
+    {
+      "heading": "Policing",
+      "body": "Baramunda falls under Khandagiri police station of the Bhubaneswar-Cuttack Police Commissionerate, which lists Baramunda TOP among its three outposts, along with Udayagiri TOP and Kalinga Vihar. The terminal itself has a police outpost on its first floor, according to Sambad English's description of its facilities at the opening."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Type",
+      "value": "Locality of Bhubaneswar"
+    },
+    {
+      "label": "Bus terminal",
+      "value": "Babasaheb Bhimrao Ambedkar Bus Terminal"
+    },
+    {
+      "label": "Terminal opened",
+      "value": "1 March 2024"
+    },
+    {
+      "label": "Reported cost",
+      "value": "Rs 180 crore"
+    },
+    {
+      "label": "Terminal operator",
+      "value": "Bhubaneswar Development Authority"
+    },
+    {
+      "label": "Old terminal area (2018 DPR)",
+      "value": "About 15.5 acres, plus 1-acre depot"
+    },
+    {
+      "label": "Police",
+      "value": "Baramunda TOP, Khandagiri police station"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Architectural and Urban Design for Developing Inter State Bus Terminal (ISBT) at Baramunda, Bhubaneswar: Detailed Project Report (Updated), Volume I (August 2018)",
+      "url": "https://environmentclearance.nic.in/writereaddata/Online/EDS/17_Sep_2018_1136220509LF21FEPEDSComplaince.pdf",
+      "publisher": "Bhubaneswar Development Authority / DIMTS"
+    },
+    {
+      "title": "Barmunda bus stand to be renovated (30 May 2018)",
+      "url": "https://www.business-standard.com/article/pti-stories/barmunda-bus-stand-to-be-renovated-118053001392_1.html",
+      "publisher": "Business Standard (PTI)"
+    },
+    {
+      "title": "Inter-state Bus Terminal, Baramunda",
+      "url": "https://www.bda.gov.in/project-details/9",
+      "publisher": "Bhubaneswar Development Authority"
+    },
+    {
+      "title": "Odisha CM To Inaugurate Babasaheb Bhimrao Ambedkar Bus Terminal Today; Many Firsts At This Airport-Like ISBT (1 March 2024)",
+      "url": "https://odishabytes.com/odisha-cm-to-inaugurate-babasaheb-bhimrao-ambedkar-bus-terminal-today-many-firsts-at-this-airport-like-isbt/",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "Bhubaneswar ISBT flagged off; Know amenities available at this terminal (1 March 2024)",
+      "url": "https://sambadenglish.com/bhubaneswar-isbt-flagged-off-know-amenities-available-at-this-terminal",
+      "publisher": "Sambad English"
+    },
+    {
+      "title": "IT companies to operate from Baramunda bus terminal (6 January 2026)",
+      "url": "https://sambadenglish.com/latest-news/it-companies-to-operate-from-baramunda-bus-terminal-10976947",
+      "publisher": "Sambad English"
+    },
+    {
+      "title": "Khandagiri Police Station",
+      "url": "https://bhubaneswarcuttackpolice.gov.in/policestations/khandagiri",
+      "publisher": "Bhubaneswar-Cuttack Police Commissionerate"
+    }
+  ],
+  "updated": "2026-12-14"
+}

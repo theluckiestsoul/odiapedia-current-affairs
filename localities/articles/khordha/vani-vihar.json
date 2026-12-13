@@ -1,0 +1,100 @@
+{
+  "district": "khordha",
+  "slug": "vani-vihar",
+  "name": "Vani Vihar",
+  "kind": "Locality",
+  "town": "bhubaneswar",
+  "summary": "Vani Vihar is the area of Bhubaneswar around the main campus of Utkal University, which moved there from Cuttack in 1963. It lies along National Highway 16 near Rasulgarh and has a railway halt, a road overbridge rebuilt for a third rail line, and a planned metro station.",
+  "sections": [
+    {
+      "heading": "Utkal University campus",
+      "body": "Vani Vihar is best known as the seat of Utkal University. An OdishaBytes history piece (2019) says that Ravenshaw College in Cuttack served as the university's center for about 20 years before the shift to the present campus at Vani Vihar in 1963, and that the campus covers 399 acres. The university's own history page records that it opened postgraduate departments of mathematics, physics, chemistry, botany, Oriya and English in its new campus at Vani Vihar during 1966-69, that the Department of Geology moved there in 1977, and that the University Law College is also at Vani Vihar.\n\nThe Odisha State Housing Board lists a rental housing scheme at Vani Vihar, begun in 1980 and completed in 1981-82, with 74 units at a cost of 25.07 lakh rupees.\n\nIn September 2025, OdishaBytes reported that the university began removing unauthorized occupants from its staff quarters at Vani Vihar, with four police platoons deployed. The vice-chancellor said the campus has about 200 staff quarters, of which 12 to 14 had been occupied by outsiders and nearly 40 were in ruins and due for renovation."
+    },
+    {
+      "heading": "Railway and roads",
+      "body": "Vani Vihar has a passenger halt on the railway line through Bhubaneswar. In November 2007 a news report said the general manager of East Coast Railway had asked for a concept plan to develop the halt, along with Lingaraj Road, as a satellite suburban station for Bhubaneswar, including a high-level platform.\n\nThe road overbridge near Vani Vihar had to be rebuilt for a third rail line on the Khurda-Barang section. Sambad English reported in September 2021 that Rail Vikas Nigam Limited (RVNL) would build a new overbridge toward Tarini slum, linked to the Rasulgarh flyover service road, and then widen the old one, with the span growing from 18 to 46 meters at a cost of 40 crore rupees. In December 2022 OdishaBytes reported that work on a three-lane overbridge would begin after the Hockey World Cup, and that 26 of the 32 km of the third line were complete, with the remaining 6 km between Bhubaneswar and Mancheswar waiting on demolition of the old bridge. In June 2025 the National Highways Authority of India repaired damaged speed reducers on the NH-16 service lanes near the university's main gate, a stretch that experts described as accident-prone."
+    },
+    {
+      "heading": "Metro plans",
+      "body": "Vani Vihar is a proposed station on the Bhubaneswar metro. In April 2024, OdishaBytes reported that a survey had begun for the first phase of the project, running from Vani Vihar to Sishu Bhawan Square, and listed Vani Vihar among 20 stations on the full corridor linking Bhubaneswar with Cuttack, which it valued at 6,255 crore rupees."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Type",
+      "value": "Locality around Utkal University campus"
+    },
+    {
+      "label": "Main institution",
+      "value": "Utkal University (moved here in 1963)"
+    },
+    {
+      "label": "Campus area",
+      "value": "399 acres (OdishaBytes)"
+    },
+    {
+      "label": "Other institutions",
+      "value": "University Law College"
+    },
+    {
+      "label": "Railway",
+      "value": "Vani Vihar passenger halt"
+    },
+    {
+      "label": "Highway",
+      "value": "NH-16 (service lanes by the university gate)"
+    },
+    {
+      "label": "Planned metro",
+      "value": "Vani Vihar station, first phase (2024 survey)"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Of Utkal University's Beginning & More (24 November 2019)",
+      "url": "https://odishabytes.com/of-utkal-universitys-beginning-more/amp",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "Utkal University History Milestones",
+      "url": "https://utkaluniversity.ac.in/history/",
+      "publisher": "Utkal University"
+    },
+    {
+      "title": "Completed Projects",
+      "url": "https://oshb.org/?p=4008",
+      "publisher": "Odisha State Housing Board"
+    },
+    {
+      "title": "Drive To Evict Illegal Staff Quarters Occupants Begins At Utkal University In Bhubaneswar (11 September 2025)",
+      "url": "https://odishabytes.com/drive-to-evict-illegal-staff-quarters-occupants-begins-at-utkal-university-in-bhubaneswar/",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "ECoR to develop Vani Vihar, Lingaraj halts as satellite stations (10 November 2007)",
+      "url": "https://www.oneindia.com/2007/11/10/ecor-to-develop-vani-vihar-lingaraj-halts-as-satellite-stations-1194703364.html",
+      "publisher": "Oneindia"
+    },
+    {
+      "title": "Bhubaneswar: Vani Vihar Railway Overbridge to be expanded; Traffic restriction for one year likely (9 September 2021)",
+      "url": "https://sambadenglish.com/bhubaneswar-vani-vihar-railway-overbridge-to-be-expanded-traffic-restriction-for-one-year-likely",
+      "publisher": "Sambad English"
+    },
+    {
+      "title": "Work On 3-Lane ROB Near Vani Vihar In Bhubaneswar To Begin After Hockey World Cup (23 December 2022)",
+      "url": "https://odishabytes.com/work-on-3-lane-rob-near-vani-vihar-in-bhubaneswar-to-begin-after-hockey-world-cup/",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "Speed Reducers Installed By NHAI Near Vani Vihar In Bhubaneswar (3 June 2025)",
+      "url": "https://odishabytes.com/speed-reducers-installed-by-nhai-near-vani-vihar-in-bhubaneswar/",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "Survey For 1st Phase Of Bhubaneswar Metro Project From Vani Vihar To Sishu Bhawan Square Begins (26 April 2024)",
+      "url": "https://odishabytes.com/survey-for-1st-phase-of-bhubaneswar-metro-project-from-vani-vihar-to-sishu-bhawan-square-begins/",
+      "publisher": "OdishaBytes"
+    }
+  ],
+  "updated": "2026-12-14"
+}

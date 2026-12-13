@@ -1,0 +1,77 @@
+{
+  "district": "khordha",
+  "slug": "acharya-vihar",
+  "name": "Acharya Vihar",
+  "kind": "Locality",
+  "town": "bhubaneswar",
+  "summary": "Acharya Vihar is a residential locality in the planned central part of Bhubaneswar and the site of an Odisha State Housing Board scheme completed in 1970-71. The Pathani Samanta Planetarium stands near Acharya Vihar Square, and the area has been the focus of drainage work against flooding.",
+  "sections": [
+    {
+      "heading": "Planning and housing",
+      "body": "Pieces on the origin of Bhubaneswar's place names in Sambad English (2015) and OdishaBytes (2019) describe central Bhubaneswar, from Acharya Vihar to Forest Park, as a planned area whose localities were named after personalities or landmarks, with names ending in Nagar or Vihar.\n\nThe Odisha State Housing Board's list of completed projects includes a housing scheme at Acharya Vihar, completed in 1970-71 on 22.5 acres at a cost of 43.96 lakh rupees, with 110 low-income-group and 55 middle-income-group units, 165 in all. The board also lists a small commercial project at Acharya Vihar, begun in 1991 and completed in 1993-94, with 12 shop or office units on 0.309 acres at a cost of 106.98 lakh rupees."
+    },
+    {
+      "heading": "Planetarium",
+      "body": "According to the Odisha Science and Technology Department, the Pathani Samanta Planetarium lies near Acharya Vihar Square on more than 5 acres and opened on 8 January 1990. It is named after the naked-eye astronomer Samanta Chandrasekhara (1835-1904). The department describes a dome 12 meters across, an auditorium seating 178, and shows in Odia, Hindi and English, and says the planetarium has run a yearly Young Astronomer Talent Search with Tata Steel since 2007."
+    },
+    {
+      "heading": "Drainage and flooding",
+      "body": "Acharya Vihar lies on the course of Bhubaneswar's natural drains, and a 2018 report in The Pioneer on city flooding named it among the areas they pass through. In August 2018 the Bhubaneswar Municipal Corporation (BMC), the Bhubaneswar Development Authority and Bhubaneswar Smart City, with police from the Saheed Nagar station, cleared 15 houses and a boundary wall of about 100 feet at Science Park Basti in Acharya Vihar, despite protests. OdishaBytes reported that the land was needed for a box-cell drain under NH-16 to the Regional Science Centre, meant to divert excess water from Drainage Channel No. 4, which had been causing local flooding. A 577-meter stretch costing over 10 crore rupees was under the Water Resources Department, and the remaining 377 meters, estimated at 5.14 crore rupees, was assigned to the BMC drainage division. The report said work had begun in 2015 and that an earlier eviction took place in Acharya Vihar in 2014."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Type",
+      "value": "Residential locality, central Bhubaneswar"
+    },
+    {
+      "label": "OSHB housing scheme",
+      "value": "Completed 1970-71, 22.5 acres, 165 units"
+    },
+    {
+      "label": "OSHB commercial project",
+      "value": "1991 to 1993-94, 12 units"
+    },
+    {
+      "label": "Landmark",
+      "value": "Pathani Samanta Planetarium (opened 8 January 1990)"
+    },
+    {
+      "label": "Police station (2018 report)",
+      "value": "Saheed Nagar"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bhubaneswar & Its Name Game (18 November 2015)",
+      "url": "https://sambadenglish.com/bhubaneswar-its-name-game",
+      "publisher": "Sambad English"
+    },
+    {
+      "title": "Story Behind Bhubaneswar's Localities: Heard Of Master Canteen's Samosa? (13 April 2019)",
+      "url": "https://odishabytes.com/the-curious-names-of-bhubaneswar-localities/amp/",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "Completed Projects",
+      "url": "https://oshb.org/?p=4008",
+      "publisher": "Odisha State Housing Board"
+    },
+    {
+      "title": "Pathani Samanta Planetarium",
+      "url": "https://st.odisha.gov.in/sciencedepartmentsocietiesins/pathani-samanta-planeterium",
+      "publisher": "Science and Technology Department, Government of Odisha"
+    },
+    {
+      "title": "City flooding woes: Blame it on drains not working properly (24 July 2018)",
+      "url": "https://www.dailypioneer.com/2018/state-editions/city-flooding-woes-blame-it-on-drains-not-working-properly.html",
+      "publisher": "The Pioneer"
+    },
+    {
+      "title": "Eviction In Science Park Basti To End Flooding At Acharya Vihar (7 August 2018)",
+      "url": "https://odishabytes.com/eviction-in-science-park-basti-to-end-flooding-at-acharya-vihar/",
+      "publisher": "OdishaBytes"
+    }
+  ],
+  "updated": "2026-12-14"
+}
