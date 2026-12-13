@@ -661,36 +661,37 @@
   "district": "bargarh",
   "slug": "debrigarh-wildlife-sanctuary",
   "name": "Debrigarh Wildlife Sanctuary",
-  "status": "candidate",
+  "status": "published",
   "nameOd": "ଦେବ୍ରୀଗଡ଼ ଅଭୟାରଣ୍ୟ",
-  "kind": "Protected area",
+  "kind": "Wildlife sanctuary",
   "lat": 21.5571,
   "lon": 83.6461,
   "source": "wikidata",
-  "sourceRef": "Q18111621"
+  "sourceRef": "Q18111621",
+  "rev": "2026-12-13"
  },
  {
   "district": "nuapada",
   "slug": "patora-dam",
   "name": "Patora Dam",
-  "status": "candidate",
+  "status": "published",
   "nameOd": "ପଟୋରା ଡେମ",
   "kind": "Dam",
-  "lat": 20.7183,
-  "lon": 82.4622,
   "source": "wikidata",
-  "sourceRef": "Q16896476"
+  "sourceRef": "Q16896476",
+  "rev": "2026-12-13"
  },
  {
   "district": "gajapati",
   "slug": "gandahati-waterfall",
   "name": "Gandahati Waterfall",
-  "status": "candidate",
+  "status": "published",
   "kind": "Waterfall",
   "lat": 18.8893,
   "lon": 84.2701,
   "source": "wikidata",
-  "sourceRef": "Q12423476"
+  "sourceRef": "Q12423476",
+  "rev": "2026-12-13"
  },
  {
   "district": "puri",

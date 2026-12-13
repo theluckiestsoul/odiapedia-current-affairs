@@ -1,0 +1,79 @@
+{
+  "district": "nuapada",
+  "slug": "patora-dam",
+  "name": "Patora Dam (Upper Jonk Irrigation Project)",
+  "nameOd": "ପଟୋରା ଡେମ",
+  "kind": "Dam",
+  "summary": "Patora is the dam site of the Upper Jonk Irrigation Project on the Jonk river, about 20 km from Nuapada town. Built in the 1990s, its reservoir irrigates farmland in Nuapada block, and the site is also known for the Yogeswar temple.",
+  "sections": [
+    {
+      "heading": "The dam and reservoir",
+      "body": "The Nuapada district administration describes Patora as the dam site of the Upper Jonk Irrigation Project on the bank of the Jonk river, about 20 km from the district headquarters, though the same page gives 22 km by road. Khariar Road railway station is 32 km away and Raipur has the nearest airport. The state Water Resources Department lists Jonk among the medium irrigation projects of its Tel basin circle.\n\nAccording to a 2026 Down To Earth report, the reservoir has a catchment of 3,555 sq km in the Mahanadi basin and spreads over 14.70 sq km at full reservoir level, with a full reservoir level of 343.5 m and a maximum water level of 350.6 m above mean sea level. Water is released to left and right canals. A Lok Sabha speech by Kalahandi MP Basanta Kumar Panda says the dam was built in 1995 and that it irrigates 9,000 hectares in the kharif season and 3,500 hectares in rabi."
+    },
+    {
+      "heading": "Forest clearance dispute",
+      "body": "Down To Earth reports that 339.523 hectares of forest land were approved for diversion in March 1986. A 1989 proposal to raise the dam by 3.5 m needed another 142.699 hectares of forest, of which 129.707 hectares lay in the Sunabeda Wildlife Sanctuary notified in 1988. The height was raised in September 1993 while approvals were pending, but the Centre rejected the further diversion in January 2002, citing interim orders of the Supreme Court, and the standing committee of the Indian Board for Wildlife also turned it down in February 2002. The two sources give slightly different levels: Down To Earth says the raise was to 354.1 m, while Panda's speech gives a planned level of 354.4 m and says water is held only up to 350.4 m. Panda asked the Centre to grant the clearance, which he said had been pending for 27 years, and said 2,000 more hectares could be irrigated in rabi if it were granted."
+    },
+    {
+      "heading": "Water shortage in 2026",
+      "body": "In May 2026 Down To Earth reported that falling reservoir levels had affected nearly 2,000 hectares of rabi paddy in nine gram panchayats of Nuapada block and more than 1,200 farmers. At the start of the season the live storage was 3,239.42 hectare-metres, of which about 971.83 was expected to be lost to evaporation and 315.88 kept for drinking water, leaving 1,951.71 for irrigation, but cultivation had spread beyond the planned area. The report said water users' associations (pani panchayats) had been defunct for three years, that the drinking water intake well inside the dam had run dry, and that pumps had been brought in to lift water from shallow parts of the reservoir."
+    },
+    {
+      "heading": "Yogeswar temple and tourism",
+      "body": "The district administration notes that Patora is also known for the Yogeswar (Jogeswar) temple, and links the area with the remains at Manikgarh, which it dates to the pre-Christian era. It describes Patora as a place with potential as a tourist center, with scope for boating on the reservoir, a garden laid out to the left of the dam on the model of the Brindavan Gardens, and a fountain under construction below the dam."
+    }
+  ],
+  "facts": [
+    {
+      "label": "River",
+      "value": "Jonk"
+    },
+    {
+      "label": "Project",
+      "value": "Upper Jonk Irrigation Project (medium)"
+    },
+    {
+      "label": "From Nuapada",
+      "value": "About 20 km (22 km by road, district)"
+    },
+    {
+      "label": "Built",
+      "value": "1995 (Lok Sabha speech)"
+    },
+    {
+      "label": "Catchment",
+      "value": "3,555 sq km (Down To Earth)"
+    },
+    {
+      "label": "Irrigation",
+      "value": "9,000 ha kharif, 3,500 ha rabi (Lok Sabha speech)"
+    },
+    {
+      "label": "Nearest railway station",
+      "value": "Khariar Road, 32 km"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Patora | Nuapada",
+      "url": "https://nuapada.odisha.gov.in/en/tourism/tourist-places/patora",
+      "publisher": "Nuapada district administration"
+    },
+    {
+      "title": "Nearly 2,000 hectares of Rabi paddy affected in Odisha's Nuapada as reservoir levels fall and irrigation systems falter (13 May 2026)",
+      "url": "https://www.downtoearth.org.in/agriculture/nearly-2000-hectares-of-rabi-paddy-affected-in-odishas-nuapada-as-reservoir-levels-fall-and-irrigation-systems-falter",
+      "publisher": "Down To Earth"
+    },
+    {
+      "title": "Regarding environmental clearance to the Upper Jonk Irrigation Project in Nuapada District, Odisha",
+      "url": "https://eparlib.sansad.in/bitstream/123456789/1472092/1/10556.pdf",
+      "publisher": "Lok Sabha Digital Library"
+    },
+    {
+      "title": "Authority wise list of completed and ongoing Major & Medium Irrigation Projects",
+      "url": "https://dowr.odisha.gov.in/sites/default/files/2022-03/Authority%20wise%20list%20of%20completed%20and%20ongoing%20Major%20%26%20Medium%20Irrigation%20Projects.pdf",
+      "publisher": "Department of Water Resources, Government of Odisha"
+    }
+  ],
+  "updated": "2026-12-13"
+}
