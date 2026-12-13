@@ -1,0 +1,96 @@
+{
+  "district": "khordha",
+  "slug": "patia",
+  "name": "Patia",
+  "kind": "Locality",
+  "town": "bhubaneswar",
+  "summary": "Patia is a locality on the northern side of Bhubaneswar that grew from an older village with temples dating to around the 17th century. It is home to the main campus of KIIT, has a railway station of the same name, and in recent years has seen rapid building activity along with disputes over water bodies and government land.",
+  "sections": [
+    {
+      "heading": "Village and temples",
+      "body": "Heritage documentation forms prepared for the Indira Gandhi National Centre for the Arts (IGNCA) describe Patia as a village on the northern outskirts of Bhubaneswar in Khurda district, with PIN code 751031. Its Jagannatha temple stands at the centre of a temple precinct that also contains a bathing pavilion (snana mandapa), a gateway and an abandoned shrine. The temple is a sandstone pidha vimana built in dry ashlar masonry, with images of Brahma, Varaha and Narasimha in its side niches, and on stylistic grounds the form dates it to the first quarter of the 17th century, under the Bhoi rulers of Khurda. It remains in worship for Jagannatha, Balabhadra and Subhadra, with festivals including Ramanavami, Devasnana Purnima and Janmashtami.\n\nA second IGNCA form records the small south-facing Bedha Lokanatha temple in the north-west corner of the same precinct, a Shiva shrine with a laterite linga that it dates to the 17th or 18th century. Another form places the Kalabhairavi temple of the Jalesvara precinct at Kalarahanga, under Patia post office and about 2 km from Patia, and dates it to the middle of the 13th century under Ganga rule."
+    },
+    {
+      "heading": "KIIT and the village",
+      "body": "The Kalinga Institute of Industrial Technology (KIIT) gives its address as Patia, Bhubaneswar 751024. According to its history page, the KIIT Society was registered in June 1992 when an industrial training institute was set up, degree engineering courses began in 1997, and the institution was declared a deemed university by the Union Ministry of Human Resource Development in 2004.\n\nRelations between the institution and the older village have been the subject of news reports. In March 2023 OdishaBytes reported that 125 unemployed young people from Patia received appointment letters at a job fair at KIIT organised with the Patia Gram Mangala Samiti, after villagers had asked KIIT founder Achyuta Samanta for jobs; the report said 225 people from the village were already employed at KIIT, KISS and KIMS. In July 2022 OdishaTV reported allegations that a natural water body recorded as \"jalapata\" and a drainage channel (\"pani nala\") dividing the Patia and Raghunathpur mouzas were being filled for a KIIT building, which KIIT denied in respect of one of the plots."
+    },
+    {
+      "heading": "Roads, railway and land",
+      "body": "In February 2024 the Bhubaneswar Development Authority (BDA) held a public hearing at the Kanak Durga temple in Patia on a planned 150-foot-wide, 2.65 km road linking Patia railway station with Guru Kelucharan Mohapatra Park at Gadakana and the Right Parallel Road, intended to ease congestion on the Nandankanan-Patia route. About 18.453 acres of private land in the Patia, Gadakana and Chandrasekharpur mouzas were to be acquired, which Ommcom News described as the first compulsory land acquisition by the BDA for a road since the authority was set up in 1983.\n\nIn November 2024 the Bhubaneswar Municipal Corporation ordered a company to halt construction of two residential towers of 33 and 29 storeys in Patia, after the General Administration department said the land had been leased for industrial use and its record status had been illegally changed. In May 2026 the BDA carried out an eviction drive against encroachments on government land in Kalarahanga mouza, which OdishaBytes described as part of the Patia area."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Type",
+      "value": "Locality of Bhubaneswar (former village)"
+    },
+    {
+      "label": "PIN code (IGNCA records)",
+      "value": "751031"
+    },
+    {
+      "label": "Oldest dated temple",
+      "value": "Jagannatha temple, first quarter of 17th century (IGNCA)"
+    },
+    {
+      "label": "Main institution",
+      "value": "KIIT (deemed university since 2004)"
+    },
+    {
+      "label": "Railway",
+      "value": "Patia railway station"
+    },
+    {
+      "label": "Planned road",
+      "value": "Patia station to Gadakana, 2.65 km, 150 ft wide (BDA)"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Documentation format for Archaeological / Heritage Sites / Monuments: Jagannatha Temple, Patia",
+      "url": "https://ignca.gov.in/asi_reports/orkhurda073.pdf",
+      "publisher": "Indira Gandhi National Centre for the Arts"
+    },
+    {
+      "title": "Documentation format for Archaeological / Heritage Sites / Monuments: Bedha Lokanatha Temple, Patia",
+      "url": "https://ignca.gov.in/asi_reports/orkhurda255.pdf",
+      "publisher": "Indira Gandhi National Centre for the Arts"
+    },
+    {
+      "title": "Documentation format for Archaeological / Heritage Sites / Monuments: Kalabhairavi Temple, Kalarahanga",
+      "url": "https://ignca.gov.in/asi_reports/orkhurda078.pdf",
+      "publisher": "Indira Gandhi National Centre for the Arts"
+    },
+    {
+      "title": "History of KIIT",
+      "url": "https://kiit.ac.in/about/history/",
+      "publisher": "KIIT Deemed to be University"
+    },
+    {
+      "title": "125 Youths Of Patia In Bhubaneswar Handed Over Appointment Letters In KIIT (18 March 2023)",
+      "url": "https://odishabytes.com/125-youths-of-patia-in-bhubaneswar-handed-over-appointment-letters-in-kiit/",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "Encroachment of water body by KIIT alleged in Bhubaneswar (20 July 2022)",
+      "url": "https://odishatv.in/news/miscellaneous/encroachment-of-water-body-by-kiit-alleged-in-bhubaneswar-181180",
+      "publisher": "OdishaTV"
+    },
+    {
+      "title": "BDA Conducts Public Hearing For Patia Railway Station-Gadakana Road (26 February 2024)",
+      "url": "https://ommcomnews.com/odisha-news/bda-conducts-public-hearing-for-patia-railway-station-gadakana-road/",
+      "publisher": "Ommcom News"
+    },
+    {
+      "title": "Realtor Asked To Stop Apartment Construction In Bhubaneswar's Patia; Know Why (29 November 2024)",
+      "url": "https://odishabytes.com/realtor-asked-to-stop-apartment-construction-in-bhubaneswars-patia-know-why/amp",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "BDA Frees Encroached Area In Massive Eviction Drive At Bhubaneswar's Kalarahanga Amid Protest (19 May 2026)",
+      "url": "https://odishabytes.com/illegal-structures-razed-in-massive-eviction-drive-at-bhubaneswars-kalarahanga-amid-protest/amp/",
+      "publisher": "OdishaBytes"
+    }
+  ],
+  "updated": "2026-12-13"
+}

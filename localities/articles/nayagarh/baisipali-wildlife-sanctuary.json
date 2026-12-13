@@ -1,0 +1,89 @@
+{
+  "district": "nayagarh",
+  "slug": "baisipali-wildlife-sanctuary",
+  "name": "Baisipalli Wildlife Sanctuary",
+  "kind": "Wildlife sanctuary",
+  "summary": "Baisipalli (also spelled Baisipali) Wildlife Sanctuary is a protected forest of 168.35 sq km in Nayagarh district, lying immediately south of the Satkosia Gorge Sanctuary on the Mahanadi. Notified in 1981, it forms part of the Satkosia Tiger Reserve and is managed by the Mahanadi Wildlife Division.",
+  "sections": [
+    {
+      "heading": "Location and extent",
+      "body": "The sanctuary lies in Nayagarh district on the southern side of the Satkosia Gorge Sanctuary, with which it shares a continuous forest and similar habitat, according to the Mahanadi Wildlife Division and the Odisha Reference Annual. Its area is given as 168.35 sq km in the Reference Annual 2014, the division's public disclosure and press reports. The Nayagarh Forest Division's 2026 fire plan notes that its own jurisdiction matches the district except for Ranpur block and the reserved forests that make up Baisipali Sanctuary, and lists the Baisipalli reserved forest under the Banigochha (East) and Banigochha (West) ranges, with about 9,116 ha and 4,794 ha respectively."
+    },
+    {
+      "heading": "Satkosia Tiger Reserve",
+      "body": "The Satkosia Tiger Reserve website describes the reserve as formed from two sanctuaries: the Satkosia Gorge Sanctuary and, to its south, the Baisipalli Sanctuary in Nayagarh district, which it says was notified in 1981. Sources disagree on the related dates: the same site dates the Gorge sanctuary to May 1976, while the Mahanadi Wildlife Division's disclosure cites a notification of 16 May 1981 for the Gorge sanctuary. The combined area was notified as a tiger reserve on 31 December 2007, covering 963.87 sq km, and a later notification in December 2018 set the reserve at 1,136.70 sq km. The reserve website also places the area within the Mahanadi elephant reserve."
+    },
+    {
+      "heading": "Administration",
+      "body": "Baisipalli is managed by the Mahanadi Wildlife Division, which was created in 1999 and covers 433.86 sq km, including the sanctuary and the part of the Satkosia Gorge Sanctuary south of the Mahanadi. The division's headquarters moved from Phulbani to Kuanria in 2003 and then to Nayagarh later that year. In 2012 The New Indian Express reported that the division had been moved from the Bhubaneswar regional chief conservator to the Angul regional chief conservator, who serves as field director of the tiger reserve, after the National Tiger Conservation Authority pressed for Baisipalli to come under the field director's control."
+    },
+    {
+      "heading": "Forests and wildlife",
+      "body": "The Nayagarh forest fire plan lists the forest types of the Mahanadi Wildlife Division as moist peninsular low-level sal, dry peninsular sal, northern dry mixed deciduous, and dry deciduous scrub. Its tables record forest fire incidents in the Baisipalli reserved forest each year from 2021 to 2025, the highest being 101 incidents in Banigochha East range in 2021. The Satkosia reserve website notes that the landscape lies where the Deccan plateau meets the Eastern Ghats. A 2018 report in Sambad English mentions tigers, elephants, sambar and other deer, along with resident and migratory birds, but no detailed species survey specific to Baisipalli was found in official sources."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Area",
+      "value": "168.35 sq km"
+    },
+    {
+      "label": "Notified",
+      "value": "1981 (Satkosia Tiger Reserve website)"
+    },
+    {
+      "label": "Part of",
+      "value": "Satkosia Tiger Reserve (notified 2007)"
+    },
+    {
+      "label": "Managed by",
+      "value": "Mahanadi Wildlife Division, Nayagarh"
+    },
+    {
+      "label": "Forest ranges",
+      "value": "Banigochha (East) and Banigochha (West)"
+    },
+    {
+      "label": "Adjoins",
+      "value": "Satkosia Gorge Sanctuary (to the north)"
+    }
+  ],
+  "sources": [
+    {
+      "title": "WELCOME TO SATKOSIA TIGER RESERVE | HOME PAGE",
+      "url": "https://satkosia.org/",
+      "publisher": "Satkosia Tiger Reserve, Forest and Environment Department, Government of Odisha"
+    },
+    {
+      "title": "Mahanadi Wildlife Division: proactive disclosure",
+      "url": "https://rtiodisha.gov.in/Pages/getDisclouser/office_id:1434/section_id:2",
+      "publisher": "RTI Odisha, Government of Odisha"
+    },
+    {
+      "title": "District Action Plan on Forest Fire Prevention and Management for the Year 2026 (Nayagarh)",
+      "url": "https://odishaforest.in/admin/data/ckeditor/images/170220265833611712_17_Nayagarh.pdf",
+      "publisher": "Nayagarh Forest Division, Forest Department, Government of Odisha"
+    },
+    {
+      "title": "Odisha Reference Annual 2014: National Parks and Wildlife Sanctuaries in Odisha",
+      "url": "https://magazines.odisha.gov.in/orissaannualreference/2014/pdf/24-25.pdf",
+      "publisher": "Information and Public Relations Department, Government of Odisha"
+    },
+    {
+      "title": "Odisha Reference Annual 2014: National Parks and Wildlife Sanctuaries of Odisha",
+      "url": "https://magazines.odisha.gov.in/orissaannualreference/2014/pdf/20-23.pdf",
+      "publisher": "Information and Public Relations Department, Government of Odisha"
+    },
+    {
+      "title": "Mahanadi Wildlife comes under unified control (23 May 2012)",
+      "url": "https://indiaenvironmentportal.org.in/news-clippings/mahanadi-wildlife-comes-under-unified-control",
+      "publisher": "The New Indian Express (via India Environment Portal)"
+    },
+    {
+      "title": "Odisha's lesser-known wildlife sanctuaries call out to tired souls seeking adventure (14 February 2018)",
+      "url": "https://sambadenglish.com/odishas-lesser-known-wildlife-sanctuaries-call-out-to-tired-souls-seeking-adventure",
+      "publisher": "Sambad English"
+    }
+  ],
+  "updated": "2026-12-13"
+}

@@ -1,0 +1,97 @@
+{
+  "district": "mayurbhanj",
+  "slug": "sunei-dam",
+  "name": "Sunei Dam (Sunei Irrigation Project)",
+  "kind": "Dam",
+  "summary": "Sunei Dam is the headworks of the Sunei medium irrigation project, built across the Sunei river near Salchua village in Kaptipada block of Mayurbhanj district. Run by the Mayurbhanj Irrigation Division, it irrigates farmland in Mayurbhanj and neighboring Balasore district.",
+  "sections": [
+    {
+      "heading": "Location and structure",
+      "body": "The Mayurbhanj Irrigation Division's official RTI manual describes the Sunei Irrigation Project as a dam across the Sunei river near Salchua village in Kaptipada block, at about 21°28' N and 86°28' E. It gives the dam a total length of 2,134 m and a height of 30 m, and a catchment area of 227 at the dam site; the manual writes the unit as \"sqm\", which is evidently a typing error.\n\nThe state Department of Water Resources counts Sunei among the completed medium irrigation projects under its Subarnarekha basin chief engineer, and its basin map places Sunei in the Budhabalanga and Jambhira basin, near the Baldiha project. Sunei also appears in the department's list of large dams in Odisha."
+    },
+    {
+      "heading": "Irrigation",
+      "body": "According to the division's manual, the project was designed to irrigate 6,805 hectares in Mayurbhanj district and 2,120 hectares in Balasore district in the kharif season, and 5,200 hectares across both districts in the rabi season. Its distributaries, minors and sub-minors run to a combined 203.687 km. The same manual elsewhere gives the Balasore figure as 2,142 hectares. The canal system was improved in 1997-98 with NABARD funding under the second tranche of the Rural Infrastructure Development Fund (RIDF-II). Sunei is one of three medium projects of the Mayurbhanj Irrigation Division, along with Baldiha and Kalo."
+    },
+    {
+      "heading": "Later works and floods",
+      "body": "Sunei is listed among the projects of the Mayurbhanj Irrigation Division taken up under the state's Dam Protection and Improvement Works scheme, with work that includes horizontal and longitudinal drains, an access road and stone packing on the dam slope with a toe drain. The department's list of projects also shows a \"Sunei & Extn.\" scheme as ongoing under its extension, renovation and modernization category, and its map of proposed projects lists Sunei with a command area of 9.825 thousand hectares.\n\nDuring heavy rain in August 2023, Kalinga TV reported that the Sunei and Kalo reservoirs in Kaptipada subdivision were swelling and that all four gates of the Sunei reservoir had been opened. The department's flood bulletin of 17 June 2026 recorded the reservoir's available live storage at 55.1%."
+    }
+  ],
+  "facts": [
+    {
+      "label": "River",
+      "value": "Sunei"
+    },
+    {
+      "label": "Location",
+      "value": "Near Salchua village, Kaptipada block"
+    },
+    {
+      "label": "Project category",
+      "value": "Medium irrigation (completed)"
+    },
+    {
+      "label": "Dam length",
+      "value": "2,134 m"
+    },
+    {
+      "label": "Dam height",
+      "value": "30 m"
+    },
+    {
+      "label": "Kharif irrigation",
+      "value": "6,805 ha Mayurbhanj, 2,120 ha Balasore"
+    },
+    {
+      "label": "Rabi irrigation",
+      "value": "5,200 ha"
+    },
+    {
+      "label": "Canal network",
+      "value": "203.687 km of distributaries and minors"
+    },
+    {
+      "label": "Managed by",
+      "value": "Mayurbhanj Irrigation Division"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Manual-1: Particulars of Organization, Functions & Duties (Mayurbhanj Irrigation Division)",
+      "url": "https://rtiodisha.gov.in/Pages/printManual/section_id:2/office_id:1501/lang:",
+      "publisher": "RTI Odisha, Government of Odisha"
+    },
+    {
+      "title": "Authority wise list of completed and ongoing Major & Medium Irrigation Projects",
+      "url": "https://dowr.odisha.gov.in/sites/default/files/2022-03/Authority%20wise%20list%20of%20completed%20and%20ongoing%20Major%20%26%20Medium%20Irrigation%20Projects.pdf",
+      "publisher": "Department of Water Resources, Government of Odisha"
+    },
+    {
+      "title": "Major & Medium Irrigation Projects of Budhabalanga & Jambhira Basin",
+      "url": "https://dowr.odisha.gov.in/sites/default/files/2022-04/budhbalanga%26jambhira.pdf",
+      "publisher": "Department of Water Resources, Government of Odisha"
+    },
+    {
+      "title": "Project list under DPIW (Dam Protection & Improvement Works) Scheme",
+      "url": "https://dowr.odisha.gov.in/sites/default/files/2023-09/ProjectList%28DPIW%29.pdf",
+      "publisher": "Department of Water Resources, Government of Odisha"
+    },
+    {
+      "title": "District wise list of Large dams in Odisha",
+      "url": "https://dowr.odisha.gov.in/sites/default/files/2021-11/District%20wise%20list%20of%20Large%20Dams.pdf",
+      "publisher": "Department of Water Resources, Government of Odisha"
+    },
+    {
+      "title": "Flood Bulletin, 2026 (17 June 2026)",
+      "url": "https://dowr.odisha.gov.in/sites/default/files/2026-06/DoWR%20Flood%20Bulletin_17.06.2026.pdf",
+      "publisher": "Department of Water Resources, Government of Odisha"
+    },
+    {
+      "title": "Heavy rain triggers flood-like situation in Kaptipada sub-division, administration on high alert (2 August 2023)",
+      "url": "https://kalingatv.com/?p=445309",
+      "publisher": "Kalinga TV"
+    }
+  ],
+  "updated": "2026-12-13"
+}

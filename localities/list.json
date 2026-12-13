@@ -710,48 +710,48 @@
   "district": "sundargarh",
   "slug": "mandira-dam",
   "name": "Mandira Dam",
-  "status": "candidate",
+  "status": "published",
   "kind": "Dam",
-  "lat": 22.269,
-  "lon": 84.6562,
   "source": "wikidata",
-  "sourceRef": "Q6748094"
+  "sourceRef": "Q6748094",
+  "rev": "2026-12-13"
  },
  {
   "district": "sambalpur",
   "slug": "veer-surendra-sai-museum-sambalpur",
   "name": "Veer Surendra Sai Museum, Sambalpur",
-  "status": "candidate",
+  "status": "published",
   "nameOd": "ବୀର ସୁରେନ୍ଦ୍ର ସାଏ ସଂଗ୍ରହାଳୟ, ସମ୍ବଲପୁର",
   "kind": "Museum",
-  "lat": 21.4606,
-  "lon": 83.9743,
   "source": "wikidata",
-  "sourceRef": "Q139458670"
+  "sourceRef": "Q139458670",
+  "town": "sambalpur",
+  "rev": "2026-12-13"
  },
  {
   "district": "angul",
   "slug": "black-diamond-museum-angul",
   "name": "Black Diamond Museum, Angul",
-  "status": "candidate",
+  "status": "published",
   "nameOd": "ବ୍ଲାକ୍ ଡାୟମଣ୍ଡ ମ୍ୟୁଜିୟମ୍ ଏବଂ ଲାଇବ୍ରେରି",
   "kind": "Museum",
-  "lat": 20.84,
-  "lon": 85.15,
   "source": "wikidata",
-  "sourceRef": "Q139496208"
+  "sourceRef": "Q139496208",
+  "rev": "2026-12-13"
  },
  {
   "district": "kendrapara",
   "slug": "gahirmatha-marine-sanctuary",
   "name": "Gahirmatha Marine Sanctuary",
-  "status": "candidate",
+  "status": "rejected",
   "nameOd": "ଗହୀରମଥା ସାମୁଦ୍ରିକ ଅଭୟାରଣ୍ୟ",
   "kind": "Protected area",
   "lat": 20.57,
   "lon": 86.84,
   "source": "wikidata",
-  "sourceRef": "Q22031428"
+  "sourceRef": "Q22031428",
+  "note": "Covered by /culture/olive-ridley-turtles (section \"Gahirmatha\" on the marine sanctuary, its notification, area and nesting islands)",
+  "rev": "2026-12-13"
  },
  {
   "district": "puri",
@@ -770,24 +770,24 @@
   "district": "kendujhar",
   "slug": "badaghagara-waterfall",
   "name": "Badaghagara Waterfall",
-  "status": "candidate",
+  "status": "published",
   "nameOd": "ବଡ଼ଘାଗରା ଜଳପ୍ରପାତ",
   "kind": "Waterfall",
-  "lat": 21.6087,
-  "lon": 85.5557,
   "source": "wikidata",
-  "sourceRef": "Q37461"
+  "sourceRef": "Q37461",
+  "rev": "2026-12-13"
  },
  {
   "district": "mayurbhanj",
   "slug": "sunei-dam",
   "name": "Sunei Dam",
-  "status": "candidate",
+  "status": "published",
   "kind": "Dam",
   "lat": 21.4408,
   "lon": 86.4516,
   "source": "wikidata",
-  "sourceRef": "Q107132503"
+  "sourceRef": "Q107132503",
+  "rev": "2026-12-13"
  },
  {
   "district": "puri",
@@ -819,46 +819,42 @@
   "district": "kalahandi",
   "slug": "asurgarh",
   "name": "Asurgarh",
-  "status": "candidate",
+  "status": "published",
   "nameOd": "ଅସୁରଗଡ଼",
   "kind": "Archaeological site",
-  "lat": 20.0954,
-  "lon": 83.3443,
   "source": "wikidata",
-  "sourceRef": "Q4811930"
+  "sourceRef": "Q4811930",
+  "rev": "2026-12-13"
  },
  {
   "district": "khordha",
   "slug": "nalbana-bird-sanctuary",
   "name": "Nalbana Bird Sanctuary",
-  "status": "candidate",
-  "kind": "Protected area",
-  "lat": 19.6942,
-  "lon": 85.3067,
+  "status": "published",
+  "kind": "Wildlife sanctuary",
   "source": "wikidata",
-  "sourceRef": "Q15650265"
+  "sourceRef": "Q15650265",
+  "rev": "2026-12-13"
  },
  {
   "district": "koraput",
   "slug": "kolab-dam",
   "name": "Kolab Dam",
-  "status": "candidate",
+  "status": "published",
   "kind": "Dam",
-  "lat": 18.7883,
-  "lon": 82.6003,
   "source": "wikidata",
-  "sourceRef": "Q60774833"
+  "sourceRef": "Q60774833",
+  "rev": "2026-12-13"
  },
  {
   "district": "nayagarh",
   "slug": "baisipali-wildlife-sanctuary",
   "name": "Baisipali Wildlife Sanctuary",
-  "status": "candidate",
-  "kind": "Protected area",
-  "lat": 20.45,
-  "lon": 84.75,
+  "status": "published",
+  "kind": "Wildlife sanctuary",
   "source": "wikidata",
-  "sourceRef": "Q4848700"
+  "sourceRef": "Q4848700",
+  "rev": "2026-12-13"
  },
  {
   "district": "khordha",
@@ -877,31 +873,33 @@
   "district": "khordha",
   "slug": "tribal-research-institute-museum",
   "name": "Tribal Research Institute Museum",
-  "status": "candidate",
+  "status": "published",
   "nameOd": "ଜନଜାତି ସଂଗ୍ରହାଳୟ",
   "kind": "Museum",
-  "lat": 20.2562,
-  "lon": 85.8415,
   "source": "wikidata",
-  "sourceRef": "Q7840311"
+  "sourceRef": "Q7840311",
+  "town": "bhubaneswar",
+  "rev": "2026-12-13"
  },
  {
   "district": "khordha",
   "slug": "patia",
   "name": "Patia",
-  "status": "candidate",
+  "status": "published",
   "kind": "Locality",
   "town": "bhubaneswar",
-  "source": "team"
+  "source": "team",
+  "rev": "2026-12-13"
  },
  {
   "district": "khordha",
   "slug": "chandrasekharpur",
   "name": "Chandrasekharpur",
-  "status": "candidate",
+  "status": "published",
   "kind": "Locality",
   "town": "bhubaneswar",
-  "source": "team"
+  "source": "team",
+  "rev": "2026-12-13"
  },
  {
   "district": "khordha",

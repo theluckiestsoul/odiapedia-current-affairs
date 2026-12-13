@@ -1,0 +1,75 @@
+{
+  "district": "kendujhar",
+  "slug": "badaghagara-waterfall",
+  "name": "Badaghagara Waterfall",
+  "nameOd": "ବଡ଼ଘାଗରା ଜଳପ୍ରପାତ",
+  "kind": "Waterfall",
+  "summary": "Badaghagara is a waterfall about 100 feet high in forest roughly 10 km from Kendujhar town. It lies on the Machakandana stream below an old reservoir that supplies water to the town, and it is the larger of two falls on the stream, the other being Sanaghagara.",
+  "sections": [
+    {
+      "heading": "Location and setting",
+      "body": "The Kendujhar district administration describes Badaghagara as a waterfall about 100 feet high set in dense forest next to Kendujhar town, about 10 km from the district headquarters. Odisha Tourism's road-trip brochure The Cascade Trail gives the same height and distance and describes the falls as a gift of the Machakandana River.\n\nA December 2023 Kalinga TV report gives the route as about six km along National Highway 49 to Anjar, followed by a left turn and another four km. The district page names Bhubaneswar, about 230 km from Kendujhar, as the nearest airport and Kendujhargarh as the nearest railway station."
+    },
+    {
+      "heading": "Reservoir and water supply",
+      "body": "According to the district administration, the Badaghagara reservoir was built on the Machakandana river during the period of princely rule, and it is the main source of water supply for Kendujhar town. The Cascade Trail brochure mentions a dam above the falls, and Kalinga TV notes that the dam on the Machhakandana can be seen from the hill beside the waterfall. The district page also describes the surrounding forest as rich in plants and animals and as a place for the study of tribal life."
+    },
+    {
+      "heading": "Sanaghagara, the smaller fall",
+      "body": "Sanaghagara, the second waterfall on the same stream, is closer to town. The district administration places it about 8 km from Kendujhar town in a hilly forest area of 488 hectares at an elevation of about 1,950 feet, and says its perennial stream drains into the Baitarani river through the Machhakandana Nala. The Cascade Trail brochure also gives 8 km for Sanaghagara and 10 km for Badaghagara, and describes Sanaghagara as a perennial fall that drops in two cascades."
+    },
+    {
+      "heading": "Tourism development",
+      "body": "Kalinga TV reported in December 2023 that a Shiva temple stands on the hill above the falls, and that a new footpath, a staircase, a rest house and a floating jetty that lets visitors approach the falling water had been built. The state government had spent Rs 4.70 crore on development, and the District Tourism Officer said about 80% of the work was complete. Planned additions included water jets, a toilet complex, parking and lighting. A further Rs 2 crore had been sanctioned through the Minor Irrigation department, with work expected to begin soon."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Height",
+      "value": "About 100 feet (district administration)"
+    },
+    {
+      "label": "Stream",
+      "value": "Machakandana (Machhakandana)"
+    },
+    {
+      "label": "From Kendujhar town",
+      "value": "About 10 km"
+    },
+    {
+      "label": "Nearby fall",
+      "value": "Sanaghagara, about 8 km from town"
+    },
+    {
+      "label": "Nearest railway station",
+      "value": "Kendujhargarh"
+    },
+    {
+      "label": "Nearest airport",
+      "value": "Bhubaneswar, about 230 km"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Badaghagara Waterfall | Kendujhar",
+      "url": "https://kendujhar.odisha.gov.in/en/tourism/tourist-places/badaghagara-waterfall",
+      "publisher": "Kendujhar district administration"
+    },
+    {
+      "title": "Sanaghagara Waterfall | Kendujhar",
+      "url": "https://kendujhar.odisha.gov.in/en/node/34542",
+      "publisher": "Kendujhar district administration"
+    },
+    {
+      "title": "The Cascade Trail",
+      "url": "https://odishatourism.gov.in/content/dam/tourism/odishatourismbrochures/TheCascadeTrail.pdf",
+      "publisher": "Odisha Tourism"
+    },
+    {
+      "title": "Badaghagara waterfall in Odisha's Keonjhar district a treat for your eyes (12 December 2023)",
+      "url": "https://kalingatv.com/?p=478883",
+      "publisher": "Kalinga TV"
+    }
+  ],
+  "updated": "2026-12-13"
+}

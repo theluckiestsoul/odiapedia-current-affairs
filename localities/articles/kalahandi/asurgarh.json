@@ -1,0 +1,88 @@
+{
+  "district": "kalahandi",
+  "slug": "asurgarh",
+  "name": "Asurgarh",
+  "nameOd": "ଅସୁରଗଡ଼",
+  "kind": "Archaeological site",
+  "summary": "Asurgarh is the site of an ancient fortified settlement beside the Sandul river near Narla in Kalahandi district. Excavated in 1973 and again by the Archaeological Survey of India from 2018, it has been radiocarbon-dated to the ninth century BC, which the excavators describe as the oldest of Odisha's major fortified settlements.",
+  "sections": [
+    {
+      "heading": "Location and layout",
+      "body": "The Kalahandi district administration describes Asurgarh as a small village in the Narla police station area, 5 km from Narla and 3 km from Rupra Road railway station, known for the remains of an old fort. The ruins lie between the Sandul river and an oval tank of nearly 200 acres (80.9374 hectares). An article by Prabhas Kumar Singh of the Orissa State Museum in the Orissa Historical Research Journal places the site about 20 km from Bhawanipatna and calls the tank Asursagar, now known as Udit Sagar after Raja Udit Pratap Dev, who restored it for agriculture in the late 19th century.\n\nThe fort was rectangular or square in plan, with ramparts of rubble and mud faced with brick and a moat on three sides, while the Sandul, flowing north along the west side, served as a natural moat. Sources differ on its size: Singh gives about one square kilometer, while a 2022 report credited to The Hindu says the main fort covers 12 hectares and the outer fortification is in ruins."
+    },
+    {
+      "heading": "Gates, deities and legend",
+      "body": "The fort has four gates, one on each side. According to the district administration, the deities Ganga Devi, Kala Pahad, Vaishnavi and Budharaja are worshipped at the east, west, north and south gates respectively, and Goddess Dokari, the presiding deity, has a small shrine inside the fort. A 2019 OdishaBytes report instead names Dokri as the deity of the south gate. A raised central area is thought to be the remains of a palace. The name means \"fort of demons\", and local belief, as recorded by the district, links it to a demon named Gosinha Daitya."
+    },
+    {
+      "heading": "Excavations",
+      "body": "A limited excavation was carried out in 1973 by the history department of Sambalpur University, led by N.K. Sahu, with the state culture department, and interim reports edited by S.C. Behera followed. Singh lists finds including punch-marked coins, Northern Black Polished ware, beads, terracotta figurines, glass bangles and a hoard of 539 silver coins, and dates the site from the third century BC to its abandonment around the fifth or sixth century AD.\n\nThe Archaeological Survey of India's Excavation Branch-IV, led by Dibishada B. Garnayak, resumed work in November 2018. Reports in January 2019 described brick structures, including an apsidal one, circular structures of wedge-shaped bricks, grooved terracotta roof tiles, silver punch-marked coins, beads of carnelian, jasper, garnet, agate and coral, and iron tools such as a harpoon and arrowheads. Garnayak said the coral beads and coins pointed to long-distance trade and contact with seafaring people."
+    },
+    {
+      "heading": "Radiocarbon dating",
+      "body": "In 2022 The Hindu, as republished by OdishaBytes, reported that accelerator mass spectrometry dating of charcoal placed the start of the settlement in the ninth century BC, earlier than the Mauryan date assumed after the first excavations and earlier than Sisupalgarh. Three phases were identified without a break: an Iron Age phase from the ninth to the fourth century BC, an early historic or rampart phase from the second century BC to the first century AD, and a late phase of decline from the second to the third or fourth century AD. A total of 417 antiquities were recovered. The report also said water was brought more than five km to fill the Udaya Sagar reservoir east of the fort."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Type",
+      "value": "Fortified settlement (archaeological site)"
+    },
+    {
+      "label": "Police station area",
+      "value": "Narla"
+    },
+    {
+      "label": "From Narla",
+      "value": "5 km (district administration)"
+    },
+    {
+      "label": "Nearest railway station",
+      "value": "Rupra Road, 3 km"
+    },
+    {
+      "label": "River",
+      "value": "Sandul"
+    },
+    {
+      "label": "Earliest date",
+      "value": "9th century BC (AMS dating)"
+    },
+    {
+      "label": "Excavations",
+      "value": "1973 (Sambalpur University); 2018-19 (ASI)"
+    },
+    {
+      "label": "Tank",
+      "value": "About 200 acres (80.9374 ha)"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Places of Interest | Kalahandi",
+      "url": "https://kalahandi.odisha.gov.in/en/tourism/places-of-interest",
+      "publisher": "Kalahandi district administration"
+    },
+    {
+      "title": "Asurgarh: An Early Urban Centre of Orissa",
+      "url": "https://magazines.odisha.gov.in/Journal/journalvol3/pdf/49-54.pdf",
+      "publisher": "Orissa Historical Research Journal, Vol. XLVII, No. 3"
+    },
+    {
+      "title": "Cultural Treasures Of The Past Unearthed At Kalahandi's Asurgarh (18 January 2019)",
+      "url": "https://odishabytes.com/cultural-treasures-of-the-past-unearthed-at-kalahandis-asurgarh/",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "Brick Structures and Artifacts Discovered at India's Asurgarh Fort (21 January 2019)",
+      "url": "https://archaeology.org/news/2019/01/21/190121-india-asurgarh-fort",
+      "publisher": "Archaeology magazine"
+    },
+    {
+      "title": "Asurgarh In Odisha Dates Back To Iron Age, Older Than Sisupalgarh, Carbon Dating Finds (26 April 2022)",
+      "url": "https://odishabytes.com/asurgarh-in-odisha-dates-back-to-iron-age-older-than-sisupalgarh-carbon-dating-finds/",
+      "publisher": "OdishaBytes (courtesy The Hindu)"
+    }
+  ],
+  "updated": "2026-12-13"
+}
