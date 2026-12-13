@@ -1,0 +1,87 @@
+{
+  "district": "khordha",
+  "slug": "palasuni",
+  "name": "Palasuni",
+  "kind": "Locality",
+  "town": "bhubaneswar",
+  "summary": "Palasuni is a locality of Bhubaneswar on National Highway 16, where the highway crosses the Gangua nullah near Rasulgarh. Its busy square and bridge are known for traffic congestion and accidents, and they have been the focus of a foot overbridge, a six-lane bridge widening and Odisha's first highway skywalk.",
+  "sections": [
+    {
+      "heading": "Bridge over the Gangua",
+      "body": "At Palasuni, National Highway 16 crosses the Gangua nullah. According to the National Highways Authority of India (NHAI), the Palasuni bridge was built with four lanes under a 2007 detailed project report. In March 2025 Bhubaneswar MP Aparajita Sarangi announced that Union minister Nitin Gadkari had given in-principle approval to widen it to six lanes; Ommcom News put the cost at Rs 50 crore. In February 2026 NHAI's Odisha chief said work was beginning at an estimated cost of about Rs 25 crore, with completion targeted in one and a half years, so the reported cost figures differ. OdishaBytes reported that NHAI and the Bhubaneswar Municipal Corporation had cleared a slum under the bridge in December 2025 to make way for a third bridge over the Gangua.\n\nThe Gangua, which rises in the Chandaka forest area and flows about 45 km through Bhubaneswar to the Daya, now carries much of the city's sewage. Newslaundry reported in January 2026 that its biological oxygen demand at Palasuni had been recorded at 8, against a standard of 3, and that its water quality there was rated unsatisfactory."
+    },
+    {
+      "heading": "Pedestrian crossings and skywalk",
+      "body": "The Palasuni square and the Palasuni-Rasulgarh stretch of the highway are described in news reports as congested and accident-prone, with pedestrians killed while crossing. In April 2022, after a government engineer died in a multi-vehicle crash there, MP Aparajita Sarangi said a foot overbridge with a lift would be built at Palasuni square at an estimated cost of Rs 2 crore.\n\nIn February 2026 NHAI announced a covered skywalk of about 500 metres between Palasuni and Rasulgarh, estimated at Rs 20 crore. When the foundation stone was laid on 7 July 2026, Swarajya reported it as Odisha's first skywalk on NH-16: a walkway 450 metres long and 3 metres wide costing Rs 18.42 crore, linked to the existing foot overbridge at Palasuni, with three more foot overbridges, six lifts, and completion scheduled for March 2027."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Type",
+      "value": "Locality of Bhubaneswar on NH-16"
+    },
+    {
+      "label": "Watercourse",
+      "value": "Gangua nullah"
+    },
+    {
+      "label": "Bridge",
+      "value": "Four lanes (2007 DPR), being widened to six"
+    },
+    {
+      "label": "Widening cost",
+      "value": "Rs 50 crore (2025 report) or about Rs 25 crore (NHAI, 2026)"
+    },
+    {
+      "label": "Skywalk",
+      "value": "Palasuni to Rasulgarh, foundation stone 7 July 2026"
+    },
+    {
+      "label": "Skywalk target completion",
+      "value": "March 2027"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Centre Approves 6-Laning Of Palasuni Bridge In Bhubaneswar (12 March 2025)",
+      "url": "https://ommcomnews.com/odisha-news/centre-approves-6-laning-of-palasuni-bridge-in-bhubaneswar/",
+      "publisher": "Ommcom News"
+    },
+    {
+      "title": "Six-Lanning Of Palasuni Bridge In Bhubaneswar Likely In 18 Months: NHAI (19 February 2026)",
+      "url": "https://odishabytes.com/six-lanning-of-palasuni-bridge-in-bhubaneswar-likely-in-18-months-nhai/",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "Bhubaneswar: NHAI to Widen NH at Palasuni to Six Lanes, Work Likely to Finish in 18 Months (19 February 2026)",
+      "url": "https://sambadenglish.com/latest-news/bhubaneswar-nhai-to-widen-nh-at-palasuni-to-six-lanes-work-likely-to-finish-in-18-months-11132673",
+      "publisher": "Sambad English"
+    },
+    {
+      "title": "Odisha's capital turned its river into a drain. Now the consequences go beyond the city (19 January 2026)",
+      "url": "https://www.newslaundry.com/amp/story/2026%2F01%2F19%2Fodishas-capital-turned-its-river-into-a-drain-now-the-consequences-go-beyond-the-city",
+      "publisher": "Newslaundry"
+    },
+    {
+      "title": "Foot Over Bridge At Busy Palasuni Square In Bhubaneswar To Be Ready By Oct: MP Aparajita Sarangi (13 April 2022)",
+      "url": "https://odishatv.in/news/miscellaneous/foot-over-bridge-at-busy-palasuni-square-in-bhubaneswar-to-be-ready-by-oct-mp-aparajita-sarangi-174738",
+      "publisher": "OdishaTV"
+    },
+    {
+      "title": "Work On Palasuni FOB To Start In July: Bhubaneswar MP (12 April 2022)",
+      "url": "https://odishabytes.com/work-on-palasuni-fob-to-start-in-july-bhubaneswar-mp/",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "Bhubaneswar to get Rs 20 crore skywalk on NH-16 from Palasuni to Rasulgarh (18 February 2026)",
+      "url": "https://odishatv.in/odisha/bhubaneswar-to-get-rs-20-crore-skywalk-on-nh-16-from-palasuni-to-rasulgarh-11126352",
+      "publisher": "OdishaTV"
+    },
+    {
+      "title": "Foundation Stone Laid For Odisha's First NH-16 Skywalk Project In Bhubaneswar (8 July 2026)",
+      "url": "https://swarajyamag.com/news-brief/foundation-stone-laid-for-odishas-first-nh-16-skywalk-project-in-bhubaneswar",
+      "publisher": "Swarajya"
+    }
+  ],
+  "updated": "2026-12-14"
+}

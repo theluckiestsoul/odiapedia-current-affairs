@@ -1,0 +1,85 @@
+{
+  "district": "khordha",
+  "slug": "forest-park",
+  "name": "Forest Park",
+  "kind": "Locality",
+  "town": "bhubaneswar",
+  "summary": "Forest Park is an upscale area of Bhubaneswar that takes its name from Biju Patnaik Park, a wooded park of more than 20 acres opposite Capital Hospital that is still popularly called Forest Park. The park has drawn civic projects such as a rainwater harvesting system and a public library, and it lies on the planned route of the Bhubaneswar Metro.",
+  "sections": [
+    {
+      "heading": "The park and the name",
+      "body": "The Odisha Reference Annual 2014 describes Biju Patnaik Park, formerly called Forest Park, as lying in Unit-I of Bhubaneswar, opposite Capital Hospital in Unit-VI. It says the park was developed by NALCO and maintained by the Bhubaneswar Municipal Corporation, has a life-size statue of Biju Patnaik at its centre, and charges no entry fee. Later news reports describe the Bhubaneswar Development Authority (BDA) as the body carrying out works in the park. The BDA's list of completed park upgrades includes barrier-free access and two acupressure walkways at the park.\n\nSources give slightly different sizes: OdishaBytes described the park in 2024 as covering over 23 acres, while a 2020 report said the BDA's rainwater harvesting system there spanned 22 acres. The park is often called the city's \"oxygen chamber\" and is used by walkers, joggers and yoga groups; it also acts as a buffer near the airport road and Capital Hospital."
+    },
+    {
+      "heading": "Civic projects",
+      "body": "In December 2020 the BDA installed a land-based rainwater harvesting system in the park, with nine recharge pits each 1.5 metres wide and deep, at a cost of Rs 11 lakh, to recharge groundwater and reduce waterlogging. In March 2021, on World Poetry Day, a public library run with the city-based BAKUL Foundation opened inside the park, described by Sambad English as the first library inside a park in Odisha; it keeps the park's opening hours and holds Odia and English books along with a children's section.\n\nIn September 2024 OdishaBytes reported that about 400 trees in the park might be cut for the Bhubaneswar Metro Rail Project, with four metro pillars planned inside it, and that environmentalists objected because some trees were said to be more than a century old."
+    },
+    {
+      "heading": "Land and enforcement",
+      "body": "The name Forest Park is also used for the residential area around the park, which OdishaBytes described as upscale. In November 2025 the BDA demolished a three-storey building used as a coaching centre in the Forest Park area during a two-day eviction drive, along with toilets, water tanks and about 250 feet of boundary wall, all on land belonging to the state General Administration Department. The drive followed a request from that department, and a platoon of police from the Airfield station was deployed."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Type",
+      "value": "Locality of Bhubaneswar named after a park"
+    },
+    {
+      "label": "Park's official name",
+      "value": "Biju Patnaik Park"
+    },
+    {
+      "label": "Park location",
+      "value": "Unit-I, opposite Capital Hospital (Odisha Reference Annual)"
+    },
+    {
+      "label": "Park area",
+      "value": "22 to over 23 acres (reports differ)"
+    },
+    {
+      "label": "Developed by",
+      "value": "NALCO (Odisha Reference Annual 2014)"
+    },
+    {
+      "label": "Library in park",
+      "value": "Opened 21 March 2021"
+    },
+    {
+      "label": "Metro plan (2024 report)",
+      "value": "Four pillars inside the park, about 400 trees"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bhubaneswar: Sights & Attraction, Odisha Reference Annual 2014",
+      "url": "https://magazines.odisha.gov.in/orissaannualreference/2014/pdf/273-274.pdf",
+      "publisher": "Information and Public Relations Department, Government of Odisha"
+    },
+    {
+      "title": "Upgradation of Park Facilities",
+      "url": "https://bda.gov.in/project-details/34",
+      "publisher": "Bhubaneswar Development Authority"
+    },
+    {
+      "title": "Bhubaneswar's Biju Patnaik Park Gets Rainwater Harvesting System (16 December 2020)",
+      "url": "https://odishabytes.com/bhubaneswars-biju-patnaik-park-gets-rainwater-harvesting-system/",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "First library inside park thrown open to public in Bhubaneswar (21 March 2021)",
+      "url": "https://sambadenglish.com/first-library-inside-park-thrown-open-to-public-in-bhubaneswar",
+      "publisher": "Sambad English"
+    },
+    {
+      "title": "400 Trees To Be Cut In Forest Park For Bhubaneswar Metro Rail Project! Check How Environmentalists React (12 September 2024)",
+      "url": "https://odishabytes.com/400-trees-to-be-cut-in-forest-park-for-bhubaneswar-metro-rail-project-check-how-environmentalists-react/",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "BDA Pulls Down Illegal 3-Storey Coaching Centre In Bhubaneswar's Forest Park (19 November 2025)",
+      "url": "https://odishabytes.com/bda-pulls-down-illegal-3-storey-coaching-centre-in-bhubaneswars-forest-park/",
+      "publisher": "OdishaBytes"
+    }
+  ],
+  "updated": "2026-12-14"
+}

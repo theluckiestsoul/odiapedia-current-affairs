@@ -1,0 +1,85 @@
+{
+  "district": "khordha",
+  "slug": "bapuji-nagar",
+  "name": "Bapuji Nagar",
+  "kind": "Locality",
+  "town": "bhubaneswar",
+  "summary": "Bapuji Nagar is one of the early planned residential areas of Bhubaneswar's new capital that has grown into a busy commercial district along Janpath, between Raj Mahal Square and Sishu Bhawan Square. Its market of more than 2,000 shops is known for electronics and household goods, and it has been the focus of repeated civic efforts on waste and parking.",
+  "sections": [
+    {
+      "heading": "Origins",
+      "body": "According to a 2019 OdishaBytes feature on the history of Bhubaneswar's locality names, Bapuji Nagar was one of the \"newly created nagars\", along with Ashok Nagar and Saheed Nagar, in which the government allotted residential plots in the new capital. These areas were meant to be purely residential but later became business hubs.\n\nThe same article says the foundation stone of Bhubaneswar was laid by Jawaharlal Nehru at a spot near the present Durga Temple in Bapuji Nagar and was later moved to the State Assembly complex, and that a large statue of Mahatma Gandhi proposed for the area was never built there. The Odisha Review records that the foundation stone of the new capital was laid on 13 April 1949."
+    },
+    {
+      "heading": "Market",
+      "body": "OdishaBytes described Bapuji Nagar in 2022 as the stretch from Raj Mahal Square to Sishu Bhawan Square, with more than 2,000 shops selling home appliances and electronic goods. The Incredible India tourism site lists it as a shopping district for durable goods and household items, with mixed-use buildings that combine homes with electronics outlets, furniture showrooms, banks and restaurants. The traders' body is the Bapuji Nagar Chamber of Commerce."
+    },
+    {
+      "heading": "Waste, roads and parking",
+      "body": "In November 2022 the Bhubaneswar Municipal Corporation (BMC) said it expected to declare Bapuji Nagar the city's first garbage-free area in December of that year. OdishaBytes reported that the market produced about 2.5 tonnes of dry waste and 1 tonne of wet waste a day, that shopkeepers had to hand over segregated waste at fixed morning and evening times, and that the BMC had begun clearing encroachments from the area's conservancy lanes in 2017.\n\nProblems continued. In October 2025 Sambad English reported potholes, uneven paver blocks, waterlogging, broken drain slabs, piles of garbage in narrow lanes and haphazard parking, and said a traffic plan introduced by the Commissionerate Police on 3 February 2020 was largely ignored; the local corporator said repair proposals had been submitted. In November 2025 the Bhubaneswar-Cuttack Police Commissionerate listed Bapuji Nagar among ten key stretches of the city where parking was banned."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Type",
+      "value": "Locality and market of Bhubaneswar"
+    },
+    {
+      "label": "Extent (OdishaBytes, 2022)",
+      "value": "Raj Mahal Square to Sishu Bhawan Square"
+    },
+    {
+      "label": "Shops",
+      "value": "More than 2,000 (2022)"
+    },
+    {
+      "label": "Known for",
+      "value": "Electronics, home appliances, household goods"
+    },
+    {
+      "label": "Traders' body",
+      "value": "Bapuji Nagar Chamber of Commerce"
+    },
+    {
+      "label": "Daily waste (2022)",
+      "value": "About 2.5 t dry, 1 t wet"
+    },
+    {
+      "label": "No-parking order",
+      "value": "November 2025, Police Commissionerate"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Story Behind Bhubaneswar's Localities: Heard Of Master Canteen's Samosa? (13 April 2019)",
+      "url": "https://odishabytes.com/the-curious-names-of-bhubaneswar-localities/amp/",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "The New Capital at Bhubaneswar (Odisha Review, April 2013)",
+      "url": "https://magazines.odisha.gov.in/Orissareview/2013/apr/engpdf/55-59.pdf",
+      "publisher": "Government of Odisha"
+    },
+    {
+      "title": "Bapuji Nagar In Odisha Capital To Be Declared Garbage-Free In December! (27 November 2022)",
+      "url": "https://odishabytes.com/bapuji-nagar-in-odisha-capital-to-be-declared-garbage-free-in-december/",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "Bhubaneswar: A Shopper's Delight",
+      "url": "https://www.incredibleindia.gov.in/en/odisha/bhubaneswar/bhubaneswar-a-shoppers-delight",
+      "publisher": "Incredible India, Ministry of Tourism"
+    },
+    {
+      "title": "Bhubaneswar: Bapuji Nagar in disarray with poor roads, piled-up garbage, parking chaos (12 October 2025)",
+      "url": "https://sambadenglish.com/latest-news/bhubaneswar-bapuji-nagar-in-disarray-with-poor-roads-piled-up-garbage-parking-chaos-10553132",
+      "publisher": "Sambad English"
+    },
+    {
+      "title": "No-Parking Order Issued On Key Stretches In Bhubaneswar (24 November 2025)",
+      "url": "https://ommcomnews.com/odisha-news/no-parking-order-issued-on-key-stretches-in-bhubaneswar/",
+      "publisher": "Ommcom News"
+    }
+  ],
+  "updated": "2026-12-14"
+}

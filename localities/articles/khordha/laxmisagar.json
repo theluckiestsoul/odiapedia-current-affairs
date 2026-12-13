@@ -1,0 +1,81 @@
+{
+  "district": "khordha",
+  "slug": "laxmisagar",
+  "name": "Laxmisagar",
+  "kind": "Locality",
+  "town": "bhubaneswar",
+  "summary": "Laxmisagar, also spelled Lakshmisagar, is a locality of Bhubaneswar with PIN code 751006. It is home to the Eastern Regional Language Centre of the Central Institute of Indian Languages, a government high school dating from 1969, and the Urban Police and Traffic Training Institute, and it has its own police station.",
+  "sections": [
+    {
+      "heading": "Language centre and school",
+      "body": "The Eastern Regional Language Centre (ERLC) of the Central Institute of Indian Languages gives its address as Laxmisagar, Bhubaneswar 751006, under Budheswari Colony post office. According to the institute, the centre was set up on 27 July 1970 and began by offering training in Assamese, Bengali and Odia. Assamese moved to the North-Eastern centre at Guwahati in April 2005, and Maithili and Santali were added in July 2006, so the centre now covers Bengali, Maithili, Odia and Santali. Its campus of 7.204 acres is leased from the Government of Odisha, and it reported having trained 3,230 people up to the 2019-20 session.\n\nGovt. High School, Laxmisagar, a co-educational government school, records its date of establishment as 14 April 1969 in its right-to-information handbook, which also gives its address with the same PIN code."
+    },
+    {
+      "heading": "Police training and policing",
+      "body": "The main office of the Urban Police and Traffic Training Institute is at Laxmisagar. Its right-to-information handbook says the institute started functioning in 1983 and has been under the Bhubaneswar-Cuttack Police Commissionerate since 1 January 2008. It gives traffic training to police and home guard personnel, runs courses for recruit constables and havildars, and works on traffic awareness among schoolchildren. In January 2026 Ommcom News reported a special training camp for crime scene inspection officers held at the institute's Laxmisagar premises.\n\nThe area has its own police station. In July 2019 OdishaBytes reported that the Bhubaneswar Municipal Corporation (BMC) and the Bhubaneswar Development Authority demolished six houses built on government land in the Haladipadia slum at Laxmisagar, after Laxmisagar police received complaints that brown sugar was being traded from them."
+    },
+    {
+      "heading": "Civic matters",
+      "body": "Laxmisagar falls within the Bhubaneswar Municipal Corporation. In March 2018, after the BMC decided to redraw ward boundaries on the basis of the 2011 Census ahead of civic elections, residents of the Laxmisagar area surrounded the official residences of the state urban development minister and the city mayor in protest. According to OdishaBytes, the corporator of ward 43 objected that the Badapokhari and Santoshi Vihar areas had been moved from ward 43 to ward 49, leaving the ward smaller."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Type",
+      "value": "Locality of Bhubaneswar"
+    },
+    {
+      "label": "PIN code",
+      "value": "751006"
+    },
+    {
+      "label": "Language centre",
+      "value": "ERLC, Central Institute of Indian Languages (est. 1970)"
+    },
+    {
+      "label": "ERLC campus",
+      "value": "7.204 acres, leased from Government of Odisha"
+    },
+    {
+      "label": "Government high school",
+      "value": "Established 14 April 1969"
+    },
+    {
+      "label": "Police training",
+      "value": "Urban Police and Traffic Training Institute (from 1983)"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ERLC, Bhubaneswar",
+      "url": "https://www.ciil.gov.in/erlc",
+      "publisher": "Central Institute of Indian Languages"
+    },
+    {
+      "title": "RTI manual: Govt. High School, Laxmisagar, Bhubaneswar",
+      "url": "https://rtiodisha.gov.in/Pages/printAllManual/office_id:9170/lang:",
+      "publisher": "RTI Odisha, Government of Odisha"
+    },
+    {
+      "title": "RTI manual: Urban Police and Traffic Training Institute, Bhubaneswar",
+      "url": "https://rtiodisha.gov.in/Pages/printAllManual/office_id:1278/lang:",
+      "publisher": "RTI Odisha, Government of Odisha"
+    },
+    {
+      "title": "Special Training Camp For Crime Scene Inspection Officers Launched In Bhubaneswar (7 January 2026)",
+      "url": "https://ommcomnews.com/odisha-news/special-training-camp-for-crime-scene-inspection-officers-launched-in-bhubaneswar/",
+      "publisher": "Ommcom News"
+    },
+    {
+      "title": "Houses Of Brown Sugar Smugglers Demolished In Bhubaneswar Slum (29 July 2019)",
+      "url": "https://odishabytes.com/houses-of-brown-sugar-smugglers-demolished-in-bhubaneswar-slum/",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "Laxmisagar Residents Gherao Houses Of Minister, Mayor Over Delimitation Of Wards (25 March 2018)",
+      "url": "https://odishabytes.com/laxmisagar-residents-gherao-houses-minister-mayor-delimitation-wards/amp",
+      "publisher": "OdishaBytes"
+    }
+  ],
+  "updated": "2026-12-14"
+}

@@ -1,0 +1,91 @@
+{
+  "district": "khordha",
+  "slug": "kalinga-nagar",
+  "name": "Kalinga Nagar",
+  "nameOd": "କଳିଙ୍ଗ ନଗର",
+  "kind": "Locality",
+  "town": "bhubaneswar",
+  "summary": "Kalinga Nagar is a planned residential area of Bhubaneswar laid out by the state government on land at Ghatikia, Bharatpur and Sampur under a plotted scheme floated in 1989. Plots were allotted in the early 1990s, and the area, which uses designations such as K-7 and K-8, now includes housing built by the Bhubaneswar Development Authority and the SUM Hospital.",
+  "sections": [
+    {
+      "heading": "Plotted scheme",
+      "body": "According to the General Administration and Public Grievance department of the Government of Odisha, a plotted residential land scheme for Ghatikia, Bharatpur and Sampur, known as Kalinga Nagar, was floated in 1989 and plots were allotted to individuals in 1992. A 2026 OdishaBytes report on the K-7 plots instead gives 1991 as the year residential plots in Ghatikia mouza were allotted under the Kalinganagar Plotted Development Scheme.\n\nThe department says the sites were underdeveloped when allotted, without roads, electrification or sewerage, and that infrastructure costs were charged to allottees separately from the land premium. Many allottees did not register their lease deeds, either because of their own defaults or because basic amenities were not provided. After the department proposed a uniform approach to these cases in 2011, a Kalinga Nagar policy was notified on 19 November 2013 with the concurrence of the Finance and Law departments. It set out 18 guidelines for different kinds of lease files and replaced the original allotment conditions, including the land premium rate and the infrastructure development cost."
+    },
+    {
+      "heading": "Infrastructure and land records",
+      "body": "The General Administration department proposed grants of Rs 400 lakh for 2014-15 and Rs 500 lakh for 2015-16 to the Bhubaneswar Development Authority (BDA) to provide minimum infrastructure for allottees of government plots in Kalinga Nagar.\n\nProblems with land records continued for years. In September 2026 OdishaBytes reported that the K-7 plots in Ghatikia mouza had been correctly placed on the ground, but inconsistencies in the revenue records had held up services such as lease deeds and conversion from leasehold to freehold. The BDA moved to resolve these discrepancies after the Board of Revenue pronounced orders in 218 cases."
+    },
+    {
+      "heading": "Housing and institutions",
+      "body": "The BDA lists two completed housing projects in Kalinga Nagar on land in Paikarapur. Paikarapur-I, on plot No. 1531, consists of eight residential blocks of stilt plus four storeys with one- and two-bedroom flats, on a 40-foot road linked to the 200-foot Ghatikia Main Road by a 100-foot road. Paikarapur-II, on plot No. 1604, has nine such blocks with two- and three-bedroom flats and is reached by a 35-foot road from Ghatikia Main Road.\n\nSUM Hospital, part of the Institute of Medical Sciences and SUM Hospital (campus 1) of Siksha 'O' Anusandhan deemed university, gives its address as K8, Kalinga Nagar, Bhubaneswar, with PIN code 751003."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Type",
+      "value": "Planned residential area (government plotted scheme)"
+    },
+    {
+      "label": "Areas covered",
+      "value": "Ghatikia, Bharatpur and Sampur"
+    },
+    {
+      "label": "Scheme floated",
+      "value": "1989 (GA department)"
+    },
+    {
+      "label": "Plots allotted",
+      "value": "1992 per GA department; 1991 per OdishaBytes"
+    },
+    {
+      "label": "Kalinga Nagar policy notified",
+      "value": "19 November 2013"
+    },
+    {
+      "label": "PIN code (SUM Hospital address)",
+      "value": "751003"
+    },
+    {
+      "label": "Main road",
+      "value": "Ghatikia Main Road (200 ft)"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Formulation of Kalinga Nagar Policy",
+      "url": "https://ga.odisha.gov.in/en/estates/formulation-of-kalinga-nagar-policy",
+      "publisher": "General Administration & Public Grievance Department, Government of Odisha"
+    },
+    {
+      "title": "କଳିଙ୍ଗ ନଗର ନୀତିର ସୂତ୍ର",
+      "url": "https://ga.odisha.gov.in/or/estates/formulation-of-kalinga-nagar-policy",
+      "publisher": "General Administration & Public Grievance Department, Government of Odisha"
+    },
+    {
+      "title": "Infrastructure development at Kalinga Nagar",
+      "url": "https://ga.odisha.gov.in/en/estates/infrastructure-development-at-kalinga-nagar",
+      "publisher": "General Administration & Public Grievance Department, Government of Odisha"
+    },
+    {
+      "title": "BDA Resolves Settlement Record Discrepancies For K-7 Allottees In Bhubaneswar's Ghatikia (10 September 2026)",
+      "url": "https://odishabytes.com/bda-resolves-settlement-record-discrepancies-for-k-7-allottees-in-bhubaneswars-ghatikia/amp/",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "BDA Housing Project, Paikarapur-I",
+      "url": "https://www.bda.gov.in/project-details/2",
+      "publisher": "Bhubaneswar Development Authority"
+    },
+    {
+      "title": "BDA Housing Project, Paikarapur-II",
+      "url": "https://www.bda.gov.in/project-details/3",
+      "publisher": "Bhubaneswar Development Authority"
+    },
+    {
+      "title": "SUM Hospital at Bhubaneswar",
+      "url": "https://sum.soa.ac.in/bhubaneswar",
+      "publisher": "Siksha 'O' Anusandhan"
+    }
+  ],
+  "updated": "2026-12-14"
+}

@@ -1,0 +1,91 @@
+{
+  "district": "khordha",
+  "slug": "khandagiri-square",
+  "name": "Khandagiri Square",
+  "kind": "Locality",
+  "town": "bhubaneswar",
+  "summary": "Khandagiri Square, also called Khandagiri Chhak, is a junction and neighborhood on the national highway through Bhubaneswar, named after the nearby Khandagiri hill. Long known as an accident-prone crossing, it received a flyover built by the National Highways Authority of India that opened to traffic in 2021, and it is the seat of the Khandagiri police station.",
+  "sections": [
+    {
+      "heading": "An accident-prone junction",
+      "body": "In a matter raised in Parliament, Bhubaneswar MP Prasanna Kumar Patasani described nearby Khandagiri as a site of historical, archaeological and religious importance that draws visitors from across India and abroad, and the square as an intersection on National Highway 5 that caused heavy congestion and had seen many accidents, some of them fatal and some involving tourists. He noted that the Khandagiri Local Committee had long demanded a flyover and asked the National Highways Authority of India (NHAI) to build one between Khandagiri Square and Kolathia Chhak. Older reports refer to the road as NH-5, while later ones call it NH-16.\n\nIn March 2017 OdishaTV reported that Chief Secretary Aditya Padhi had announced, after a meeting with the Union Transport Secretary, that flyovers would be built at Khandagiri Square and at Gohira Square near Khurda."
+    },
+    {
+      "heading": "The flyover",
+      "body": "OdishaBytes reported in June 2019 that work had begun on a 2 km flyover at the square estimated at Rs 115 crore, with independent service and slip roads, and that NHAI then expected it to open by June 2020. Reports differ on some details: OdishaBytes described it as four-lane while Sambad English, quoting NHAI's chief general manager for Odisha in February 2021, called it a six-lane structure 2.230 km long with 68 pillars and 66 spans, and gave June 2019 as the start of construction, while Constro Facilitator gave 1 March 2019. Sambad English said the original September 2020 deadline slipped by about ten months because of the COVID-19 pandemic. OdishaTV wrote in January 2021 that the flyover would link the Baramunda bus terminus to NH-5.\n\nConstro Facilitator reported on 6 May 2021 that the flyover had opened to traffic. In August 2025 the flyover was closed for repairs to its grade-separator structure from 21 August to 1 September, with traffic toward Khurda diverted onto the service road in front of Hotel Kharavela, which caused long jams."
+    },
+    {
+      "heading": "Police station",
+      "body": "The Khandagiri police station of the Bhubaneswar-Cuttack Police Commissionerate gives its address as Khandagiri Square, NH-5, Bhubaneswar. According to the Commissionerate, it was established in 1983 and covers an area of about 70 square kilometers with a population of about 275,000, with outposts at Baramunda, Udayagiri and Kalinga Vihar."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Type",
+      "value": "Road junction and neighborhood"
+    },
+    {
+      "label": "Highway",
+      "value": "NH-16 (earlier reported as NH-5)"
+    },
+    {
+      "label": "Flyover",
+      "value": "About 2 km, Rs 115 crore estimate (NHAI)"
+    },
+    {
+      "label": "Flyover opened",
+      "value": "Reported open by 6 May 2021"
+    },
+    {
+      "label": "Police station",
+      "value": "Khandagiri PS, established 1983"
+    },
+    {
+      "label": "Nearby heritage site",
+      "value": "Khandagiri and Udayagiri hills"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Need to construct a flyover between Khandagiri Square-Kolathia Chhak in Bhubaneswar, Odisha",
+      "url": "https://eparlib.nic.in/bitstream/123456789/746685/1/2091.pdf",
+      "publisher": "Parliament Digital Library"
+    },
+    {
+      "title": "Bhubaneswar: Flyover to come up at Khandagiri Square (17 March 2017)",
+      "url": "https://odishatv.in/odisha-news/body-slider/bhubaneswar-flyover-to-come-up-at-khandagiri-square-200812",
+      "publisher": "OdishaTV"
+    },
+    {
+      "title": "Khandagiri Flyover Work Begins, Jatni Yet To Break Jinx (2 June 2019)",
+      "url": "https://odishabytes.com/khandagiri-flyover-work-begins-jatni-yet-to-break-jinx/",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "Odisha: Khandagiri Flyover In Bhubaneswar To Be Functional By June (19 January 2021)",
+      "url": "https://odishatv.in/odisha-news/odisha-khandagiri-flyover-in-bhubaneswar-to-be-functional-by-june-510652",
+      "publisher": "OdishaTV"
+    },
+    {
+      "title": "Khandagiri flyover in Bhubaneswar to be ready by July this year (24 February 2021)",
+      "url": "https://sambadenglish.com/khandagiri-flyover-in-bhubaneswar-to-be-ready-by-july-this-year",
+      "publisher": "Sambad English"
+    },
+    {
+      "title": "Khandagiri Flyover In Bhubaneswar Now Open For Commuters (6 May 2021)",
+      "url": "https://constrofacilitator.com/khandagiri-flyover-in-bhubaneswar-now-open-for-commuters/",
+      "publisher": "Constro Facilitator"
+    },
+    {
+      "title": "Traffic Jam Due To Diversion For Khandagiri Flyover Maintenance Work In Bhubaneswar (22 August 2025)",
+      "url": "https://odishabytes.com/traffic-jam-due-to-diversion-at-khandagiri-for-flyover-maintenance-work-in-bhubaneswar/",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "Khandagiri Police Station",
+      "url": "https://bhubaneswarcuttackpolice.gov.in/policestations/khandagiri",
+      "publisher": "Bhubaneswar-Cuttack Police Commissionerate"
+    }
+  ],
+  "updated": "2026-12-14"
+}

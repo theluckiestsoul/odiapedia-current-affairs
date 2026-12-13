@@ -1,0 +1,91 @@
+{
+  "district": "khordha",
+  "slug": "irc-village",
+  "name": "IRC Village",
+  "kind": "Locality",
+  "town": "bhubaneswar",
+  "summary": "IRC Village is a residential locality in the Nayapalli area of Bhubaneswar. It takes its name from the Indian Roads Congress, whose 1982 annual session in the city needed lodging for visiting delegates on land that later grew into a planned neighborhood.",
+  "sections": [
+    {
+      "heading": "Origin of the name",
+      "body": "According to the Indian Roads Congress (IRC) list of its annual sessions, the 43rd session was held in Bhubaneswar in December 1982. Local news accounts published when the city hosted the 84th session in November 2025 say that in 1982 Bhubaneswar lacked enough hotels and guest houses for the delegates, so they were put up on land in Nayapalli mouza, and the place has been called IRC Village ever since.\n\nThe accounts disagree on the details. Sambad English says the area was then dense forest, and that nearly 250 newly built government quarters between Nayapalli and Jayadev Vihar housed about a thousand engineers and officials for roughly a week. OdishaBytes and Kalinga TV describe an open field where temporary cottages were put up on the model of the Asiad Village built for the Asian Games. An earlier OdishaBytes feature (2019) speaks of tents set up in an open field in the 1980s."
+    },
+    {
+      "heading": "Growth into a residential area",
+      "body": "The 2025 news features say the settlement, meant to be short-term, became a permanent residential area with planned streets, parks and community spaces. Kalinga TV calls it one of the city's upscale neighborhoods, and Sambad English says it became a residential and commercial hub with schools and health centers. Older pieces on Bhubaneswar place names describe it as a formerly open field near CRP Square.\n\nIn March 2018, residents represented by the N-5 Development Council asked the state government to stop an e-auction of land for a new hotel in the area. OdishaBytes reported their complaint that roads near the National Highway were already congested by existing star hotels, wedding halls (kalyan mandaps), shopping malls and the Indradhanu Market, several of which the Bhubaneswar Development Authority (BDA) had allowed without their own parking. The report said the plots lie within a residential area of more than 600 plots."
+    },
+    {
+      "heading": "Raptani Bhawan",
+      "body": "The BDA lists a completed commercial complex at IRC Village, Nayapalli, known as Raptani Bhawan. It has a basement, ground floor and two upper floors, with 1,275 square meters of basement parking. According to the BDA project page, the Directorate of Export Promotion and Marketing (EPM) of Odisha operates from the first floor, space was allotted to the Federation of Indian Export Organisations (FIEO), the Marine Products Export Development Authority (MPEDA) and the office of the Directorate General of Foreign Trade (DGFT), and the second floor was proposed for lease."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Type",
+      "value": "Residential locality, Nayapalli area"
+    },
+    {
+      "label": "Named after",
+      "value": "Indian Roads Congress (IRC)"
+    },
+    {
+      "label": "IRC session",
+      "value": "43rd annual session, Bhubaneswar, December 1982"
+    },
+    {
+      "label": "Mouza (news reports)",
+      "value": "Nayapalli"
+    },
+    {
+      "label": "Residential plots (2018 report)",
+      "value": "More than 600"
+    },
+    {
+      "label": "Landmark",
+      "value": "Raptani Bhawan commercial complex (BDA)"
+    }
+  ],
+  "sources": [
+    {
+      "title": "List of Annual Sessions Organised by the Indian Roads Congress",
+      "url": "https://www.irc.nic.in/WriteReadData/LINKS/List%20of%20Annual%20Sessionsd48edf75-516d-4906-84fe-45cdf22a518b.pdf",
+      "publisher": "Indian Roads Congress"
+    },
+    {
+      "title": "The interesting story behind naming of IRC Village in Bhubaneswar and its connection with Indian Roads Congress (5 November 2025)",
+      "url": "https://sambadenglish.com/latest-news/the-interesting-story-behind-naming-of-irc-village-in-bhubaneswar-and-its-connection-with-indian-roads-congress-10624487",
+      "publisher": "Sambad English"
+    },
+    {
+      "title": "IRC Village, Know About This Timeless Landmark As Odisha Hosts Indian Roads Congress From Tomorrow (5 November 2025)",
+      "url": "https://odishabytes.com/irc-village-know-about-this-timeless-landmark-as-odisha-hosts-indian-roads-congress-from-tomorrow/amp/",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "IRC Village Bhubaneswar: When a Conference turned an open field into a premier locality (8 November 2025)",
+      "url": "https://kalingatv.com/features/irc-village-bhubaneswar-when-a-conference-turned-an-open-field-into-a-premier-locality",
+      "publisher": "Kalinga TV"
+    },
+    {
+      "title": "Story Behind Bhubaneswar's Localities: Heard Of Master Canteen's Samosa? (13 April 2019)",
+      "url": "https://odishabytes.com/the-curious-names-of-bhubaneswar-localities/amp/",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "Bhubaneswar & Its Name Game (18 November 2015)",
+      "url": "https://sambadenglish.com/bhubaneswar-its-name-game",
+      "publisher": "Sambad English"
+    },
+    {
+      "title": "Locals Oppose Development Of Hotel At IRC Village (22 March 2018)",
+      "url": "https://odishabytes.com/locals-oppose-development-hotel-irc-village/amp",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "Commercial complex at Nayapalli (Raptani Bhawan)",
+      "url": "https://bda.gov.in/project-details/13",
+      "publisher": "Bhubaneswar Development Authority"
+    }
+  ],
+  "updated": "2026-12-14"
+}

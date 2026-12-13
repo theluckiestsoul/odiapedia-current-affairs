@@ -905,190 +905,215 @@
   "district": "khordha",
   "slug": "nayapalli",
   "name": "Nayapalli",
-  "status": "candidate",
+  "status": "published",
   "kind": "Locality",
   "town": "bhubaneswar",
-  "source": "team"
+  "source": "team",
+  "rev": "2026-12-14"
  },
  {
   "district": "khordha",
   "slug": "baramunda",
   "name": "Baramunda",
-  "status": "candidate",
+  "status": "published",
   "kind": "Locality",
   "town": "bhubaneswar",
-  "source": "team"
+  "source": "team",
+  "rev": "2026-12-14"
  },
  {
   "district": "khordha",
   "slug": "rasulgarh",
   "name": "Rasulgarh",
-  "status": "candidate",
+  "status": "published",
   "kind": "Locality",
   "town": "bhubaneswar",
-  "source": "team"
+  "source": "team",
+  "rev": "2026-12-14"
  },
  {
   "district": "khordha",
   "slug": "old-town-bhubaneswar",
   "name": "Old Town Bhubaneswar",
-  "status": "candidate",
+  "status": "rejected",
   "kind": "Locality",
   "town": "bhubaneswar",
-  "source": "team"
+  "source": "team",
+  "note": "Covered by /travel/bhubaneswar (section \"Old Town temples (Ekamra Kshetra)\") and /history/lingaraj-temple",
+  "rev": "2026-12-14"
  },
  {
   "district": "khordha",
   "slug": "unit-1-market",
   "name": "Unit 1 Market",
-  "status": "candidate",
+  "status": "published",
   "kind": "Locality",
   "town": "bhubaneswar",
-  "source": "team"
+  "source": "team",
+  "rev": "2026-12-14"
  },
  {
   "district": "khordha",
   "slug": "master-canteen-square",
   "name": "Master Canteen Square",
-  "status": "candidate",
+  "status": "published",
   "kind": "Locality",
   "town": "bhubaneswar",
-  "source": "team"
+  "source": "team",
+  "rev": "2026-12-14"
  },
  {
   "district": "khordha",
   "slug": "jaydev-vihar",
   "name": "Jaydev Vihar",
-  "status": "candidate",
+  "status": "published",
   "kind": "Locality",
   "town": "bhubaneswar",
-  "source": "team"
+  "source": "team",
+  "rev": "2026-12-14"
  },
  {
   "district": "khordha",
   "slug": "kalinga-nagar",
   "name": "Kalinga Nagar",
-  "status": "candidate",
+  "status": "published",
   "kind": "Locality",
   "town": "bhubaneswar",
-  "source": "team"
+  "source": "team",
+  "rev": "2026-12-14",
+  "nameOd": "କଳିଙ୍ଗ ନଗର"
  },
  {
   "district": "khordha",
   "slug": "khandagiri-square",
   "name": "Khandagiri Square",
-  "status": "candidate",
+  "status": "published",
   "kind": "Locality",
   "town": "bhubaneswar",
-  "source": "team"
+  "source": "team",
+  "rev": "2026-12-14"
  },
  {
   "district": "khordha",
   "slug": "acharya-vihar",
   "name": "Acharya Vihar",
-  "status": "candidate",
+  "status": "published",
   "kind": "Locality",
   "town": "bhubaneswar",
-  "source": "team"
+  "source": "team",
+  "rev": "2026-12-14"
  },
  {
   "district": "khordha",
   "slug": "vani-vihar",
   "name": "Vani Vihar",
-  "status": "candidate",
+  "status": "published",
   "kind": "Locality",
   "town": "bhubaneswar",
-  "source": "team"
+  "source": "team",
+  "rev": "2026-12-14"
  },
  {
   "district": "khordha",
   "slug": "irc-village",
   "name": "IRC Village",
-  "status": "candidate",
+  "status": "published",
   "kind": "Locality",
   "town": "bhubaneswar",
-  "source": "team"
+  "source": "team",
+  "rev": "2026-12-14"
  },
  {
   "district": "khordha",
   "slug": "pandav-nagar",
   "name": "Pandav Nagar",
-  "status": "candidate",
+  "status": "thin",
   "kind": "Locality",
   "town": "bhubaneswar",
-  "source": "team"
+  "source": "team",
+  "note": "Only the naming after the Pandava (Panchu Pandav) caves is documented (Sambad English 2015, OdishaBytes 2019), and OdishaTV 2024 places the cave in Badagada Brit Colony instead; no official or news material on the colony's planning, civic history or landmarks.",
+  "rev": "2026-12-14"
  },
  {
   "district": "khordha",
   "slug": "satya-nagar",
   "name": "Satya Nagar",
-  "status": "candidate",
+  "status": "published",
   "kind": "Locality",
   "town": "bhubaneswar",
-  "source": "team"
+  "source": "team",
+  "rev": "2026-12-14"
  },
  {
   "district": "khordha",
   "slug": "kharavela-nagar",
   "name": "Kharavela Nagar",
-  "status": "candidate",
+  "status": "thin",
   "kind": "Locality",
   "town": "bhubaneswar",
-  "source": "team"
+  "source": "team",
+  "note": "Only the Kharvelnagar police station page (set up 1 Jan 1981, Unit-III) and passing mentions found; nothing on the locality's origin, planning, markets or civic history beyond property portals.",
+  "rev": "2026-12-14"
  },
  {
   "district": "khordha",
   "slug": "bapuji-nagar",
   "name": "Bapuji Nagar",
-  "status": "candidate",
+  "status": "published",
   "kind": "Locality",
   "town": "bhubaneswar",
-  "source": "team"
+  "source": "team",
+  "rev": "2026-12-14"
  },
  {
   "district": "khordha",
   "slug": "ashok-nagar",
   "name": "Ashok Nagar",
-  "status": "candidate",
+  "status": "published",
   "kind": "Locality",
   "town": "bhubaneswar",
-  "source": "team"
+  "source": "team",
+  "rev": "2026-12-14"
  },
  {
   "district": "khordha",
   "slug": "forest-park",
   "name": "Forest Park",
-  "status": "candidate",
+  "status": "published",
   "kind": "Locality",
   "town": "bhubaneswar",
-  "source": "team"
+  "source": "team",
+  "rev": "2026-12-14"
  },
  {
   "district": "khordha",
   "slug": "laxmisagar",
   "name": "Laxmisagar",
-  "status": "candidate",
+  "status": "published",
   "kind": "Locality",
   "town": "bhubaneswar",
-  "source": "team"
+  "source": "team",
+  "rev": "2026-12-14"
  },
  {
   "district": "khordha",
   "slug": "palasuni",
   "name": "Palasuni",
-  "status": "candidate",
+  "status": "published",
   "kind": "Locality",
   "town": "bhubaneswar",
-  "source": "team"
+  "source": "team",
+  "rev": "2026-12-14"
  },
  {
   "district": "khordha",
   "slug": "mancheswar",
   "name": "Mancheswar",
-  "status": "candidate",
+  "status": "published",
   "kind": "Locality",
   "town": "bhubaneswar",
-  "source": "team"
+  "source": "team",
+  "rev": "2026-12-14"
  },
  {
   "district": "khordha",

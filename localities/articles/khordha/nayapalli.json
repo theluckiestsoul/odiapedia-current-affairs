@@ -1,0 +1,85 @@
+{
+  "district": "khordha",
+  "slug": "nayapalli",
+  "name": "Nayapalli",
+  "kind": "Locality",
+  "town": "bhubaneswar",
+  "summary": "Nayapalli is a locality of Bhubaneswar along National Highway 5. It has had its own police station since 1996 and contains the ISKCON Krishna Balaram temple, the registered office of National Aluminium Company (NALCO) and IRC Village, which grew out of quarters in Nayapalli mouza used to house delegates of the 1982 Indian Roads Congress session.",
+  "sections": [
+    {
+      "heading": "Police station and offices",
+      "body": "According to the Bhubaneswar-Cuttack Police Commissionerate, Nayapalli police station began functioning on 5 November 1996, following a Home Department letter of 22 March 1996. It is part of Sub Division V, has one outpost (Nayapalli TOP) and covers about 25 sq km with a population of about 75,000. The station stands near the ISKCON temple on NH-5, and the landmarks the police list for its area include the CRPF Group Centre, the NALCO corporate office and Kalinga Stadium.\n\nNational Aluminium Company (NALCO) gives its registered office as NALCO Bhawan, Plot No. P/1, Nayapalli, Bhubaneswar 751061."
+    },
+    {
+      "heading": "IRC Village",
+      "body": "IRC Village, now a residential area in its own right, began on land of Nayapalli mouza. When Bhubaneswar hosted the Indian Roads Congress in 1982, the city did not have enough hotels for the visiting engineers and officials, and the government housed them on the site. Accounts of what stood there differ. Sambad English (November 2025) says the area was dense forest with a few newly built government quarters between Nayapalli and Jayadev Vihar, and that about 250 of these quarters were occupied for roughly a week by delegates to the 43rd session. OdishaBytes describes temporary structures on an open field under Nayapalli mouza, modelled on the Asiad Village, and Kalinga TV speaks of small cottages built on a plot earmarked in the Nayapalli area. All three agree that the settlement stayed after the conference and took its name from it."
+    },
+    {
+      "heading": "ISKCON temple",
+      "body": "The Krishna Balaram temple of the International Society for Krishna Consciousness (ISKCON) gives its address as NH-5, IRC Village, Nayapalli. According to ISKCON's centre directory, the movement's founder, A.C. Bhaktivedanta Swami Prabhupada, asked Gour Govinda Swami in 1975 to build a temple in Bhubaneswar. After about seventeen years of preparation and construction, the temple was inaugurated in 1991 on the appearance day of Nityananda Prabhu. The directory describes it as the 108th and last temple project of Prabhupada."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Type",
+      "value": "Locality of Bhubaneswar"
+    },
+    {
+      "label": "Police station",
+      "value": "Nayapalli, functioning since 5 November 1996"
+    },
+    {
+      "label": "Police station area",
+      "value": "About 25 sq km, population about 75,000"
+    },
+    {
+      "label": "Main road",
+      "value": "NH-5"
+    },
+    {
+      "label": "Temple",
+      "value": "ISKCON Krishna Balaram temple, inaugurated 1991"
+    },
+    {
+      "label": "Offices",
+      "value": "NALCO Bhawan (registered office of NALCO)"
+    },
+    {
+      "label": "Neighbourhood",
+      "value": "IRC Village (origin: 1982 Indian Roads Congress)"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Nayapalli Police Station",
+      "url": "https://bhubaneswarcuttackpolice.gov.in/?p=236",
+      "publisher": "Bhubaneswar-Cuttack Police Commissionerate"
+    },
+    {
+      "title": "The particulars of its organization, functions and duties",
+      "url": "https://nalcoindia.com/?p=705",
+      "publisher": "National Aluminium Company Ltd"
+    },
+    {
+      "title": "The interesting story behind naming of IRC Village in Bhubaneswar and its connection with Indian Roads Congress (5 November 2025)",
+      "url": "https://sambadenglish.com/latest-news/the-interesting-story-behind-naming-of-irc-village-in-bhubaneswar-and-its-connection-with-indian-roads-congress-10624487/amp",
+      "publisher": "Sambad English"
+    },
+    {
+      "title": "IRC Village, Know About This Timeless Landmark As Odisha Hosts Indian Roads Congress From Tomorrow (5 November 2025)",
+      "url": "https://odishabytes.com/irc-village-know-about-this-timeless-landmark-as-odisha-hosts-indian-roads-congress-from-tomorrow/amp/",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "IRC Village Bhubaneswar: When a Conference turned an open field into a premier locality (8 November 2025)",
+      "url": "https://kalingatv.com/features/irc-village-bhubaneswar-when-a-conference-turned-an-open-field-into-a-premier-locality",
+      "publisher": "Kalinga TV"
+    },
+    {
+      "title": "ISKCON Bhubaneswar (Krishna Balaram Temple)",
+      "url": "https://centres.iskcon.org/centre/iskcon-bhubaneswar-krishna-balaram-temple/",
+      "publisher": "ISKCON Centres"
+    }
+  ],
+  "updated": "2026-12-14"
+}
