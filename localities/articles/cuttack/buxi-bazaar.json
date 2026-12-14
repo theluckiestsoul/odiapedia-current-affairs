@@ -1,0 +1,81 @@
+{
+  "district": "cuttack",
+  "slug": "buxi-bazaar",
+  "name": "Buxi Bazaar",
+  "kind": "Locality",
+  "town": "cuttack",
+  "summary": "Buxi Bazaar, also written Buxi Bazar, is a market locality in Cuttack. It has an old Durga Puja said to have been started in 1888 by Janakinath Bose, father of Subhas Chandra Bose, the Amaresvara temple and a Muslim shrine in the General Post Office compound, and since 2024 a statue of Buxi Jagabandhu.",
+  "sections": [
+    {
+      "heading": "Market and crafts",
+      "body": "A shopping guide on India's official tourism portal, Incredible India, describes Buxi Bazaar as an area of varied shops selling clothing, household goods and electronics, along with street food stalls.\n\nThe locality is also one of the places where Cuttack's zari and medha craftsmen work. A 2023 Ommcom News report on the Muslim artisans who make the decorative zari backdrops (medha) for the city's Durga Puja pandals said they are spread across several parts of the city, naming Banka Bazar, Firingi Bazar, Buxi Bazar and Bhandari Sahi among them."
+    },
+    {
+      "heading": "Durga Puja",
+      "body": "In a 2023 article on the history of Durga Puja in Cuttack, OdishaTV described the Binapani Club mandap of the Buxi Bazar Durga Puja Samiti as one of the city's old puja mandaps and said the puja there was started in 1888 by Janakinath Bose, the father of Netaji Subhas Chandra Bose.\n\nAn article in the Odisha Review of October 2012 lists Buxi Bazaar among the Cuttack pujas known for the chaandi tarakasi medha, a backdrop of pure silver filigree, alongside Choudhuri Bazaar, Alisha Bazaar, Kazi Bazaar, Daragha Bazaar, Balu Bazaar, Sankarpur and Shikharpur. The same article notes that the first recorded sarvajanin Durga Puja in the state is said to have been held in 1832 in Kazi Bazaar, Cuttack."
+    },
+    {
+      "heading": "Monuments and the Buxi Jagabandhu statue",
+      "body": "A paper on the historical importance of Cuttack town in the Orissa Historical Research Journal lists the Amaresvara temple at Buxi Bazar among the city's Hindu temples, and the shrine of Malanga Shah in the compound of the General Post Office at Buxi Bazar among its Muslim monuments.\n\nOn 31 August 2024, observed as Local Self Government Day, a statue of Buxi Jagabandhu was unveiled at Buxi Bazar. OdishaBytes reported that the local traders' association had long demanded the statue, but that the ceremony was marred by a clash between BJD and BJP workers who shouted slogans as Rajya Sabha member Debashish Samantaray, Union Minister Dharmendra Pradhan and MP Bhartruhari Mahtab arrived. BJD leaders said their government and the Cuttack Municipal Corporation had installed the statue."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Type",
+      "value": "Market locality of Cuttack"
+    },
+    {
+      "label": "Other spelling",
+      "value": "Buxi Bazar"
+    },
+    {
+      "label": "Old puja",
+      "value": "Buxi Bazar Durga Puja Samiti (Binapani Club), started 1888 (OdishaTV)"
+    },
+    {
+      "label": "Temple",
+      "value": "Amaresvara temple"
+    },
+    {
+      "label": "Muslim shrine",
+      "value": "Malanga Shah, in the General Post Office compound"
+    },
+    {
+      "label": "Statue",
+      "value": "Buxi Jagabandhu, unveiled 31 August 2024"
+    }
+  ],
+  "sources": [
+    {
+      "title": "A peep into how Durga Puja started in Millennium City of Cuttack almost 500 years ago (15 October 2023)",
+      "url": "https://odishatv.in/news/odisha/a-peep-into-how-durga-puja-started-in-millennium-city-of-cuttack-almost-500-years-ago-217577",
+      "publisher": "OdishaTV"
+    },
+    {
+      "title": "Antiquity of Durga Puja in Odisha (Odisha Review, October 2012)",
+      "url": "https://magazines.odisha.gov.in/Orissareview/2012/oct/engpdf/21-22.pdf",
+      "publisher": "Information and Public Relations Department, Government of Odisha"
+    },
+    {
+      "title": "Historical Importance of Cuttack Town (OHRJ, Vol. XLVII, No. 2)",
+      "url": "https://magazines.odisha.gov.in/Journal/Journal2/pdf/ohrj-018.pdf",
+      "publisher": "Orissa Historical Research Journal, Government of Odisha"
+    },
+    {
+      "title": "Cuttack's Muslim Artisans Behind Zari Medha Of Durga Puja Pandals (19 October 2023)",
+      "url": "https://ommcomnews.com/odisha-news/cuttacks-muslim-artisans-behind-zari-medha-of-durga-puja-pandals",
+      "publisher": "Ommcom News"
+    },
+    {
+      "title": "BJP-BJD Workers Clash While Unveiling Buxi Jagabandhu's Statue In Odisha's Cuttack (31 August 2024)",
+      "url": "https://odishabytes.com/bjp-bjd-workers-clash-while-unveiling-buxi-jagabandhus-statue-in-odishas-cuttack/amp",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "Discover Unique Shopping in Cuttack",
+      "url": "https://www.incredibleindia.gov.in/en/odisha/cuttack/exploring-cuttacks-paradise-of-culture-and-crafts",
+      "publisher": "Incredible India, Ministry of Tourism"
+    }
+  ],
+  "updated": "2026-12-14"
+}

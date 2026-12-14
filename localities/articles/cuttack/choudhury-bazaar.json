@@ -1,0 +1,111 @@
+{
+  "district": "cuttack",
+  "slug": "choudhury-bazaar",
+  "name": "Choudhury Bazaar",
+  "kind": "Locality",
+  "town": "cuttack",
+  "summary": "Choudhury Bazaar (also written Choudhury Bazar, Chaudhury Bazar or Chowdhury Bazaar) is a busy market area in Cuttack city. It has one of the city's oldest Durga Puja mandaps, credited with starting the silver filigree medha and gold ornament traditions, and a Digambara Jaina temple built in the Kalinga style.",
+  "sections": [
+    {
+      "heading": "Durga Puja",
+      "body": "In a 2023 article on the history of Cuttack's Durga Puja, OdishaTV named the Choudhury Bazar Puja Mandap as one of the city's old mandaps, saying Hara Parbati idols were worshipped there in 1875 and Goddess Durga has been worshipped since 1902. The same article said the tradition of silver tableaux was first started by Choudhury Bazar, with Sheikh Bazar following. A 2014 PTI report called the Choudhury Bazar puja the trendsetter, saying it introduced the silver medha in 1951 and began the fashion for gold crowns and jewelry for the idols in 1995. An Odisha Review article on Durga Puja also links Choudhuri Bazaar with the silver filigree medha, which it says was for years the costliest pandal installation in the area. OdishaBytes has credited the filigree artist Biswanath Dey with creating the Choudhury Bazaar chandi medha.\n\nThe amount of gold reported has grown over the years. The 2014 PTI report quoted the committee president, Ganesh Chandra Sahoo, as saying more than 15 kg of gold had been used; Sambad English put the figure at about 25 kg in 2019; and in September 2025 OdishaTV reported that the idol at the Chaudhury Bazar Puja Mandap was decked in 30 kg of gold, with 2.5 quintals of silver, and quoted the committee secretary as saying the aim was to convert the medha to gold gradually."
+    },
+    {
+      "heading": "Jaina temple",
+      "body": "Choudhury Bazaar has a Jaina temple that writers on Odisha's Jaina heritage describe as the best preserved of Cuttack's modern Jaina shrines. An article in the Odisha Historical Research Journal names three such shrines in the town, at Chaudhury Bazar, Jauanlipati and Alamchand Bazar, and says the Chaudhury Bazar temple has a main shrine in the rekha style and a jagamohana in the pidha style.\n\nAshis Ranjan Sahoo's study Jainism in Odisha describes it as a Digambara temple with a pancharatha rekha vimana on a raised plinth and a square jagamohana with a seven-tiered pyramidal roof. It faces east, but its main entrance is through the north door of the jagamohana, and the door lintel shows a seated Parshvanatha instead of the usual planetary and Gaja-Lakshmi panels. R. P. Mohapatra's Jaina Monuments of Orissa attributes the temple to the Parawar families of Cuttack and records stone images of Rishabhanatha, Shantinatha, Padmaprabha, Ajitanatha, Mahavira and Parshvanatha in the niches and on the central pedestal. None of these sources gives a construction date."
+    },
+    {
+      "heading": "Market",
+      "body": "Choudhury Bazaar is a crowded commercial area. On 29 September 2023 a fire broke out on the ground floor of a garment shop in a four-storey market building there and spread to the upper floors. News reports said at least ten fire tenders and more than 50 firefighters took nearly three hours to control it, and that dress materials and saris stocked for Durga Puja were destroyed; no casualties were reported. During the Kali Puja immersion in November 2026, police barred vehicles coming from Balu Bazar from heading toward Chaudhury Bazar."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Type",
+      "value": "Market locality of Cuttack city"
+    },
+    {
+      "label": "Other spellings",
+      "value": "Choudhury Bazar, Chaudhury Bazar, Chowdhury Bazaar"
+    },
+    {
+      "label": "Durga Puja",
+      "value": "Hara Parbati from 1875, Durga from 1902 (OdishaTV)"
+    },
+    {
+      "label": "Silver medha",
+      "value": "Introduced 1951 (PTI, 2014)"
+    },
+    {
+      "label": "Gold ornaments",
+      "value": "Began 1995; about 30 kg of gold in 2025"
+    },
+    {
+      "label": "Jaina temple",
+      "value": "Digambara temple, rekha vimana with pidha jagamohana"
+    }
+  ],
+  "sources": [
+    {
+      "title": "A peep into how Durga Puja started in Millennium City of Cuttack almost 500 years ago (15 October 2023)",
+      "url": "https://odishatv.in/news/odisha/a-peep-into-how-durga-puja-started-in-millennium-city-of-cuttack-almost-500-years-ago-217577",
+      "publisher": "OdishaTV"
+    },
+    {
+      "title": "Durga Puja a glittering affair in Cuttack (2 October 2014)",
+      "url": "https://www.business-standard.com/article/pti-stories/durga-puja-a-glittering-affair-in-cuttack-114100200148_1.html",
+      "publisher": "Business Standard (PTI)"
+    },
+    {
+      "title": "Durga Puja a glittering affair in Cuttack (2 October 2014)",
+      "url": "https://odishatv.in/odisha-news/durga-puja-a-glittering-affair-in-cuttack-57175",
+      "publisher": "OdishaTV (PTI)"
+    },
+    {
+      "title": "Antiquity of Durga Puja in Odisha",
+      "url": "https://magazines.odisha.gov.in/Orissareview/2012/oct/engpdf/21-22.pdf",
+      "publisher": "Odisha Review, Government of Odisha"
+    },
+    {
+      "title": "Four More 'Chandi Medha' For Durga Puja In Odisha's Cuttack (10 October 2023)",
+      "url": "https://odishabytes.com/four-more-chandi-medha-for-durga-puja-in-odishas-cuttack/",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "Odisha city famous for Durga idols bedecked with gold, silver jewelries (6 October 2019)",
+      "url": "https://sambadenglish.com/odisha-city-famous-for-durga-idols-bedecked-with-gold-silver-jewelries",
+      "publisher": "Sambad English"
+    },
+    {
+      "title": "Golden Goddess, silver thrones: Odisha's Twin Cities shine bright this Durga Puja (30 September 2025)",
+      "url": "https://odishatv.in/odisha/golden-goddess-silver-thrones-odishas-twin-cities-shine-bright-this-durga-puja-10517444",
+      "publisher": "OdishaTV"
+    },
+    {
+      "title": "Historical Importance of Cuttack Town",
+      "url": "https://magazines.odisha.gov.in/Journal/Journal2/pdf/ohrj-018.pdf",
+      "publisher": "Odisha Historical Research Journal, Government of Odisha"
+    },
+    {
+      "title": "Structural Architecture (Jainism in Odisha, Ashis Ranjan Sahoo)",
+      "url": "https://www.wisdomlib.org/history/essay/jainism-in-odisha-orissa/d/doc1147743.html",
+      "publisher": "Wisdom Library"
+    },
+    {
+      "title": "Jaina Monuments Of Orissa (R. P. Mohapatra), page 106",
+      "url": "https://jainqq.org/pagetext/Jaina_Monuments_Of_Orissa/022826/106",
+      "publisher": "jainqq.org"
+    },
+    {
+      "title": "Major fire in Cuttack's Choudhury bazaar market destroys garments worth lakhs (29 September 2023)",
+      "url": "https://neherald.com/national/major-fire-in-cuttacks-choudhury-bazaar-market-destroys-garments-worth-lakhs",
+      "publisher": "Northeast Herald"
+    },
+    {
+      "title": "Traffic Curbs In Odisha's Kataka City For Goddess Kali Immersion (6 November 2026)",
+      "url": "https://odishabytes.com/traffic-curbs-in-odishas-kataka-city-for-goddess-kali-immersion/",
+      "publisher": "OdishaBytes"
+    }
+  ],
+  "updated": "2026-12-14"
+}

@@ -1,0 +1,72 @@
+{
+  "district": "khordha",
+  "slug": "kalpana-square",
+  "name": "Kalpana Square",
+  "kind": "Road junction and commercial area",
+  "town": "bhubaneswar",
+  "summary": "Kalpana Square, also called Kalpana Chhak, is a junction in Bhubaneswar named after the Kalpana Theatre, described as the first theatre of Bhubaneswar, which no longer exists. The Utkal Kanika Galleria mall stands at the square, which is linked to Rajmahal Square by a busy commercial road.",
+  "sections": [
+    {
+      "heading": "Name and the Kalpana Theatre",
+      "body": "The square is named after the Kalpana Theatre that stood nearby. A 2015 Sambad English article on the origins of Bhubaneswar's place names described it as the first theatre of Bhubaneswar and an important landmark of its time. An OdishaBytes feature on the city's locality names, published in April 2019, said the theatre no longer existed and that a mall-cum-multiplex was likely to come up soon on its premises."
+    },
+    {
+      "heading": "Mall",
+      "body": "The Utkal Kanika Galleria mall is located at Kalpana Square, between the Bhubaneswar Fire Station square and Kalpana Square. The newly built mall was sealed on 16 November 2019 on the order of an executive magistrate, after the traffic wing of the Commissionerate Police filed a complaint at Badagada police station. OdishaBytes reported that the police found it had opened without an occupancy certificate or a fire-safety certificate, and that it claimed parking for 270 vehicles while only about 200 could fit. The developer, Utkal Builders, said the Bhubaneswar Development Authority had regularized the building and approved its traffic plan, that it had parking in two basements, and that its fire inspection report had been pending with the Odisha Fire Service for two to three months."
+    },
+    {
+      "heading": "Traffic and parking",
+      "body": "The road between Rajmahal Square and Kalpana Square carries heavy traffic. In August 2022 the Bhubaneswar Municipal Corporation and the city police cleared roadside fruit stalls and push carts from the Rajmahal-Kalpana road, saying congestion caused by vendors was affecting vehicle movement. In October 2026 OdishaBytes reported a 1.53 crore rupee Bhubaneswar Development Authority project to convert the space under the Rajmahal flyover into organized parking, intended to ease parking shortages on the stretch between AG Square and Kalpana Square."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Type",
+      "value": "Road junction (chhak) and commercial area"
+    },
+    {
+      "label": "Named after",
+      "value": "Kalpana Theatre (no longer exists)"
+    },
+    {
+      "label": "Mall",
+      "value": "Utkal Kanika Galleria"
+    },
+    {
+      "label": "Police station (2019 report)",
+      "value": "Badagada"
+    },
+    {
+      "label": "Connected road",
+      "value": "Rajmahal-Kalpana road"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bhubaneswar & Its Name Game (18 November 2015)",
+      "url": "https://sambadenglish.com/bhubaneswar-its-name-game",
+      "publisher": "Sambad English"
+    },
+    {
+      "title": "Story Behind Bhubaneswar's Localities: Heard Of Master Canteen's Samosa? (13 April 2019)",
+      "url": "https://odishabytes.com/the-curious-names-of-bhubaneswar-localities/amp/",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "Utkal Kanika Galleria Mall In Bhubaneswar Sealed; Know Why (19 November 2019)",
+      "url": "https://odishabytes.com/utkal-kanika-galleria-mall-in-bhubaneswar-sealed-know-why/amp",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "BMC Launches Eviction Drive On Rajmahal-Kalapana Road In Bhubaneswar (11 August 2022)",
+      "url": "https://odishabytes.com/bmc-launches-eviction-drive-on-rajmahal-kalapana-road-in-bhubaneswar/amp",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "Facelift For Rajmahal Flyover In Bhubaneswar: Parking & Parks Underneath (4 October 2026)",
+      "url": "https://odishabytes.com/facelift-for-rajmahal-flyover-in-bhubaneswar-parking-parks-underneath/amp/",
+      "publisher": "OdishaBytes"
+    }
+  ],
+  "updated": "2026-12-14"
+}

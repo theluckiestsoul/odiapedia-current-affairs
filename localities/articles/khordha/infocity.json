@@ -1,0 +1,105 @@
+{
+  "district": "khordha",
+  "slug": "infocity",
+  "name": "Infocity",
+  "kind": "Locality",
+  "town": "bhubaneswar",
+  "summary": "Infocity is an information technology park and surrounding area in the Chandaka industrial zone on the northern side of Bhubaneswar, developed by the Odisha Industrial Infrastructure Development Corporation (IDCO). It hosts campuses of several large IT companies, includes the state's first notified IT special economic zone, and gives its name to a police station set up in 2009.",
+  "sections": [
+    {
+      "heading": "IT park and special economic zone",
+      "body": "Infocity was developed by IDCO at Chandaka. A 2006 article in Orissa Review on the corporation's work described Info City as a 250-acre complex built with an investment of 25 crore rupees, of which 180 acres were saleable and 160 acres had already been allotted, and noted a proposal, then under submission to the central government, to convert it into a special economic zone for IT and IT-enabled services. Later descriptions give different sizes: an Elets eGov report from January 2010 put Infocity at more than 200 acres, while the state Electronics and IT department describes it as the largest IT park in the eastern region, covering more than 300 acres, with a 150-acre IT SEZ and a 100-acre IT park that includes a nine-hole golf course. The state Industries department page on IDCO projects puts the Infocity SEZ at 145.91 acres and lists it as in operation.\n\nThe Elets report called Infocity the first notified IT SEZ in the state and said it had been operational since early 2009, when the TCS Development Centre was inaugurated. The same department page notes an Info Park located opposite Infocity in the Chandaka industrial estate."
+    },
+    {
+      "heading": "Companies",
+      "body": "The 2006 Orissa Review article named Infosys, TCS, Wipro, ESS & MITS, Trident Softech and Masseys Infotech as major occupants of Info City. Infosys has said that its Bhubaneswar development center began operations in December 1996, and in December 2005 it described the campus as covering 46 acres with more than 1,720 employees. The 2010 Elets report said Genpact, MindTree, Zensar Technologies and Perfectus Technology were setting up units in the SEZ and that a Wipro development center was ready to open, and the Industries department lists MindTree, TCS and Wipro as having set up units there. In November 2008 Business Standard reported that MindTree planned a 30-acre software development center at Infocity.\n\nA separate project, Infocity-II, was planned at Janla on the outskirts of the city. Business Standard reported in 2008 that it would cover more than 600 acres and in 2009 that it would cover 500 acres, with the state sanctioning 150 crore rupees for an approach road, power and water."
+    },
+    {
+      "heading": "Police station and roads",
+      "body": "Infocity police station, under the Bhubaneswar-Cuttack Police Commissionerate, is located near Magnetics Square in Chandrasekharpur. According to the commissionerate, it began functioning on 31 January 2009 under a Home Department notification of 17 September 2008, covers 28 sq km with a population of about 73,000 (2011 census), and has KIIT University, Infosys, Sikharchandi Hill and CIPET among the important places in its jurisdiction, with an outpost at KIIT.\n\nIn June 2026 Chief Minister Mohan Charan Majhi inaugurated a 60-meter-wide (200-foot) road linking Infocity via Hatiasuni to the side road from Salia Sahi Square; Ommcom News reported that, together with the left parallel road, it forms a 13-km alternate route through the city. The Infocity area was also listed by OdishaBytes as the venue for a Patha Utsav street festival scheduled for 1 February 2026."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Type",
+      "value": "IT park and surrounding area"
+    },
+    {
+      "label": "Developer",
+      "value": "IDCO"
+    },
+    {
+      "label": "Industrial zone",
+      "value": "Chandaka"
+    },
+    {
+      "label": "Size",
+      "value": "Reported as 250 acres (2006) to more than 300 acres (state IT department)"
+    },
+    {
+      "label": "SEZ area (Industries dept)",
+      "value": "145.91 acres"
+    },
+    {
+      "label": "Major occupants",
+      "value": "Infosys, TCS, Wipro, MindTree"
+    },
+    {
+      "label": "Police station",
+      "value": "Infocity PS, functioning since 31 January 2009"
+    }
+  ],
+  "sources": [
+    {
+      "title": "IDCO : Its Role and Objectives (Orissa Review, July 2006)",
+      "url": "https://magazines.odisha.gov.in/orissareview/july2006/engpdf/70-75.pdf",
+      "publisher": "Government of Odisha, Information and Public Relations Department"
+    },
+    {
+      "title": "World-Class ICT Infrastructure",
+      "url": "https://it.odisha.gov.in/or/node/58446",
+      "publisher": "Electronics and Information Technology Department, Government of Odisha"
+    },
+    {
+      "title": "Infrastructure Projects under Implementation",
+      "url": "https://industries.odisha.gov.in/en/about-us/associate-bodies/IDCO/infrastructure-projects-under-implementation",
+      "publisher": "Industries Department, Government of Odisha"
+    },
+    {
+      "title": "Orissa: The Emerging ICT Destination (1 January 2010)",
+      "url": "https://egov.eletsonline.com/2010/01/orissa-the-emerging-ict-destination/",
+      "publisher": "Elets eGov"
+    },
+    {
+      "title": "Plans to increase headcount to over 4,500, with an added investment of Rs. 100 crore (19 December 2005)",
+      "url": "https://www.infosys.com/newsroom/press-releases/2005/orissa-dc-anniversary.html",
+      "publisher": "Infosys"
+    },
+    {
+      "title": "Construction to start at Infocity-II by January (27 November 2008)",
+      "url": "https://www.business-standard.com/article/technology/construction-to-start-at-infocity-ii-by-january-108112701042_1.html",
+      "publisher": "Business Standard"
+    },
+    {
+      "title": "Orissa to expedite Infocity-II project (7 September 2009)",
+      "url": "https://www.business-standard.com/article/technology/orissa-to-expedite-infocity-ii-project-109090700005_1.html",
+      "publisher": "Business Standard"
+    },
+    {
+      "title": "Infocity Police Station",
+      "url": "https://bhubaneswarcuttackpolice.gov.in/?p=264",
+      "publisher": "Bhubaneswar-Cuttack Police Commissionerate"
+    },
+    {
+      "title": "CM Majhi Inaugurates Infocity-Ekamra Kanan Road, Launches Several Other Projects (12 June 2026)",
+      "url": "https://ommcomnews.com/?p=817121",
+      "publisher": "Ommcom News"
+    },
+    {
+      "title": "Bhubaneswar Set For Vibrant Mornings With Patha Utsav In 2026; Check Details (30 December 2025)",
+      "url": "https://odishabytes.com/bhubaneswar-set-for-vibrant-mornings-with-patha-utsav-in-2026-check-details/",
+      "publisher": "OdishaBytes"
+    }
+  ],
+  "updated": "2026-12-14"
+}
