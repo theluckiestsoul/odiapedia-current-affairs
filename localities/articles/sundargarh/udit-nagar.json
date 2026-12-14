@@ -1,0 +1,71 @@
+{
+  "district": "sundargarh",
+  "slug": "udit-nagar",
+  "name": "Udit Nagar",
+  "kind": "Locality",
+  "town": "rourkela",
+  "summary": "Udit Nagar, also written Uditnagar, is a locality in the civil part of Rourkela named after Raja Bira Udit Pratap Sekhar Deo, who donated land for public buildings when the steel plant was built. It is the headquarters of the Panposh subdivision, houses the municipal corporation's office, and is a busy commercial stretch.",
+  "sections": [
+    {
+      "heading": "Name and origin",
+      "body": "The Sundargarh district gazetteer records that Raja Bira Udit Pratap Sekhar Deo donated more than 100 acres of his private land in the Uditnagar area of Rourkela's civil township for schools, hospitals and government buildings, to support the building of the Rourkela Steel Plant in 1955-56. According to the gazetteer, the Uditnagar township within the Rourkela Civil Township was established in his memory."
+    },
+    {
+      "heading": "Administration",
+      "body": "The gazetteer notes that Panposh subdivision has its headquarters at Uditnagar. It also lists Udit Nagar among the police stations of the Rourkela Police District. The Rourkela Municipal Corporation gives its address as At/Po Uditnagar, Sundargarh district, PIN 769012, and its RTI manual mentions rent from the Uditnagar Library Hall among its budget items."
+    },
+    {
+      "heading": "Market and roads",
+      "body": "Udit Nagar is a commercial area. Down To Earth reported in May 2025 that homes and markets stand side by side along a five-kilometer stretch of road between Bisra Square and Udit Nagar, and that the road has no room for widening. No separate public material on the Uditnagar market itself was found.\n\nUnder the Rourkela Smart City plan, The Statesman reported in July 2019 that the final project report included a road from Ambedkar Chak at Uditnagar to Panposh, a smart road from Uditnagar to Birsa Chak, and a command control center with a conference hall, auditorium and tribal museum at Uditnagar, estimated at Rs 88.02 crore."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Other spelling",
+      "value": "Uditnagar"
+    },
+    {
+      "label": "Named after",
+      "value": "Raja Bira Udit Pratap Sekhar Deo (gazetteer)"
+    },
+    {
+      "label": "Subdivision headquarters",
+      "value": "Panposh subdivision"
+    },
+    {
+      "label": "PIN code (RMC office)",
+      "value": "769012"
+    },
+    {
+      "label": "Civic body",
+      "value": "Rourkela Municipal Corporation (office here)"
+    },
+    {
+      "label": "Police station",
+      "value": "Udit Nagar, Rourkela Police District"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Odisha District Gazetteers: Sundargarh",
+      "url": "https://sundargarh.odisha.gov.in/sites/default/files/2023-07/2018051651.pdf",
+      "publisher": "Gopabandhu Academy of Administration (Gazetteers Unit), Government of Odisha"
+    },
+    {
+      "title": "Introduction (RTI manual of Rourkela Municipal Corporation)",
+      "url": "https://rtiodisha.gov.in/Pages/printAllManual/office_id:867/lang:",
+      "publisher": "RTI Odisha portal, Government of Odisha"
+    },
+    {
+      "title": "How India moves: Rourkela's core is still mobile; but challenges are rising as it spreads out (26 May 2025)",
+      "url": "https://www.downtoearth.org.in/air/how-india-moves-rourkelas-core-is-still-mobile-but-challenges-are-rising-as-it-spreads-out",
+      "publisher": "Down To Earth"
+    },
+    {
+      "title": "Project report made final for Rourkela Smart City (1 July 2019)",
+      "url": "https://thestatesman.com/cities/bhubaneshwar/project-report-made-final-rourkela-smart-city-1502772478.html",
+      "publisher": "The Statesman"
+    }
+  ],
+  "updated": "2026-12-14"
+}

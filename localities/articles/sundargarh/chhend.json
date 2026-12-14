@@ -1,0 +1,81 @@
+{
+  "district": "sundargarh",
+  "slug": "chhend",
+  "name": "Chhend",
+  "kind": "Locality",
+  "town": "rourkela",
+  "summary": "Chhend, often called Chhend Colony or Chhend Housing Colony, is a residential neighborhood of Rourkela that falls under the Rourkela Municipal Corporation. Its growth has been tied to that of the Rourkela Steel Plant, and in recent years it has been the site of a large legacy waste dump that the corporation has been clearing.",
+  "sections": [
+    {
+      "heading": "Place in the city",
+      "body": "A May 2025 Down To Earth report on transport in Rourkela lists Chhend, together with Basanti Nagar and Koel Nagar, among the private residential neighborhoods that grew outside the planned sectors of the steel township, and says their growth was closely linked to the growth of the Rourkela Steel Plant (RSP). Unlike the sector areas, which are still managed by the RSP, such areas are run by the Rourkela Municipal Corporation.\n\nThe Odisha district gazetteer for Sundargarh includes an entry listed as \"Chhend, Sector-19\" in its table of police stations of the Rourkela Police District. Building plan records published in the corporation's RTI manual give plot addresses in Chhend and Chhend Colony."
+    },
+    {
+      "heading": "Municipal services",
+      "body": "The March 2016 issue of the Rourkela Municipal Corporation's newsletter e-Sandesh reported that door-to-door garbage collection had been introduced in the civil township and the Chhend housing colony area from 1 March 2016. The same issue described an official visit in which households of ward numbers 32 and 33 in Chhend were visited."
+    },
+    {
+      "heading": "Legacy dumping ground",
+      "body": "Chhend Colony has long been the site of a dumping ground of about 25 acres, lying between Rourkela Airport and the campus of the Biju Patnaik University of Technology. According to OdishaTV in May 2025, waste had been dumped there illegally for years, forming large mounds that harmed the local ecology and air quality. Bio-mining of the legacy waste began in 2022; by late 2023 about 2 lakh tonnes had been removed and roughly 40,000 to 50,000 tonnes remained. Citing The New Indian Express, the report said full clearance was targeted for July 2025 and that the reclaimed land was earmarked for residential and commercial redevelopment."
+    },
+    {
+      "heading": "Housing proposal nearby",
+      "body": "In December 2024 The New Indian Express reported that former Union minister Dilip Ray had proposed a large public housing project on 300 acres of vacant Rourkela Steel Plant land in Sector-9, opposite the Chhend Housing Colony, as a response to the city's housing shortage and lack of vacant government land. Under the proposal, the steel plant would hand the land back to the state government."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Type",
+      "value": "Residential locality of Rourkela"
+    },
+    {
+      "label": "Civic body",
+      "value": "Rourkela Municipal Corporation"
+    },
+    {
+      "label": "Wards mentioned (2016)",
+      "value": "32 and 33"
+    },
+    {
+      "label": "Legacy dump site",
+      "value": "About 25 acres, between airport and BPUT campus"
+    },
+    {
+      "label": "Bio-mining began",
+      "value": "2022"
+    }
+  ],
+  "sources": [
+    {
+      "title": "How India moves: Rourkela's core is still mobile; but challenges are rising as it spreads out (26 May 2025)",
+      "url": "https://www.downtoearth.org.in/air/how-india-moves-rourkelas-core-is-still-mobile-but-challenges-are-rising-as-it-spreads-out",
+      "publisher": "Down To Earth"
+    },
+    {
+      "title": "Odisha District Gazetteers: Sundargarh",
+      "url": "https://sundargarh.odisha.gov.in/sites/default/files/2023-07/2018051651.pdf",
+      "publisher": "Gopabandhu Academy of Administration (Gazetteers Unit), Government of Odisha"
+    },
+    {
+      "title": "Introduction (RTI manual of Rourkela Municipal Corporation)",
+      "url": "https://rtiodisha.gov.in/Pages/printAllManual/office_id:867/lang:",
+      "publisher": "RTI Odisha portal, Government of Odisha"
+    },
+    {
+      "title": "RMC Newsletter, e-Sandesh Vol. XII (March 2016)",
+      "url": "https://rmc.nic.in/eSandesh/2016/RMC%20Newsletter-Mar-2016-Vol-XII.pdf",
+      "publisher": "Rourkela Municipal Corporation"
+    },
+    {
+      "title": "Rourkela beautification: City admin to clear Chhend Colony dumping ground, reclaim land (19 May 2025)",
+      "url": "https://odishatv.in/news/odisha/rourkela-beautification-city-admin-to-clear-chhend-colony-dumping-ground-reclaim-land-263435",
+      "publisher": "OdishaTV"
+    },
+    {
+      "title": "Housing crisis: Ray moots mega project on 300 acre (23 December 2024)",
+      "url": "https://magzter.com/stories/newspaper/The-New-Indian-Express-Sambalpur/HOUSING-CRISIS-RAY-MOOTS-MEGA-PROJECT-ON-300-ACRE",
+      "publisher": "The New Indian Express (Sambalpur edition)"
+    }
+  ],
+  "updated": "2026-12-14"
+}

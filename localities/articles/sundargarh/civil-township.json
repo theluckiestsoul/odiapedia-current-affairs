@@ -1,0 +1,76 @@
+{
+  "district": "sundargarh",
+  "slug": "civil-township",
+  "name": "Civil Township",
+  "kind": "Locality",
+  "town": "rourkela",
+  "summary": "Civil Township is the name of the municipal, non-steel-plant part of Rourkela, which was governed as a separate notified area council from 1963 and became Rourkela Municipality in 1988. The name is also used for a locality within the city, where a 70-foot overhead water tank collapsed in 2018.",
+  "sections": [
+    {
+      "heading": "Civil and steel townships",
+      "body": "According to the Rourkela Municipal Corporation's RTI manual, Rourkela was declared a Notified Area Council with effect from 20 July 1955. In 1963 this council was split into two: Rourkela Civil Township and Rourkela Steel Township. The civil township council was declared a municipality and began functioning as such on 19 September 1988. In 2001 the steel township council was merged into Rourkela Municipality, and Rourkela was declared a municipal corporation by a notification dated 14 November 2014.\n\nThe Sundargarh district gazetteer still describes the corporation as made up of the \"erstwhile Civil Township\" with 41 wards and the Ispat (steel) Township with 23 wards. Down To Earth notes that the planned sectors of the steel township are still managed by the Rourkela Steel Plant, while the rest of the city is administered by the municipal corporation."
+    },
+    {
+      "heading": "Udit Nagar and the township",
+      "body": "The gazetteer records that Raja Bira Udit Pratap Sekhar Deo donated more than 100 acres of his private land in the Uditnagar area of the civil township for schools, hospitals and government buildings, to support the building of the Rourkela Steel Plant in 1955-56, and that the Uditnagar township within the Rourkela Civil Township was established in his memory. The municipal corporation's office is at Uditnagar."
+    },
+    {
+      "heading": "Locality and civic events",
+      "body": "The name Civil Township also appears as a locality in addresses, including building plan records of the corporation. Its March 2016 newsletter reported that door-to-door garbage collection had begun in the civil township and the Chhend housing colony area from 1 March 2016.\n\nOn 27 August 2018 OdishaBytes reported that a 70-foot overhead water tank with a capacity of 2 lakh gallons had collapsed in Civil Township that morning. Built by the Public Health Engineering Organisation about 40 years earlier (a resident put it at 1975), the tank had supplied water to about 50,000 people. Two people suffered minor injuries, parked vehicles were crushed, a nearby WESCO office was badly damaged and nearby shops were flooded. Residents alleged that the tank had been declared unsafe but was still in use, and some blamed construction work on a new tank nearby."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Notified Area Council",
+      "value": "From 20 July 1955 (undivided Rourkela)"
+    },
+    {
+      "label": "Split into civil and steel townships",
+      "value": "1963"
+    },
+    {
+      "label": "Became municipality",
+      "value": "19 September 1988"
+    },
+    {
+      "label": "Merged with steel township",
+      "value": "2001"
+    },
+    {
+      "label": "Municipal corporation",
+      "value": "Notification of 14 November 2014"
+    },
+    {
+      "label": "Wards (gazetteer)",
+      "value": "41 in the erstwhile Civil Township"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Introduction (RTI manual of Rourkela Municipal Corporation)",
+      "url": "https://rtiodisha.gov.in/Pages/printAllManual/office_id:867/lang:",
+      "publisher": "RTI Odisha portal, Government of Odisha"
+    },
+    {
+      "title": "Odisha District Gazetteers: Sundargarh",
+      "url": "https://sundargarh.odisha.gov.in/sites/default/files/2023-07/2018051651.pdf",
+      "publisher": "Gopabandhu Academy of Administration (Gazetteers Unit), Government of Odisha"
+    },
+    {
+      "title": "How India moves: Rourkela's core is still mobile; but challenges are rising as it spreads out (26 May 2025)",
+      "url": "https://www.downtoearth.org.in/air/how-india-moves-rourkelas-core-is-still-mobile-but-challenges-are-rising-as-it-spreads-out",
+      "publisher": "Down To Earth"
+    },
+    {
+      "title": "RMC Newsletter, e-Sandesh Vol. XII (March 2016)",
+      "url": "https://rmc.nic.in/eSandesh/2016/RMC%20Newsletter-Mar-2016-Vol-XII.pdf",
+      "publisher": "Rourkela Municipal Corporation"
+    },
+    {
+      "title": "Overhead Water Tank Collapses In Rourkela, No Casualty Reported (27 August 2018)",
+      "url": "https://odishabytes.com/overhead-water-tank-collapses-rourkela-no-casualty-reported/amp",
+      "publisher": "OdishaBytes"
+    }
+  ],
+  "updated": "2026-12-14"
+}

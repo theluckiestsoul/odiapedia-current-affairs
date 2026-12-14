@@ -1,0 +1,90 @@
+{
+  "district": "sundargarh",
+  "slug": "panposh",
+  "name": "Panposh",
+  "kind": "Locality",
+  "town": "rourkela",
+  "summary": "Panposh is an area of Rourkela on the Brahmani river that gives its name to one of the oldest sub-divisions of Odisha, a railway station on the South Eastern Railway, and a state-run hockey hostel that has trained Olympians since 1985. Its old Brahmani bridge was long the city's main traffic bottleneck.",
+  "sections": [
+    {
+      "heading": "Name and sub-division",
+      "body": "The Sundargarh district website states that the district was formed from the two princely states of Gangapur and Bonai, and refers to the Sundargarh and Panposh sub-divisions as the territory of the former Gangapur state. The Panposh name has since been carried by the sub-division that covers Rourkela and its surroundings.\n\nAccording to the RTI manual of the Office of the Sub-Collector and Sub-Divisional Magistrate, Panposh, the office has its address at Uditnagar, Rourkela-12, and has worked from its own building, dating from the Durbar administration, since 1951; the manual calls Panposh one of the oldest sub-divisions in the state. It lists 446 revenue villages, 72 gram panchayats, the four blocks of Lathikata, Kuarmunda, Bisra and Nuagaon, five tahasils (one of them the Panposh tahasil, headquartered at Kuarmunda), and the two urban bodies of Rourkela and Biramitrapur. The manual gives the area as 1,940.20 sq km in its text but as 1,80,738 hectares in a table, so its two figures do not agree."
+    },
+    {
+      "heading": "Hockey hostel",
+      "body": "Panposh is best known in sport for its state-run hockey academy, often called the Panposh Sports Hostel. A January 2023 report in The Tribune, filed from Rourkela during the Hockey World Cup, described it as a historic academy that had produced Olympians from Dilip Tirkey to Amit Rohidas since it opened in 1985. The report said Olympian Lazarus Barla was put in charge of the academy in 2019, that both of its pitches had been re-laid, and that the boys' centre was to shift to the Birsa Munda stadium after the World Cup. It also quoted a local resident who said that the centre had come up in 1985 and that people were still waiting for payment for the land taken for it.\n\nIn February 2024 Ommcom News reported that Kartik Pandian, then chairman of the state's 5T initiative, visited the hostel, toured its hockey facilities and kitchen, and ate breakfast with the players. The report noted that the hostel regularly sent players from Odisha to Indian teams."
+    },
+    {
+      "heading": "Railway station and Brahmani bridge",
+      "body": "OdishaTV reported in April 2025 that Panposh railway station, described as one of the oldest stations on the South Eastern Railway and an important entry point to Rourkela, had been included in the Amrit Bharat Station Scheme but that redevelopment had not yet begun. A member of the Zonal Railway Users' Consultative Committee had proposed developing it as an outer station for Rourkela, on the model of Adityapur station near Tatanagar, and a proposed Lathikata-Kalunga freight line was expected to free capacity so that some trains could start from Panposh. The same reports said the state government had proposed a Rs 60 crore suspension bridge linking Panposh with Vedvyas Dham, a religious and heritage site near the station, which was awaiting approval.\n\nA May 2025 Down To Earth report on Rourkela's transport said that for more than a decade the city's main traffic hotspot had been the old bridge over the Brahmani at Panposh, then the only link between Rourkela and Sambalpur, where jams held up even ambulances until another bridge was built."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Type",
+      "value": "Area of Rourkela; gives its name to Panposh sub-division"
+    },
+    {
+      "label": "Sub-division office",
+      "value": "Sub-Collector and SDM, Panposh (at Uditnagar, Rourkela-12)"
+    },
+    {
+      "label": "Sub-division office building",
+      "value": "In use since 1951 (RTI manual)"
+    },
+    {
+      "label": "Hockey academy opened",
+      "value": "1985 (The Tribune)"
+    },
+    {
+      "label": "Railway",
+      "value": "Panposh station, South Eastern Railway (Amrit Bharat Station Scheme)"
+    },
+    {
+      "label": "River",
+      "value": "Brahmani"
+    },
+    {
+      "label": "Proposed bridge",
+      "value": "Suspension bridge to Vedvyas Dham, Rs 60 crore (2025 proposal)"
+    }
+  ],
+  "sources": [
+    {
+      "title": "History | Sundargarh District",
+      "url": "https://sundargarh.odisha.gov.in/about-district/history",
+      "publisher": "Sundargarh District Administration"
+    },
+    {
+      "title": "RTI manual: Office of the Sub-Collector and S.D.M., Panposh",
+      "url": "https://rtiodisha.gov.in/Pages/printAllManual/office_id:1765/lang:",
+      "publisher": "RTI Odisha, Government of Odisha"
+    },
+    {
+      "title": "Panposh, school at heart of Odisha revolution (19 January 2023)",
+      "url": "https://www.tribuneindia.com/news/sports/panposh-school-at-heart-of-odisha-revolution-471753",
+      "publisher": "The Tribune"
+    },
+    {
+      "title": "Pandian Visits Upcoming Rourkela Gymnastics Academy & Panposh Sports Hostel (22 February 2024)",
+      "url": "https://ommcomnews.com/odisha-news/pandian-visits-upcoming-rourkela-gymnastics-academy-panposh-sports-hostel",
+      "publisher": "Ommcom News"
+    },
+    {
+      "title": "Odisha Panposh railway station redevelopment announced; to aid Rourkela amid several other key projects (1 April 2025)",
+      "url": "https://odishatv.in/news/odisha/odisha-panposh-railway-station-redevelopment-to-aid-rourkela-other-projects-259223",
+      "publisher": "OdishaTV"
+    },
+    {
+      "title": "4-lane roads, suspension bridge for Rourkela: Know Odisha Steel City's mega infra-makeover (5 April 2025)",
+      "url": "https://odishatv.in/news/odisha/4-lane-roads-suspension-bridge-for-rourkela-odisha-steel-city-mega-makeover-259599",
+      "publisher": "OdishaTV"
+    },
+    {
+      "title": "How India moves: Rourkela's core is still mobile; but challenges are rising as it spreads out (26 May 2025)",
+      "url": "https://www.downtoearth.org.in/amp/story/air/how-india-moves-rourkelas-core-is-still-mobile-but-challenges-are-rising-as-it-spreads-out",
+      "publisher": "Down To Earth"
+    }
+  ],
+  "updated": "2026-12-14"
+}
