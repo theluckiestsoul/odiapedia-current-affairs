@@ -1366,9 +1366,11 @@
   "district": "sundargarh",
   "slug": "sector-19-rourkela",
   "name": "Sector 19 Rourkela",
-  "status": "candidate",
+  "status": "thin",
   "kind": "Locality",
-  "source": "team"
+  "source": "team",
+  "note": "Thin: only passing mentions found (Ispat General Hospital and Ambagan market said to be in Sector 19, but only on Wikipedia; 'Chhend, Sector-19' police station in the gazetteer table; Sector-19 post office in address lists). No official or news material describing the sector itself.",
+  "rev": "2026-12-14"
  },
  {
   "district": "sundargarh",
@@ -1384,17 +1386,21 @@
   "district": "sundargarh",
   "slug": "koel-nagar",
   "name": "Koel Nagar",
-  "status": "candidate",
+  "status": "thin",
   "kind": "Locality",
-  "source": "team"
+  "source": "team",
+  "note": "Thin: real RMC residential colony (blocks A-D; wards 28-29 per Wikipedia only). Usable non-OrissaPOST material is limited to a Jan 2024 OdishaBytes report on Koelnagar sewage reaching the Koel river and address lists; the detailed STP/park/sewerage coverage is OrissaPOST only.",
+  "rev": "2026-12-14"
  },
  {
   "district": "sundargarh",
   "slug": "basanti-colony",
   "name": "Basanti Colony",
-  "status": "candidate",
+  "status": "thin",
   "kind": "Locality",
-  "source": "team"
+  "source": "team",
+  "note": "Thin: real colony (Basanti Colony S.O., PIN 769012, Uditnagar police limits), but public material is only two crime reports (OdishaBytes 2026, Sambad English 2022) and address lists; nothing on its history, layout, institutions or civic works.",
+  "rev": "2026-12-14"
  },
  {
   "district": "sundargarh",
