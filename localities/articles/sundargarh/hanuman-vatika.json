@@ -1,0 +1,85 @@
+{
+  "district": "sundargarh",
+  "slug": "hanuman-vatika",
+  "name": "Hanuman Vatika",
+  "kind": "Temple",
+  "town": "rourkela",
+  "summary": "Hanuman Vatika is a garden temple complex in Rourkela built around a Hanuman statue of about 74 to 75 feet, unveiled by Chief Minister Biju Patnaik on 23 February 1994. Spread over 12 to 13 acres, it holds about a dozen smaller shrines, halls for social functions and an annual foundation day, and in 2026 the Chief Minister reviewed its redevelopment.",
+  "sections": [
+    {
+      "heading": "The Hanuman statue",
+      "body": "The complex takes its name from its statue of Hanuman, which the Sundargarh district administration describes as one of the tallest statues of the deity. Sources give slightly different heights: the district site and the C.P.R. Environmental Education Centre's ecological heritage site give 75 feet, while a DNA report gives 74 feet 1 inch and calls it the tallest statue of a Hindu deity in Asia.\n\nAccording to DNA, the statue was made over about two years by Togu Laxman Swamy, an artist from Andhra Pradesh; the heritage site names its designer as Sri Lakshman Swami of Hyderabad. Biju Patnaik, then Chief Minister, unveiled it on 23 February 1994, and the report says he was lifted by crane to garland it. That date is still marked as the complex's foundation day."
+    },
+    {
+      "heading": "Shrines and facilities",
+      "body": "Around the statue stand a number of smaller shrines. The district site lists shrines of Bata Mangala, Vinayaka (Ganesha), Vaishno Devi, Sarala, the twelve lingas (Dwadasha Linga), Shiva, Santoshi Maa and Lakshmi, and DNA adds Jagannath, Balabhadra, Subhadra, Bimala and Rama. The heritage site describes a Jagannath shrine modeled on Puri, a Somnath shrine modeled on the Gujarat temple with Shiva shown as the twelve Jyotirlingas, a Ganesha temple at the entrance gate, and Radha Krishna and Krishna shrines added in 2004 and 1999.\n\nThe area is given as 12 acres by DNA and about 13 acres by the heritage site. DNA reported that entry was free and that the complex was run by the Jai Hanuman Trust on donations, sales of Hanuman pictures and rent from a shopping complex, with a Ramayana school, a yajna hall, halls for weddings and other functions, and its own catering service; the heritage site names the managing body as the Hanuman Vatika Trust."
+    },
+    {
+      "heading": "Festivals and redevelopment",
+      "body": "Besides the foundation day on 23 February, the district site and the heritage site list Shivaratri and Rathayatra among the annual observances. DNA reported that hundreds of people visit daily and more than 10,000 on auspicious days, including visitors from Jharkhand, Bihar and Chhattisgarh. Ahead of the Ram temple consecration at Ayodhya in January 2024, OdishaTV reported that the complex had been decorated and that a 12-foot idol of Rama was to be worshipped there, with a large earthen lamp meant to burn for a month on about 6,000 litres of ghee.\n\nIn August 2026 Chief Minister Mohan Charan Majhi reviewed a redevelopment of Hanuman Vatika being carried out by the Odisha Bridge and Construction Corporation. Ommcom News reported that he asked for an ongoing and a proposed Kalyan Mandap in the complex to be expedited, and directed the Works Department to prepare a detailed project report for wider passageways and lighting outside the temple."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Type",
+      "value": "Garden temple complex"
+    },
+    {
+      "label": "Statue height",
+      "value": "75 ft (district site) or 74 ft 1 in (DNA)"
+    },
+    {
+      "label": "Sculptor",
+      "value": "Togu Laxman Swamy of Andhra Pradesh"
+    },
+    {
+      "label": "Unveiled",
+      "value": "23 February 1994, by Chief Minister Biju Patnaik"
+    },
+    {
+      "label": "Area",
+      "value": "12 acres (DNA) or about 13 acres (CPREEC)"
+    },
+    {
+      "label": "Foundation day",
+      "value": "23 February"
+    },
+    {
+      "label": "Nearest railway station",
+      "value": "Rourkela, about 5 to 6 km (district site)"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hanuman Vatika",
+      "url": "https://sundargarh.odisha.gov.in/node/47566",
+      "publisher": "Sundargarh District Administration, Government of Odisha"
+    },
+    {
+      "title": "Tourist Places",
+      "url": "https://sundargarh.odisha.gov.in/tourism/tourist-places",
+      "publisher": "Sundargarh District Administration, Government of Odisha"
+    },
+    {
+      "title": "Hanuman Vatika",
+      "url": "https://ecoheritage.cpreec.org/hanuman-vatika/",
+      "publisher": "C.P.R. Environmental Education Centre"
+    },
+    {
+      "title": "Rourkela hosts tallest Hanuman statue in Asia",
+      "url": "https://www.dnaindia.com/india/report-rourkela-hosts-tallest-hanuman-statue-in-asia-1186049",
+      "publisher": "DNA"
+    },
+    {
+      "title": "From villages to towns, all immersed in devotion to Lord Ram, awaiting Pran Pratishtha (21 January 2024)",
+      "url": "https://odishatv.in/news/ayodhya-ram-mandir/from-villages-to-towns-all-immersed-in-devotion-to-lord-ram-awaiting-pran-pratishtha--225741",
+      "publisher": "OdishaTV"
+    },
+    {
+      "title": "CM Majhi Reviews SCB Redevelopment, Directs Speedy Completion Of Clinical Blocks And MLCP (19 August 2026)",
+      "url": "https://ommcomnews.com/odisha-news/cm-majhi-reviews-scb-redevelopment-directs-speedy-completion-of-clinical-blocks-and-mlcp/",
+      "publisher": "Ommcom News"
+    }
+  ],
+  "updated": "2026-12-14"
+}

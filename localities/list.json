@@ -1336,25 +1336,31 @@
   "district": "sundargarh",
   "slug": "chhend",
   "name": "Chhend",
-  "status": "candidate",
+  "status": "published",
   "kind": "Locality",
-  "source": "team"
+  "source": "team",
+  "rev": "2026-12-14",
+  "town": "rourkela"
  },
  {
   "district": "sundargarh",
   "slug": "civil-township",
   "name": "Civil Township",
-  "status": "candidate",
+  "status": "published",
   "kind": "Locality",
-  "source": "team"
+  "source": "team",
+  "rev": "2026-12-14",
+  "town": "rourkela"
  },
  {
   "district": "sundargarh",
   "slug": "udit-nagar",
   "name": "Udit Nagar",
-  "status": "candidate",
+  "status": "published",
   "kind": "Locality",
-  "source": "team"
+  "source": "team",
+  "rev": "2026-12-14",
+  "town": "rourkela"
  },
  {
   "district": "sundargarh",
@@ -1368,9 +1374,11 @@
   "district": "sundargarh",
   "slug": "panposh",
   "name": "Panposh",
-  "status": "candidate",
+  "status": "published",
   "kind": "Locality",
-  "source": "team"
+  "source": "team",
+  "rev": "2026-12-14",
+  "town": "rourkela"
  },
  {
   "district": "sundargarh",
@@ -1392,25 +1400,31 @@
   "district": "sundargarh",
   "slug": "uditnagar-market",
   "name": "Uditnagar Market",
-  "status": "candidate",
+  "status": "rejected",
   "kind": "Locality",
-  "source": "team"
+  "source": "team",
+  "note": "Duplicate of sundargarh/udit-nagar; no separate public material on the market, which that article covers",
+  "rev": "2026-12-14"
  },
  {
   "district": "sundargarh",
   "slug": "hanuman-vatika",
   "name": "Hanuman Vatika",
-  "status": "candidate",
-  "kind": "Locality",
-  "source": "team"
+  "status": "published",
+  "kind": "Temple",
+  "source": "team",
+  "rev": "2026-12-14",
+  "town": "rourkela"
  },
  {
   "district": "sundargarh",
   "slug": "vedvyas",
   "name": "Vedvyas",
-  "status": "candidate",
-  "kind": "Locality",
-  "source": "team"
+  "status": "published",
+  "kind": "Temple",
+  "source": "team",
+  "rev": "2026-12-14",
+  "town": "rourkela"
  },
  {
   "district": "ganjam",
