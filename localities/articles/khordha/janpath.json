@@ -1,0 +1,105 @@
+{
+  "district": "khordha",
+  "slug": "janpath",
+  "name": "Janpath",
+  "kind": "Road",
+  "town": "bhubaneswar",
+  "summary": "Janpath is one of the main avenues of Bhubaneswar, running through the planned capital from the Vani Vihar end past Saheed Nagar, Kharavel Nagar and Bapuji Nagar toward Rajmahal and Sishu Bhawan squares. Since 2017 it has been rebuilt as the \"Smart Janpath\" street under the Smart Cities Mission, and it hosts the city's Patha Utsav street festival.",
+  "sections": [
+    {
+      "heading": "Route and character",
+      "body": "OdishaBytes, writing in 2019, described Janpath, a name meaning \"People's Way\", as starting at the Vani Vihar crossing with the national highway and passing through Saheed Nagar, Satya Nagar, Kharvel Nagar, Ashok Nagar and Bapuji Nagar, with many shops and hotels along it; the same report said the road had been widened to eight lanes with LED street lighting in 2012. Sources describe its southern limit differently: the 2019 report names Sishu Vihar Square as the end point, while a request that year to rename the road described it as running from Vani Vihar Square to Rajmahal Square, and Bhubaneswar Smart City Limited (BSCL) refers to work between Sishu Bhawan Square and Raj Mahal Square.\n\nIn October 2019 the Leader of Opposition in the Odisha Legislative Assembly, Pradipta Kumar Naik, wrote to Chief Minister Naveen Patnaik asking that the stretch from Vani Vihar Square to Rajmahal Square be renamed \"Jayee Rajguru Janpath\" after Jayee Rajguru, whom he called a hero of Odisha and the country. The reports did not say whether the government acted on the request."
+    },
+    {
+      "heading": "Smart Janpath project",
+      "body": "Janpath was chosen for redevelopment as part of the Town Centre District, the area-based development zone of Bhubaneswar's Smart Cities Mission plan. BSCL lists the project as covering 5.8 km at a cost of 79.56 crore rupees, built on an engineering, procurement and construction basis by RKD Construction Pvt Ltd over two years. Its scope included streetscape design, landscaping, redesigned intersections, drains and underground utilities, with dedicated space for pedestrians and cyclists, public plazas, street furniture and vending zones. The Bhubaneswar Development Authority lists a 5.5 km Janpath streetscape as part of its wider Complete Streets program.\n\nWork began at the Sishu Bhawan end, and Chief Minister Naveen Patnaik inspected the site opposite Bapuji Nagar in June 2018. OdishaTV reported in November 2020 that work, started in April 2017, had missed its two-year deadline; officials blamed a 2018 cyclone, the 2019 elections and the COVID-19 lockdown, during which work was halted in July 2020."
+    },
+    {
+      "heading": "Greening and street festivals",
+      "body": "In June 2026 BSCL began a beautification project to make Janpath greener and cooler, planting rows of pink-flowered Tabebuia rosea, Spathodea in the medians and shrubs alongside the existing Amaltas trees, to reduce surface heat and improve rainwater absorption. The plan included 10 plazas, at sites such as Ekamrakshetra, the Master Canteen traffic islands, the underside of the Rajmahal flyover, and the fronts of IDCO Tower and the OPTCL office, to host community events.\n\nOne such event is the Patha Utsav, a car-free street festival organized by the Bhubaneswar Municipal Corporation. The first edition of 2026 was held on 4 January on the stretch from Master Canteen to Ram Mandir Square, which was closed to vehicles until 11 am for activities including folk dance, yoga, skating and art stalls."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Type",
+      "value": "Main avenue (arterial road)"
+    },
+    {
+      "label": "Meaning of name",
+      "value": "\"People's Way\" (OdishaBytes)"
+    },
+    {
+      "label": "Length (Smart Janpath)",
+      "value": "5.8 km (BSCL); 5.5 km (BDA, OdishaTV)"
+    },
+    {
+      "label": "Project cost",
+      "value": "79.56 crore rupees"
+    },
+    {
+      "label": "Contractor",
+      "value": "RKD Construction Pvt Ltd"
+    },
+    {
+      "label": "Work began",
+      "value": "April 2017 (OdishaTV)"
+    },
+    {
+      "label": "Proposed new name (2019)",
+      "value": "Jayee Rajguru Janpath (outcome not reported)"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Janpath In Odisha Capital To Be Renamed! (22 October 2019)",
+      "url": "https://odishabytes.com/janpath-in-odisha-capital-to-be-renamed/amp",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "LoP urges CM to rename Janpath in Odisha capital (22 October 2019)",
+      "url": "https://sambadenglish.com/lop-urges-cm-to-rename-janpath-in-odisha-capital",
+      "publisher": "Sambad English"
+    },
+    {
+      "title": "Redevelopment of Janpath Road",
+      "url": "https://smartcitybhubaneswar.gov.in/Janpath",
+      "publisher": "Bhubaneswar Smart City Limited"
+    },
+    {
+      "title": "Smart Janpath",
+      "url": "https://smartcitybhubaneswar.gov.in/project-details/smart-janpath",
+      "publisher": "Bhubaneswar Smart City Limited"
+    },
+    {
+      "title": "Complete Streets Project",
+      "url": "https://www.bda.gov.in/project-details/6",
+      "publisher": "Bhubaneswar Development Authority"
+    },
+    {
+      "title": "Odisha CM visits site to take stock of Smart Janpath project (17 June 2018)",
+      "url": "https://sambadenglish.com/odisha-cm-visits-site-to-take-stock-of-smart-janpath-project",
+      "publisher": "Sambad English"
+    },
+    {
+      "title": "CM Naveen reviews progress of Smart Janpath project (17 June 2018)",
+      "url": "https://odishatv.in/odisha/cm-naveen-reviews-progress-of-smart-janpath-project-302974",
+      "publisher": "OdishaTV"
+    },
+    {
+      "title": "Bhubaneswar Smart Janpath Running Behind Deadline, Odyssey Card Benefits Haven't Reached Many! (4 November 2020)",
+      "url": "https://odishatv.in/odisha-news/bhubaneswar-smart-janpath-running-behind-deadline-odyssey-card-benefits-hasnt-reached-many-490695",
+      "publisher": "OdishaTV"
+    },
+    {
+      "title": "BSCL Begins Beautification Of Janpath To Create Greener, Cooler Urban Corridor In Bhubaneswar (22 June 2026)",
+      "url": "https://odishabytes.com/bscl-begins-beautification-of-janpath-to-create-greener-cooler-urban-corridor-in-bhubaneswar/",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "First Patha Utsav Of 2026 Livens Up Bhubaneswar Streets At Janpath (4 January 2026)",
+      "url": "https://odishabytes.com/first-patha-utsav-of-2026-livens-up-bhubaneswar-streets-at-janpath/",
+      "publisher": "OdishaBytes"
+    }
+  ],
+  "updated": "2026-12-14"
+}

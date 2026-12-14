@@ -1,0 +1,96 @@
+{
+  "district": "cuttack",
+  "slug": "college-square",
+  "name": "College Square",
+  "kind": "Locality",
+  "town": "cuttack",
+  "summary": "College Square is a road junction and surrounding area in Cuttack city, beside Ravenshaw College, now Ravenshaw University. The square is a busy traffic point and hosts a Durga Puja known for its silver filigree medha and gold decoration.",
+  "sections": [
+    {
+      "heading": "Ravenshaw campus",
+      "body": "The square lies beside Ravenshaw College, which Ravenshaw University describes as the oldest institution of higher education in Odisha. According to the university, it began in 1868 with intermediate classes at the Cuttack Zilla School and was renamed in honor of T. E. Ravenshaw, Commissioner of the Cuttack Division; an Odisha Review article dates the renaming to 1879, after a donation from the Maharaja of Mayurbhanj. The present campus site was chosen by the Nathan Committee in 1913 on land that had been a race course known as Chakra Padia, and early buildings, including the main Arts block, were designed by the architect A. M. Millwood. The college became a university on 15 November 2006. An Odisha Historical Research Journal article records a hero stone in the college premises.\n\nIn 2015 PTI reported student protests against a state government proposal to move Ravenshaw Junior College out of the university campus to Jobra or Naraj, noting that the university had been given more than 100 acres at Naraj for a second campus."
+    },
+    {
+      "heading": "Durga Puja",
+      "body": "College Square has a well-known Durga Puja. In 2019 Sambad English listed College Square among the Cuttack tableaux decorated with gold, and OdishaBytes has credited the filigree artist Biswanath Dey with creating the College Square chandi medha, the silver filigree backdrop of the idol.\n\nOn 1 October 2025 a Durga Puja light gate, a bamboo structure 30 to 40 feet tall in front of Ravenshaw University, partly collapsed at College Square. Police had cleared the area after it began to lean that morning, and no one was hurt. Reports differ on the cause: OdishaTV attributed it to heavy rain and strong winds, while OdishaBytes said the gate began tilting after a hook from a passing pick-up van caught in it and gave way later in rain and wind, adding that the puja committee planned to file a police complaint against the vehicle."
+    },
+    {
+      "heading": "Traffic",
+      "body": "College Square lies on routes used by festival processions. Police traffic orders for the Kali Puja immersion in November 2026 barred vehicles from the CDA Market Complex Square, which they described as near Ravenshaw College, and from the Bombay Hotel and Post Office squares from heading toward College Square, and stopped vehicles from the Malgodown State Bank side from reaching it via Pilgrim Road."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Type",
+      "value": "Road junction and locality of Cuttack city"
+    },
+    {
+      "label": "Named after",
+      "value": "Ravenshaw College (now Ravenshaw University)"
+    },
+    {
+      "label": "Ravenshaw founded",
+      "value": "1868"
+    },
+    {
+      "label": "University status",
+      "value": "15 November 2006"
+    },
+    {
+      "label": "Campus site",
+      "value": "Former race course, Chakra Padia; chosen 1913"
+    },
+    {
+      "label": "Durga Puja",
+      "value": "Silver filigree chandi medha by Biswanath Dey"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ravenshaw University (history)",
+      "url": "https://ravenshawuniversity.ac.in/control.php?value=1",
+      "publisher": "Ravenshaw University"
+    },
+    {
+      "title": "Promotion of Education in Orissa by Ravenshaw",
+      "url": "https://magazines.odisha.gov.in/Orissareview/2009/April-May/engpdf/15-21.pdf",
+      "publisher": "Orissa Review, Government of Odisha"
+    },
+    {
+      "title": "Historical Importance of Cuttack Town",
+      "url": "https://magazines.odisha.gov.in/Journal/Journal2/pdf/ohrj-018.pdf",
+      "publisher": "Odisha Historical Research Journal, Government of Odisha"
+    },
+    {
+      "title": "Proposal to relocate Ravenshaw junior college opposed (4 February 2015)",
+      "url": "https://www.business-standard.com/article/pti-stories/proposal-to-relocate-ravenshaw-junior-college-opposed-115020401523_1.html",
+      "publisher": "Business Standard (PTI)"
+    },
+    {
+      "title": "Odisha city famous for Durga idols bedecked with gold, silver jewelries (6 October 2019)",
+      "url": "https://sambadenglish.com/odisha-city-famous-for-durga-idols-bedecked-with-gold-silver-jewelries",
+      "publisher": "Sambad English"
+    },
+    {
+      "title": "Four More 'Chandi Medha' For Durga Puja In Odisha's Cuttack (10 October 2023)",
+      "url": "https://odishabytes.com/four-more-chandi-medha-for-durga-puja-in-odishas-cuttack/",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "Huge Durga Puja light gate collapses in Cuttack's College Square near Ravenshaw University (1 October 2025)",
+      "url": "https://odishatv.in/odisha/huge-durga-puja-light-gate-collapses-in-cuttacks-college-square-near-ravenshaw-university-10519375",
+      "publisher": "OdishaTV"
+    },
+    {
+      "title": "Durga Puja Light Gate Collapses Near College Square In Odisha's Cuttack City (1 October 2025)",
+      "url": "https://odishabytes.com/durga-puja-light-gate-collapses-near-college-square-as-heavy-rain-strong-winds-lash-cuttack/amp",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "Traffic Curbs In Odisha's Kataka City For Goddess Kali Immersion (6 November 2026)",
+      "url": "https://odishabytes.com/traffic-curbs-in-odishas-kataka-city-for-goddess-kali-immersion/",
+      "publisher": "OdishaBytes"
+    }
+  ],
+  "updated": "2026-12-14"
+}

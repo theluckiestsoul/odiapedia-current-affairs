@@ -1,0 +1,86 @@
+{
+  "district": "cuttack",
+  "slug": "chandni-chowk",
+  "name": "Chandni Chowk",
+  "kind": "Locality",
+  "town": "cuttack",
+  "summary": "Chandni Chowk, also spelled Chandini Chowk, is a locality in the old part of Cuttack near the Orissa High Court. It is known for one of the city's oldest community Durga Pujas, whose silver filigree decoration and Navami fish offering to the goddess are regularly covered in the Odisha press, and for a market selling textiles, jewelry and handicrafts.",
+  "sections": [
+    {
+      "heading": "Origins of the Durga Puja",
+      "body": "The Chandni Chowk Durga Puja is described by its organizers as one of the oldest community pujas in Cuttack. According to an OdishaBytes feature, worship began with a clay image (mrinamayee murti) kept in a thatched house at the Asta Sambhu temple by the Dutta family, a Bengali family who offered fish to the goddess. That article dates the fish offering to 1817, while a 2018 OdishaBytes report quotes a committee member as saying only that the tradition began in the 19th century.\n\nThe puja later came under the patronage of the Darpani royal family, which led its ceremonial processions. OdishaBytes says it became a sarbajanin (community) puja by the end of the 19th century, with about ten localities taking part, and that a puja committee took over management roughly 70 years before the article was written. Committee members quoted in that report include Fakir Charan Singh, who had served on the committee for about 25 years."
+    },
+    {
+      "heading": "Silver decoration and fish bhog",
+      "body": "OdishaBytes credits the Chandni Chowk puja with starting the trend of silver filigree decoration (chandi medha) in Cuttack's Durga Puja about five decades ago, and says around 22 mandaps in the city had adopted it by the time of its report. The ornaments are reused each year with some additions, and the goddess is also adorned with gold jewelry.\n\nThe puja is best known for its maccha bhog, a cooked fish offering made on Navami and then shared with devotees. The quantities reported vary by year: about 500 kg of rohu or katla in 2019, more than 5 quintals of fish for about 10,000 people in 2022, with at least 30 cooks and about 50 volunteers, and fish curry for nearly 10,000 devotees in 2025. In 2018 OdishaBytes reported that the bhog went to about 1,500 shop owners and 5,000 households that had donated, with volunteers handing out tokens, and that the committee served bundi laddoo on Ashtami. In 2019 the committee also offered parcels for advance booking along with kanika (sweet pulao) and khatta for donors."
+    },
+    {
+      "heading": "Market and civic issues",
+      "body": "A shopping guide on India's official tourism portal, Incredible India, lists the Chandni Chowk market (spelled Chandi Chowk there) as a place to buy traditional textiles, jewelry and handicrafts, including handwoven saris and silver filigree work.\n\nThe area's location close to the Orissa High Court brought its puja into a court hearing in September 2024. During a suo motu public interest case on civic problems in Cuttack, the president of the High Court Bar Association objected that the Chandini Chowk puja committee had built its mandap over a public road and obstructed traffic. In an order dated 26 September 2024, a division bench of Justices Sangam Kumar Sahoo and V. Narasingh directed that no mandap or pandal be built over roads for the coming Durga Puja, and the Cuttack Collector said teams would inspect mandaps for encroachment."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Type",
+      "value": "Locality in old Cuttack"
+    },
+    {
+      "label": "Other spelling",
+      "value": "Chandini Chowk"
+    },
+    {
+      "label": "Known for",
+      "value": "Durga Puja with silver filigree decoration and Navami fish bhog"
+    },
+    {
+      "label": "Fish offering dated to",
+      "value": "1817 (OdishaBytes); 19th century (committee member)"
+    },
+    {
+      "label": "Former patrons",
+      "value": "Darpani royal family"
+    },
+    {
+      "label": "Nearby institution",
+      "value": "Orissa High Court"
+    }
+  ],
+  "sources": [
+    {
+      "title": "From Royals To Sahis, Know The Story Of Cuttack's Chandi Medha Of Chandni Chowk (25 October 2020)",
+      "url": "https://odishabytes.com/from-royals-to-sahis-know-the-story-of-cuttacks-chandi-medha-of-chandni-chowk/",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "Maa And Her Devotees Simply Love This Offering (19 October 2018)",
+      "url": "https://odishabytes.com/machha-bhog-the-goddess-and-her-devotees-simply-love-this-fish-offering/",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "Get Ready For A Heady Feast In Cuttack Puja Pandals (5 October 2019)",
+      "url": "https://odishabytes.com/get-ready-for-a-heady-feast-in-cuttack-puja-pandals/",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "Dussehra: Fish Offering In Community Feast Stands Out At These Places In Odisha (4 October 2022)",
+      "url": "https://odishabytes.com/dussehra-fish-offering-in-community-feast-stands-out-at-these-places-in-odisha/",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "Glittering silver, greener hues define Cuttack's Durga Puja this year (30 September 2025)",
+      "url": "https://odishatv.in/odisha/glittering-silver-greener-hues-define-cuttacks-durga-puja-this-year-10517524",
+      "publisher": "OdishaTV"
+    },
+    {
+      "title": "Stop Constructing Durga Puja Mandaps Over Public Road To Avoid Traffic Congestions: Orissa High Court (30 September 2024)",
+      "url": "https://livelaw.in/high-court/orissa-high-court/orissa-high-court-suo-moto-pil-durga-puja-mandap-public-roads-271188",
+      "publisher": "LiveLaw"
+    },
+    {
+      "title": "Discover Unique Shopping in Cuttack",
+      "url": "https://www.incredibleindia.gov.in/en/odisha/cuttack/exploring-cuttacks-paradise-of-culture-and-crafts",
+      "publisher": "Incredible India, Ministry of Tourism"
+    }
+  ],
+  "updated": "2026-12-14"
+}

@@ -1,0 +1,95 @@
+{
+  "district": "cuttack",
+  "slug": "ranihat",
+  "name": "Ranihat",
+  "kind": "Locality",
+  "town": "cuttack",
+  "summary": "Ranihat is a locality of Cuttack city beside SCB Medical College and Hospital and the Taladanda canal. It is home to a government high school dating from the 1920s, was the site of the Hind cinema hall built in 1951, and has been reshaped by the hospital's expansion and the canal road project. Its Durga Puja committee is known for gold ornaments on the goddess.",
+  "sections": [
+    {
+      "heading": "Ranihat High School",
+      "body": "According to its disclosure under the Right to Information Act, Ranihat High School began as a primary school in 1926 and became a full high school in 1930. It is a government co-educational school under the Department of School and Mass Education, and the same disclosure says it has been governed by rules prescribed by the Government of Odisha since 1986. Its postal address is given as Ranihata, post office Buxibazar, Cuttack 753001."
+    },
+    {
+      "heading": "Hind cinema and the SCB expansion",
+      "body": "The Hind cinema hall at Ranihat was built in 1951 and, according to OdishaBytes, was one of Cuttack's most popular single-screen theatres, where hit Odia films ran for weeks or months before it closed. In November 2021 the district administration decided to demolish it to make room for a new entrance to SCB Medical College and Hospital from the Ranihat side. The report said the owner had agreed to the demolition and would be paid Rs 9.5 crore, that about one acre was acquired with the hall, and that nearby shopkeepers would receive Rs 1 lakh each and stalls in a vending zone set up by the Cuttack Municipal Corporation. Offices of the Odisha State Seeds Corporation and the Odisha State Leather Corporation, among others, were to move from Ranihat to Pratapnagari.\n\nLater that month the municipal corporation resumed an eviction drive along the Ranihat canal road, with two platoons of police deployed, as part of the planned Rs 3,500 crore redevelopment of SCB Medical College and Hospital. OdishaBytes reported that a rehabilitation package had been approved for the people, businesses and organizations being moved."
+    },
+    {
+      "heading": "Taladanda canal road",
+      "body": "In October 2020 Chief Minister Naveen Patnaik inaugurated the revamped road along the Taladanda canal. OdishaBytes described it as connecting Jobra with Ranihat, built in seven months at a cost of Rs 14 crore to ease traffic for patients going to SCB Medical College and Hospital. Sambad English reported that the embankment road links the Cuttack Ring Road near the Jobra barrage with the hospital and has footpaths on both sides and parking areas along both embankments; it gives two different figures for the widened carriageway, 9.30 m and 12.30 m."
+    },
+    {
+      "heading": "Durga Puja",
+      "body": "Ranihat is one of the Cuttack Durga Puja venues where the goddess is decorated with gold. A Press Trust of India report carried by OdishaTV in October 2014 said the Ranihat committee had joined the gold-crown trend that year with a crown of about five kilograms, costing roughly Rs 2 crore. PTI reports in 2018 and Sambad English in 2019 again listed Ranihat among the city's puja mandaps using gold."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Type",
+      "value": "Locality of Cuttack city"
+    },
+    {
+      "label": "PIN code (school address)",
+      "value": "753001 (post office Buxibazar)"
+    },
+    {
+      "label": "School",
+      "value": "Ranihat High School (primary 1926, high school 1930)"
+    },
+    {
+      "label": "Former landmark",
+      "value": "Hind cinema hall, built 1951, acquired 2021"
+    },
+    {
+      "label": "Nearby hospital",
+      "value": "SCB Medical College and Hospital"
+    },
+    {
+      "label": "Road link",
+      "value": "Taladanda canal road to Jobra (opened 2020)"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ranihat High School, Cuttack",
+      "url": "https://rtiodisha.gov.in/Pages/printAllManual/office_id%3A6690/lang%3A",
+      "publisher": "RTI Odisha, Government of Odisha"
+    },
+    {
+      "title": "Hind Cinema, One Of The Oldest Theatres In Odisha's Cuttack, To Be Razed; Know Why (16 November 2021)",
+      "url": "https://odishabytes.com/hind-cinema-one-of-the-oldest-theatres-in-odishas-cuttack-to-be-razed-know-why/",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "SCB Revamp Plan: Eviction Drive Resumes At Cuttack's Ranihat Canal Road (29 November 2021)",
+      "url": "https://odishabytes.com/scb-revamp-plan-eviction-drive-resumes-at-cuttacks-ranihat-canal-road/",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "Naveen Inaugurates Taladanda Canal Roads In Odisha's Cuttack City (10 October 2020)",
+      "url": "https://odishabytes.com/naveen-inaugurates-taladanda-canal-roads-in-odishas-cuttack-city/",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "Revamped Taladanda Canal Road project in Odisha inaugurated (10 October 2020)",
+      "url": "https://sambadenglish.com/revamped-taladanda-canal-road-project-in-odisha-inaugurated",
+      "publisher": "Sambad English"
+    },
+    {
+      "title": "Durga Puja a glittering affair in Cuttack (2 October 2014)",
+      "url": "https://odishatv.in/odisha-news/durga-puja-a-glittering-affair-in-cuttack-57175",
+      "publisher": "OdishaTV (PTI)"
+    },
+    {
+      "title": "Golden touch for Goddess Durga in Cuttack (17 October 2018)",
+      "url": "https://www.business-standard.com/article/pti-stories/golden-touch-for-goddess-durga-in-cuttack-118101700258_1.html",
+      "publisher": "Business Standard (PTI)"
+    },
+    {
+      "title": "Odisha city famous for Durga idols bedecked with gold, silver jewelries (6 October 2019)",
+      "url": "https://sambadenglish.com/odisha-city-famous-for-durga-idols-bedecked-with-gold-silver-jewelries",
+      "publisher": "Sambad English"
+    }
+  ],
+  "updated": "2026-12-14"
+}

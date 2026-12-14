@@ -1,0 +1,91 @@
+{
+  "district": "cuttack",
+  "slug": "kathajodi-ring-road",
+  "name": "Kathajodi Ring Road",
+  "kind": "Road",
+  "town": "cuttack",
+  "summary": "The Kathajodi ring road is the road on the ring embankment along the Kathajodi river on the south side of Cuttack. Long a two-lane road, it has been the subject of a phased plan since 2020 to widen it to six lanes, from Khannagar to Link Road and on to Judicial Academy Chhak.",
+  "sections": [
+    {
+      "heading": "Embankment road",
+      "body": "Cuttack's ring roads run along the Mahanadi and the Kathajodi on top of the ring embankment that protects the city from flood water. A 2022 ConstructionWorld report described both the Mahanadi and Kathajodi ring roads as two-lane roads that had not been widened since they were built. In January 2020, while reviewing projects at Hadia Patha, Chief Minister Naveen Patnaik announced that the ring road around Cuttack would be widened to six lanes as part of a plan to decongest the city."
+    },
+    {
+      "heading": "Khannagar to Link Road",
+      "body": "The first phase covers the stretch between Khannagar and Link Road, where the Cuttack Netaji Bus Terminal was being built at Khannagar. In July 2022 CDA chairman Anil Samal was quoted as saying a tender had been floated for a 2.85 km stretch costing Rs 1.70 billion, to be widened toward the riverside with footpaths, bus stops, landscaping and small parks; private land was to be acquired and about 150 families in riverside slums were to be moved under an approved resettlement package. A December 2022 report gave the same length but a cost of Rs 200 crore.\n\nIn April 2023 the state cabinet approved the six-laning tender, under the State Sector Road Development programme, with completion targeted within 24 months. Reports of that decision differ in detail from the earlier figures: they give the length as 2.1 km, and Sambad English put the cost at Rs 121.65 crore while Ommcom News gave Rs 125.65 crore, naming RKD Construction as the lowest bidder."
+    },
+    {
+      "heading": "Khannagar to Judicial Academy Chhak",
+      "body": "A longer corridor was reported in May 2025, citing The Times of India: a 7 km six-lane stretch along the Kathajodi from Khannagar to Judicial Academy Chhak, to be built by the state Works Department for Rs 245 crore. Feasibility studies, environmental assessments and land surveys were said to be complete, with work to begin after the monsoon and finish within 18 months. Besides easing traffic and improving access to residential and institutional areas, the raised corridor was described as serving as a protective embankment against monsoon flooding in low-lying areas. A July 2025 OdishaTV report on the state's transport plans for Cuttack repeated these figures without saying whether work had begun."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Type",
+      "value": "Road on the Kathajodi ring embankment"
+    },
+    {
+      "label": "Original width",
+      "value": "Two lanes (2022 report)"
+    },
+    {
+      "label": "Six-laning announced",
+      "value": "January 2020"
+    },
+    {
+      "label": "Phase 1",
+      "value": "Khannagar to Link Road; 2.1 or 2.85 km, sources differ"
+    },
+    {
+      "label": "Phase 1 approval",
+      "value": "State cabinet, April 2023"
+    },
+    {
+      "label": "Extended corridor",
+      "value": "Khannagar to Judicial Academy Chhak, 7 km, Rs 245 crore (2025)"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Odisha CM Announces Big Plans To 'Decongest' Cuttack (23 January 2020)",
+      "url": "https://odishabytes.com/odisha-cm-announces-big-plans-to-decongest-cuttack/",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "Cuttack Ring Road To Be Expanded To Six-Lane Way: CM Naveen (23 January 2020)",
+      "url": "https://odishatv.in/odisha-news/cuttack-ring-road-to-be-expanded-to-six-lane-way-cm-naveen-430083",
+      "publisher": "OdishaTV"
+    },
+    {
+      "title": "Two Cuttack riverside ring roads to be expanded (7 July 2022)",
+      "url": "https://www.constructionworld.in/transport-infrastructure/highways-and-roads-infrastructure/two-cuttack-riverside-ring-roads-to-be-expanded/35082",
+      "publisher": "ConstructionWorld"
+    },
+    {
+      "title": "Ring Road to be widened to ease congestion in Odisha (1 December 2022)",
+      "url": "https://constrofacilitator.com/ring-road-to-be-widened-to-ease-congestion-in-odisha/",
+      "publisher": "Constro Facilitator"
+    },
+    {
+      "title": "Odisha Cabinet approves six-laning of road project in Cuttack (24 April 2023)",
+      "url": "https://sambadenglish.com/odisha-cabinet-approves-six-laning-of-road-project-in-cuttack",
+      "publisher": "Sambad English"
+    },
+    {
+      "title": "Odisha Cabinet Nod To Six Laning Of Cuttack's Ring Road (24 April 2023)",
+      "url": "https://ommcomnews.com/odisha-news/odisha-cabinet-nod-to-six-laning-of-cuttacks-ring-road",
+      "publisher": "Ommcom News"
+    },
+    {
+      "title": "Six-lane Cuttack ring road corridor to be expanded further; know Rs 245 crore work details (15 May 2025)",
+      "url": "https://odishatv.in/news/odisha/six-lane-cuttack-ring-road-corridor-to-be-expanded-further-know-rs-245-crore-work-details-263041",
+      "publisher": "OdishaTV"
+    },
+    {
+      "title": "Odisha's Rs 10,000 crore transport overhaul; Cuttack to major hub with six-lane corridors, ring roads (23 July 2025)",
+      "url": "https://odishatv.in/news/odisha/odisha-rs-10-000-crore-transport-overhaul-cuttack-to-major-hub-with-six-lane-corridors-ring-roads-268293",
+      "publisher": "OdishaTV"
+    }
+  ],
+  "updated": "2026-12-14"
+}

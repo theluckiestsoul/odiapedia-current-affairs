@@ -1,0 +1,106 @@
+{
+  "district": "cuttack",
+  "slug": "badambadi",
+  "name": "Badambadi",
+  "kind": "Locality",
+  "town": "cuttack",
+  "summary": "Badambadi is a locality in Cuttack that for decades held the city's main government bus stand, at the end of the busy road from Link Road. After years of complaints about congestion and poor facilities, bus services moved to the new Cuttack Netaji Bus Terminal at Khan Nagar in September 2023. The area also has its own police station.",
+  "sections": [
+    {
+      "heading": "Bus stand",
+      "body": "Before September 2023 Badambadi was one of Cuttack's three city bus stands, together with the Angul and Puri stands, according to OdishaTV. In 2021 OdishaTV described the Badambadi terminal as handling a large number of buses every day while suffering from a space crunch, a lack of public amenities, encroachment by vendors, poor drainage, unorganized parking and undefined entry and exit points, so that buses sometimes parked on the main road.\n\nThe stand also supported a large trading community. In September 2023 the convener of the Badambadi Byabasai Mahasangh told OdishaBytes that about 147 registered traders and more than 500 unregistered traders did business there daily, and that none had been allotted space at the new terminal; the traders announced a dharna at the bus stand."
+    },
+    {
+      "heading": "Renovation plans and relocation",
+      "body": "In August 2017 Transport Minister Nrusingha Charan Sahu announced a Rs 3.5 crore plan to renovate the Badambadi terminus with a waiting lounge, restaurant, urinals, a bus bay and drinking water, though residents doubted it would be completed on time because earlier plans had stalled.\n\nA different approach followed in March 2020, when 5T Secretary V.K. Pandian visited Badambadi early one morning with district and police officials. Revenue Divisional Commissioner Anil Kumar Samal then announced that the bus stand would move to about 30 acres near the Biswanath Pathagara (library) off Link Road in Khan Nagar, and that the road from Link Road to Badambadi would be widened. Days later the Collector inspected the Khan Nagar site, where slum residents opposed relocation. Plans for the new site also drew criticism: in January 2021 BJD MP Bhartruhari Mahtab objected that the Khan Nagar location had been chosen without consulting local representatives, while a 2013 decision had favored a 43-acre site at Balikuda-Gopalpur on the outskirts.\n\nThe Cuttack Netaji Bus Terminal at Khan Nagar, whose foundation stone was laid on 23 January 2021, was inaugurated by Chief Minister Naveen Patnaik on 16 September 2023. A regional transport office notification declared the Badambadi, Palamandap and Pur bus stands defunct from 17 September 2023."
+    },
+    {
+      "heading": "Road and police station",
+      "body": "The road from Link Road to the Badambadi bus stand is a busy entry into the city. In August 2022 OdishaBytes reported that this 2.4 km stretch was repaired overnight before a visit by Union Home Minister Amit Shah, and described it as prone to waterlogging for hours after short spells of rain, with potholes and non-working streetlights on some two-lane sections.\n\nThe locality has its own police station, Badambadi police station. In September 2017 bombs were thrown near the Badambadi police station during a melody program at a nearby puja mandap, injuring one person and damaging an autorickshaw; OdishaBytes noted that Cuttack had seen seven such incidents in the preceding two months."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Type",
+      "value": "Locality of Cuttack"
+    },
+    {
+      "label": "Former use",
+      "value": "Main government bus stand of Cuttack"
+    },
+    {
+      "label": "Bus stand declared defunct",
+      "value": "17 September 2023 (RTO notification)"
+    },
+    {
+      "label": "Replaced by",
+      "value": "Cuttack Netaji Bus Terminal, Khan Nagar"
+    },
+    {
+      "label": "Traders at bus stand (2023)",
+      "value": "About 147 registered and 500+ unregistered"
+    },
+    {
+      "label": "Police",
+      "value": "Badambadi police station"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Rs 3.5cr renovation plan for Badambadi bus terminus (10 August 2017)",
+      "url": "https://odishabytes.com/total-renovation-badambadi-bus-terminus-offing/amp",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "Bombs hurled at Badambadi again, one injured (30 September 2017)",
+      "url": "https://odishabytes.com/bombs-hurled-badambadi-one-injured/amp/",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "5T Secy VK Pandian's Surprise Visit To Cuttack, Badambadi Bus Stand To Be Shifted (10 March 2020)",
+      "url": "https://odishabytes.com/5t-secy-vk-pandians-surprise-visit-to-cuttack-badambadi-bus-stand-to-be-shifted/amp/",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "Badambadi bus stand in Odisha's Cuttack to be shifted (10 March 2020)",
+      "url": "https://sambadenglish.com/badambadi-bus-stand-in-odishas-cuttack-to-be-shifted",
+      "publisher": "Sambad English"
+    },
+    {
+      "title": "Process for shifting of Badambadi bus stand in Cuttack begins (14 March 2020)",
+      "url": "https://sambadenglish.com/process-for-shifting-of-badambadi-bus-stand-in-cuttack-begins",
+      "publisher": "Sambad English"
+    },
+    {
+      "title": "Cuttack To Get State-Of-The-Art Netaji Bus Terminal (13 January 2021)",
+      "url": "https://odishatv.in/odisha-news/cuttack-to-get-state-of-the-art-netaji-bus-terminal-509232",
+      "publisher": "OdishaTV"
+    },
+    {
+      "title": "BJD MP Resents Location Of New Bus Terminal In Odisha's Cuttack (26 January 2021)",
+      "url": "https://odishabytes.com/bjd-mp-resents-location-of-new-bus-terminal-in-odishas-cuttack/",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "Amit Shah In Odisha: Cuttack Link Road Repaired Overnight (8 August 2022)",
+      "url": "https://odishabytes.com/amit-shah-in-odisha-cuttack-link-road-repaired-overnight/amp/",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "Netaji Bus Terminal In Cuttack: Traders To Launch Dharna From Tomorrow (12 September 2023)",
+      "url": "https://odishabytes.com/netaji-bus-terminal-in-cuttack-traders-to-launch-dharna-from-tomorrow/amp",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "Odisha CM Naveen Patnaik To Inaugurate Netaji Bus Terminal Today; Check Its Features (16 September 2023)",
+      "url": "https://odishabytes.com/odisha-cm-naveen-patnaik-to-inaugurate-netaji-bus-terminal-today-check-its-features/",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "Passengers face problem of plenty at 'hastily-inaugurated' Netaji Bus Terminal in Cuttack (21 September 2023)",
+      "url": "https://odishatv.in/news/odisha/passengers-face-problem-of-plenty-at-hastily-inaugurated-netaji-bus-terminal-in-cuttack--215474",
+      "publisher": "OdishaTV"
+    }
+  ],
+  "updated": "2026-12-14"
+}

@@ -1,0 +1,106 @@
+{
+  "district": "khordha",
+  "slug": "rajmahal-square",
+  "name": "Rajmahal Square",
+  "kind": "Road junction and commercial area",
+  "town": "bhubaneswar",
+  "summary": "Rajmahal Square, also called Rajmahal Chhak, is a busy junction in Bhubaneswar near the Unit-2 market, named after Hotel Raj Mahal, which is described as the city's first hotel-cum-restaurant. It sits at one end of Janpath, is crossed by the 562-meter Rajmahal flyover, and has been chosen for a multilevel car park under the Smart City program.",
+  "sections": [
+    {
+      "heading": "Name",
+      "body": "The square takes its name from Hotel Raj Mahal. An OdishaBytes feature on the origins of Bhubaneswar's locality names (2019) said the hotel was still running and is said to be the first hotel-cum-restaurant in the city. A 2015 Sambad English article on the city's place names said the hotel had opened near the junction about 60 years earlier, and that its owner, Raj Kishore Sahoo, known as Raju Sahoo, had started out selling vadas."
+    },
+    {
+      "heading": "Flyover and roads",
+      "body": "Rajmahal Square lies on Janpath, the city's main avenue; a 2019 request to rename Janpath described it as running from Vani Vihar Square to Rajmahal Square, and Bhubaneswar Smart City Limited (BSCL) has described Smart Janpath drain work between Sishu Bhawan Square and Raj Mahal Square. A flyover crosses the square, with its ends toward Ashok Nagar and Sishu Bhawan. Its spans were painted with murals by city artists during the 2017 Asian Athletics Championships, and in December 2018 the Bhubaneswar Development Authority (BDA) lit it with colored LED lighting showing the flags of the 16 nations at the Hockey World Cup.\n\nIn October 2026 OdishaBytes reported that the BDA had completed tendering for a 1.53 crore rupee project to turn the vacant space under the 562-meter flyover into organized parking with public seating and landscaping, to ease parking shortages between AG Square and Kalpana Square near the Unit-1, Unit-2 and Ashok Nagar markets. A BSCL plan for Janpath also lists the underside of the Rajmahal flyover as one of its public plazas. In August 2022 the Bhubaneswar Municipal Corporation and police cleared roadside fruit stalls and push carts from the Rajmahal-Kalpana road, citing congestion."
+    },
+    {
+      "heading": "Multilevel car park",
+      "body": "BSCL plans a multilevel car park at Rajmahal Square in Unit-2. Its project pages describe a building of two basements, a ground floor and at least seven upper floors on 0.947 acres, with at least 450 equivalent car spaces and at least 57,000 sq ft of commercial space for offices and restaurants, meant to relieve parking pressure for visitors to the Saheed Nagar area. The page gives a cost of 43.85 crore rupees, an 18-month timeline and M/s Badri Rai & Co as the agency, although one of the pages also gives a capacity of 250 vehicles. When the tender was floated in December 2016, The Pioneer reported a 0.97-acre site near the Unit-2 market and 452 car spaces."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Type",
+      "value": "Road junction (chhak) and commercial area"
+    },
+    {
+      "label": "Named after",
+      "value": "Hotel Raj Mahal"
+    },
+    {
+      "label": "Road",
+      "value": "Janpath"
+    },
+    {
+      "label": "Flyover length",
+      "value": "562 m (OdishaBytes, 2026)"
+    },
+    {
+      "label": "Planned car park",
+      "value": "Multilevel, at least 450 car spaces (BSCL)"
+    },
+    {
+      "label": "Car park cost (BSCL)",
+      "value": "43.85 crore rupees"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Story Behind Bhubaneswar's Localities: Heard Of Master Canteen's Samosa? (13 April 2019)",
+      "url": "https://odishabytes.com/the-curious-names-of-bhubaneswar-localities/amp/",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "Bhubaneswar & Its Name Game (18 November 2015)",
+      "url": "https://sambadenglish.com/bhubaneswar-its-name-game",
+      "publisher": "Sambad English"
+    },
+    {
+      "title": "LoP urges CM to rename Janpath in Odisha capital (22 October 2019)",
+      "url": "https://sambadenglish.com/lop-urges-cm-to-rename-janpath-in-odisha-capital",
+      "publisher": "Sambad English"
+    },
+    {
+      "title": "Redevelopment of Janpath Road",
+      "url": "https://smartcitybhubaneswar.gov.in/Janpath",
+      "publisher": "Bhubaneswar Smart City Limited"
+    },
+    {
+      "title": "Colourful LED Lights Adorn Rajmahal Square Flyover (12 December 2018)",
+      "url": "https://odishabytes.com/colourful-led-lights-adorn-rajmahal-square-flyover/",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "Facelift For Rajmahal Flyover In Bhubaneswar: Parking & Parks Underneath (4 October 2026)",
+      "url": "https://odishabytes.com/facelift-for-rajmahal-flyover-in-bhubaneswar-parking-parks-underneath/amp/",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "BSCL Begins Beautification Of Janpath To Create Greener, Cooler Urban Corridor In Bhubaneswar (22 June 2026)",
+      "url": "https://odishabytes.com/bscl-begins-beautification-of-janpath-to-create-greener-cooler-urban-corridor-in-bhubaneswar/",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "BMC Launches Eviction Drive On Rajmahal-Kalapana Road In Bhubaneswar (11 August 2022)",
+      "url": "https://odishabytes.com/bmc-launches-eviction-drive-on-rajmahal-kalapana-road-in-bhubaneswar/amp",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "Multilevel Car Parking RajMahal",
+      "url": "https://smartcitybhubaneswar.gov.in/project-details/multilevel-car-parking-rajmahal",
+      "publisher": "Bhubaneswar Smart City Limited"
+    },
+    {
+      "title": "Multilevel Car Parking in Unit-2, Rajmahal Square, Bhubaneswar",
+      "url": "https://smartcitybhubaneswar.gov.in/rajmahal-square",
+      "publisher": "Bhubaneswar Smart City Limited"
+    },
+    {
+      "title": "MlCPs for 700 cars parking at R Mahal and S Nagar (29 December 2016)",
+      "url": "https://dailypioneer.com/bhubaneswar/mlcps-for-700-cars-parking-at-r-mahal-and-s-nagar",
+      "publisher": "The Pioneer"
+    }
+  ],
+  "updated": "2026-12-14"
+}

@@ -1119,190 +1119,218 @@
   "district": "khordha",
   "slug": "infocity",
   "name": "Infocity",
-  "status": "candidate",
+  "status": "published",
   "kind": "Locality",
   "town": "bhubaneswar",
-  "source": "team"
+  "source": "team",
+  "rev": "2026-12-14"
  },
  {
   "district": "khordha",
   "slug": "ekamra-haat",
   "name": "Ekamra Haat",
-  "status": "candidate",
+  "status": "rejected",
   "kind": "Locality",
   "town": "bhubaneswar",
-  "source": "team"
+  "source": "team",
+  "note": "Covered by /travel/bhubaneswar (section \"Odisha State Museum and Ekamra Haat\")",
+  "rev": "2026-12-14"
  },
  {
   "district": "khordha",
   "slug": "janpath",
   "name": "Janpath",
-  "status": "candidate",
-  "kind": "Locality",
+  "status": "published",
+  "kind": "Road",
   "town": "bhubaneswar",
-  "source": "team"
+  "source": "team",
+  "rev": "2026-12-14"
  },
  {
   "district": "khordha",
   "slug": "kalpana-square",
   "name": "Kalpana Square",
-  "status": "candidate",
-  "kind": "Locality",
+  "status": "published",
+  "kind": "Road junction and commercial area",
   "town": "bhubaneswar",
-  "source": "team"
+  "source": "team",
+  "rev": "2026-12-14"
  },
  {
   "district": "khordha",
   "slug": "rajmahal-square",
   "name": "Rajmahal Square",
-  "status": "candidate",
-  "kind": "Locality",
+  "status": "published",
+  "kind": "Road junction and commercial area",
   "town": "bhubaneswar",
-  "source": "team"
+  "source": "team",
+  "rev": "2026-12-14"
  },
  {
   "district": "khordha",
   "slug": "vani-vihar-square",
   "name": "Vani Vihar Square",
-  "status": "candidate",
+  "status": "rejected",
   "kind": "Locality",
   "town": "bhubaneswar",
-  "source": "team"
+  "source": "team",
+  "note": "Duplicate of khordha/vani-vihar; no material specific to the square beyond the flyover, railway overbridge and metro plans that article covers",
+  "rev": "2026-12-14"
  },
  {
   "district": "cuttack",
   "slug": "chandni-chowk",
   "name": "Chandni Chowk",
-  "status": "candidate",
+  "status": "published",
   "kind": "Locality",
   "town": "cuttack",
-  "source": "team"
+  "source": "team",
+  "rev": "2026-12-14"
  },
  {
   "district": "cuttack",
   "slug": "buxi-bazaar",
   "name": "Buxi Bazaar",
-  "status": "candidate",
+  "status": "published",
   "kind": "Locality",
   "town": "cuttack",
-  "source": "team"
+  "source": "team",
+  "rev": "2026-12-14"
  },
  {
   "district": "cuttack",
   "slug": "badambadi",
   "name": "Badambadi",
-  "status": "candidate",
+  "status": "published",
   "kind": "Locality",
   "town": "cuttack",
-  "source": "team"
+  "source": "team",
+  "rev": "2026-12-14"
  },
  {
   "district": "cuttack",
   "slug": "link-road",
   "name": "Link Road",
-  "status": "candidate",
+  "status": "thin",
   "kind": "Locality",
   "town": "cuttack",
-  "source": "team"
+  "source": "team",
+  "note": "A road rather than a distinct locality; only scattered mentions (2022 overnight repair, places \"off Link Road\" in Khan Nagar), and its usable facts are in cuttack/badambadi",
+  "rev": "2026-12-14"
  },
  {
   "district": "cuttack",
   "slug": "mangalabag",
   "name": "Mangalabag",
-  "status": "candidate",
+  "status": "published",
   "kind": "Locality",
   "town": "cuttack",
-  "source": "team"
+  "source": "team",
+  "rev": "2026-12-14"
  },
  {
   "district": "cuttack",
   "slug": "choudhury-bazaar",
   "name": "Choudhury Bazaar",
-  "status": "candidate",
+  "status": "published",
   "kind": "Locality",
   "town": "cuttack",
-  "source": "team"
+  "source": "team",
+  "rev": "2026-12-14"
  },
  {
   "district": "cuttack",
   "slug": "tulsipur",
   "name": "Tulsipur",
-  "status": "candidate",
+  "status": "thin",
   "kind": "Locality",
   "town": "cuttack",
-  "source": "team"
+  "source": "team",
+  "note": "Only a police colony address and one mention of a Tulasipur Matha found; no history, naming, landmarks or civic material in news or official sources",
+  "rev": "2026-12-14"
  },
  {
   "district": "cuttack",
   "slug": "college-square",
   "name": "College Square",
-  "status": "candidate",
+  "status": "published",
   "kind": "Locality",
   "town": "cuttack",
-  "source": "team"
+  "source": "team",
+  "rev": "2026-12-14"
  },
  {
   "district": "cuttack",
   "slug": "ranihat",
   "name": "Ranihat",
-  "status": "candidate",
+  "status": "published",
   "kind": "Locality",
   "town": "cuttack",
-  "source": "team"
+  "source": "team",
+  "rev": "2026-12-14"
  },
  {
   "district": "cuttack",
   "slug": "nayasarak",
   "name": "Nayasarak",
-  "status": "candidate",
+  "status": "thin",
   "kind": "Locality",
   "town": "cuttack",
-  "source": "team"
+  "source": "team",
+  "note": "Only a 2014 puja medha mention, a 2026 social impact assessment for a parking plot in Unit-14 Nayasadak and a street-food line; no history, naming, landmarks or extent",
+  "rev": "2026-12-14"
  },
  {
   "district": "cuttack",
   "slug": "dolamundai",
   "name": "Dolamundai",
-  "status": "candidate",
+  "status": "thin",
   "kind": "Locality",
   "town": "cuttack",
-  "source": "team"
+  "source": "team",
+  "note": "Only listed among gold-using puja committees (PTI 2014, Sambad 2019) and a street-food mention; no history, naming, temple identity or institutions",
+  "rev": "2026-12-14"
  },
  {
   "district": "cuttack",
   "slug": "jobra",
   "name": "Jobra",
-  "status": "candidate",
+  "status": "published",
   "kind": "Locality",
   "town": "cuttack",
-  "source": "team"
+  "source": "team",
+  "rev": "2026-12-14"
  },
  {
   "district": "cuttack",
   "slug": "cda-bidanasi",
   "name": "CDA Bidanasi",
-  "status": "candidate",
+  "status": "published",
   "kind": "Locality",
   "town": "cuttack",
-  "source": "team"
+  "source": "team",
+  "rev": "2026-12-14"
  },
  {
   "district": "cuttack",
   "slug": "markat-nagar",
   "name": "Markat Nagar",
-  "status": "candidate",
+  "status": "thin",
   "kind": "Locality",
   "town": "cuttack",
-  "source": "team"
+  "source": "team",
+  "note": "Only the Markatnagar police station (formed 2008 from Bidanasi) is documented, and that is covered in cuttack/cda-bidanasi; no naming, sectors, landmarks or markets",
+  "rev": "2026-12-14"
  },
  {
   "district": "cuttack",
   "slug": "kathajodi-ring-road",
   "name": "Kathajodi Ring Road",
-  "status": "candidate",
-  "kind": "Locality",
+  "status": "published",
+  "kind": "Road",
   "town": "cuttack",
-  "source": "team"
+  "source": "team",
+  "rev": "2026-12-14"
  },
  {
   "district": "sundargarh",

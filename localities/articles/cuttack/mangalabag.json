@@ -1,0 +1,77 @@
+{
+  "district": "cuttack",
+  "slug": "mangalabag",
+  "name": "Mangalabag",
+  "kind": "Locality",
+  "town": "cuttack",
+  "summary": "Mangalabag is a locality in Cuttack city that gives its name to one of the city's oldest police stations, whose area takes in SCB Medical College and Hospital, the Board of Secondary Education and the Circuit House. It is also known for a Durga Puja whose committee traces its Hara Parvati worship to 1918 and is often cited as an example of communal harmony.",
+  "sections": [
+    {
+      "heading": "Police station and landmarks",
+      "body": "The Bhubaneswar-Cuttack Police Commissionerate describes Mangalabag Police Station, located at Mangalabag Chhak, as one of the oldest police stations of Cuttack. It falls under Sub-division II, covers an area of 1.95 sq km and served a population of 93,962 at the 2011 Census. The station has two outposts, listed as the Mangalabag TOP and the Medical OP.\n\nThe commissionerate lists the important places within the station's limits as S.C.B. Medical College and Hospital, the Bhubananda School of Engineering, the Biju Pattnaik Film Institute, the Board of Secondary Education, the Vigilance Directorate and the Circuit House. Its crime figures show between 280 and 372 cases registered each year from 2015 to 2023, with the highest count, 372, in 2023."
+    },
+    {
+      "heading": "Durga Puja",
+      "body": "According to a 2018 OdishaBytes report, Hara Parvati puja began in Mangalabag in 1918 and Durga Puja was started there in 1948. The committee's acting president told the paper that its first secretary, Irfan Munz, was a Muslim, that his son still advised the committee, and that Muslim artisans helped make the medha, the decorated backdrop of the idol. The same report said the immersion procession, which starts at Mangalabag Chowk, draws people of all religions and castes, and that the puja had used silver filigree work since 2015 and gold ornaments on the idols since 2010.\n\nOther reports give different starting points for the gold. A 2014 PTI report said Mangalabag was among the committees that added gold ornaments after Chowdhury Bazaar began the trend in 1995. In 2019 Sambad English listed Mangalabag among the Cuttack tableaux decorated with gold, and in September 2025 OdishaTV reported that the Mangalabag Puja Mandap used 12.5 kg of gold for six crowns, quoting the committee president, Nrusingha Choudhury, as saying they had begun converting the medha to gold the previous year.\n\nDuring Kali Puja immersion in November 2026, the city police barred vehicles from Kathagola Square from heading toward Mangalabag while the medhas passed through Mangalabag Square, and diverted them to the Mahanadi Ring Road."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Type",
+      "value": "Locality of Cuttack city"
+    },
+    {
+      "label": "Police station",
+      "value": "Mangalabag PS, Mangalabag Chhak (Sub-division II)"
+    },
+    {
+      "label": "Police station area",
+      "value": "1.95 sq km"
+    },
+    {
+      "label": "Population (2011, PS area)",
+      "value": "93,962"
+    },
+    {
+      "label": "Major institution",
+      "value": "S.C.B. Medical College and Hospital"
+    },
+    {
+      "label": "Puja history",
+      "value": "Hara Parvati puja from 1918, Durga Puja from 1948 (OdishaBytes)"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cuttack – Crime Figure: Mangalabag Police Station",
+      "url": "https://bhubaneswarcuttackpolice.gov.in/?p=639",
+      "publisher": "Bhubaneswar-Cuttack Police Commissionerate"
+    },
+    {
+      "title": "Durga Puja: Tales Of Communal Harmony From Cuttack's Mangalabagh (16 October 2018)",
+      "url": "https://odishabytes.com/durga-puja-tales-of-communal-harmony-from-cuttacks-mangalabagh/amp",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "Durga Puja a glittering affair in Cuttack (2 October 2014)",
+      "url": "https://odishatv.in/odisha-news/durga-puja-a-glittering-affair-in-cuttack-57175",
+      "publisher": "OdishaTV (PTI)"
+    },
+    {
+      "title": "Odisha city famous for Durga idols bedecked with gold, silver jewelries (6 October 2019)",
+      "url": "https://sambadenglish.com/odisha-city-famous-for-durga-idols-bedecked-with-gold-silver-jewelries",
+      "publisher": "Sambad English"
+    },
+    {
+      "title": "Golden Goddess, silver thrones: Odisha's Twin Cities shine bright this Durga Puja (30 September 2025)",
+      "url": "https://odishatv.in/odisha/golden-goddess-silver-thrones-odishas-twin-cities-shine-bright-this-durga-puja-10517444",
+      "publisher": "OdishaTV"
+    },
+    {
+      "title": "Traffic Curbs In Odisha's Kataka City For Goddess Kali Immersion (6 November 2026)",
+      "url": "https://odishabytes.com/traffic-curbs-in-odishas-kataka-city-for-goddess-kali-immersion/",
+      "publisher": "OdishaBytes"
+    }
+  ],
+  "updated": "2026-12-14"
+}

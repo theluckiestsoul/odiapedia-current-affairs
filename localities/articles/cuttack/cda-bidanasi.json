@@ -1,0 +1,104 @@
+{
+  "district": "cuttack",
+  "slug": "cda-bidanasi",
+  "name": "CDA / Bidanasi",
+  "kind": "Locality",
+  "town": "cuttack",
+  "summary": "CDA, also called Abhinav Bidanasi or the Bidanasi project, is the planned satellite township developed by the Cuttack Development Authority on the south-western edge of Cuttack. It is divided into numbered sectors and has grown into a large residential area with its own police stations, parks and civic projects.",
+  "sections": [
+    {
+      "heading": "Planning and sectors",
+      "body": "The Cuttack Development Authority (CDA) was constituted on 1 September 1983 under the Orissa Development Authorities Act, 1982, by a notification that applied the Act to the master plan area of Cuttack, Bidanasi and Choudwar. The authority's best-known project is the residential township on the city's western and south-western side, known as the Bidanasi project or Abhinav Bidanasi, referred to in news reports as the CDA area.\n\nA 2013 PTI report carried by Sambad English described Abhinav Bidanasi as a satellite township of 15 sectors covering about 14 sq km, with about 40,000 households and a population of about 1.70 lakh, including some 20,000 people in seven nearby slums. Development has been uneven: in a 2021 case over a plot allotted in Sector 13 in February 2007, the Orissa High Court noted that roads, electricity and drainage had not yet been built there, held that requiring the owner to build a house before transferring the plot was unreasonable, and directed the CDA to change its norms."
+    },
+    {
+      "heading": "Policing",
+      "body": "The area falls under Sub Division III of the Bhubaneswar-Cuttack Police Commissionerate. The older Bidanasi police station, based in the Police Colony at Tulasipur, has functioned since 1 April 1981. As the township grew, Markatnagar police station was carved out of Bidanasi station in 2008. In 2013 the state sanctioned a further station, the CDA Phase-II police station at Sector 11, with an inspector, four sub-inspectors, five assistant sub-inspectors, two havildars and 20 constables, to split Markatnagar's jurisdiction. Reports at the time named theft, burglary and chain snatching as the main crimes, with Markatnagar station logging 176 cases in 2012."
+    },
+    {
+      "heading": "Civic projects",
+      "body": "In December 2018 Chief Minister Naveen Patnaik inaugurated a sewage treatment plant at Abhinav Bidanasi, built for Rs 110 crore with a capacity of 3.30 crore litres a day, and laid foundation stones for an ITI and a polytechnic at Sector 13. In February 2025 the Biju Patnaik Park in the CDA area reopened after a Rs 26 crore renovation by the National Projects Construction Corporation, with a 1.5 km synthetic running track, a meditation centre, children's play areas and an open-air gym.\n\nThe same month the CDA invited proposals for a convention centre and marriage hall on a 42,070 sq ft plot in Sector 8, and in April 2025 it approved setting aside 20 acres in Sector 12 for a wholesale cloth market (kapada mandi) with shops, godowns and parking, meant to take wholesale trade out of congested parts of the old city."
+    },
+    {
+      "heading": "Encroachment and eviction",
+      "body": "Parts of the older Bidanasi area remain contested. In August 2022 a CDA eviction drive at Subhadra Kshetra in Nuasahi, near Bidanasi police station, met protests from mostly slum-dwelling residents, and a Jagannath temple was demolished along with other structures. OdishaBytes reported that the CDA had bought 16 to 17 acres there from the Revenue Department in 2007 but had never taken possession because of encroachment, and that the land was meant for commercial and residential complexes; residents near Petanala in Bidanasi also protested and demanded rehabilitation."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Developer",
+      "value": "Cuttack Development Authority (constituted 1 September 1983)"
+    },
+    {
+      "label": "Other names",
+      "value": "Abhinav Bidanasi, Bidanasi project, CDA"
+    },
+    {
+      "label": "Sectors (2013 report)",
+      "value": "15, over about 14 sq km"
+    },
+    {
+      "label": "Population (2013 report)",
+      "value": "About 1.70 lakh in some 40,000 households"
+    },
+    {
+      "label": "Police stations",
+      "value": "Bidanasi (1981), Markatnagar (2008), CDA Phase-II (Sector 11)"
+    },
+    {
+      "label": "Sewage treatment plant",
+      "value": "Rs 110 crore, 3.30 crore litres/day, opened December 2018"
+    },
+    {
+      "label": "Planned cloth market",
+      "value": "20 acres in Sector 12 (approved 2025)"
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Orissa Development Authorities Act, 1982",
+      "url": "https://future.indiankanoon.org/doc/196767945/",
+      "publisher": "Indian Kanoon"
+    },
+    {
+      "title": "CDA to have new police station soon (18 August 2013)",
+      "url": "https://sambadenglish.com/cda-to-have-new-police-station-soon",
+      "publisher": "Sambad English (PTI)"
+    },
+    {
+      "title": "Police Station (Bidanasi)",
+      "url": "https://bhubaneswarcuttackpolice.gov.in/policestations/bidanasi/",
+      "publisher": "Bhubaneswar-Cuttack Police Commissionerate"
+    },
+    {
+      "title": "Orissa HC Directs CDA To Change Norms For Ownership Transfer Of Plots (11 September 2021)",
+      "url": "https://odishabytes.com/orissa-hc-directs-cda-to-change-norms-for-ownership-transfer-of-plots/",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "Odisha CM inaugurates sewage treatment plant built for Rs 110 crore in Cuttack (5 December 2018)",
+      "url": "https://www.devdiscourse.com/article/other/279166-odisha-cm-inaugurates-sewage-treatment-plant-built-for-rs-110-crore-in-cuttack",
+      "publisher": "Devdiscourse (PTI)"
+    },
+    {
+      "title": "Biju Patnaik Park In Cuttack Reopens After Rs 26 Cr Revamp; Check New Features (11 February 2025)",
+      "url": "https://odishabytes.com/?p=524238",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "CDA invites bids for development of convention center at Sector 8 (10 February 2025)",
+      "url": "https://odishatv.in/news/odisha/cda-invites-bids-for-development-of-convention-center-at-sector-8-255530/amp",
+      "publisher": "OdishaTV"
+    },
+    {
+      "title": "New 'Kapada Mandi' in Cuttack (6 April 2025)",
+      "url": "https://reportodisha.com/?p=97786",
+      "publisher": "Report Odisha"
+    },
+    {
+      "title": "Eviction Drive In Odisha's Cuttack Sparks Tension; Lord Jagannath Temple Demolished (30 August 2022)",
+      "url": "https://odishabytes.com/eviction-drive-in-odishas-cuttack-sparks-tension-lord-jagannath-temple-demolished/",
+      "publisher": "OdishaBytes"
+    }
+  ],
+  "updated": "2026-12-14"
+}
