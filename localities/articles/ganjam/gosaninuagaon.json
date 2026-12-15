@@ -1,0 +1,65 @@
+{
+  "district": "ganjam",
+  "slug": "gosaninuagaon",
+  "name": "Gosaninuagaon",
+  "nameOd": "ଗୋସାଣିନୂଆଗାଁ",
+  "kind": "Locality",
+  "town": "brahmapur",
+  "summary": "Gosaninuagaon is a locality of Berhampur (Brahmapur) in Ganjam district. It is best known for its Jagannath temple, where since 2000 only women have pulled the chariot of the goddess Subhadra during the Rath Yatra, a custom reported to be followed elsewhere in Odisha only at Baripada.",
+  "sections": [
+    {
+      "heading": "Jagannath temple and Rath Yatra",
+      "body": "Gosaninuagaon has a Jagannath temple run by the Jagannath Temple Development Committee, Gosaninuagaon, which holds its own Rath Yatra. A list of fairs and festivals on the Berhampur page of BSNL's Odisha website includes a car festival at \"Gosain Nuagaon (Berhampur)\" in June and July.\n\nAccording to a PTI report from the Rath Yatra of 27 June 2025, carried by ThePrint, the chariots of Jagannath and Balabhadra were pulled by men in keeping with custom, while the chariot of Subhadra was pulled by women from the temple to the Gundicha temple, about one and a half kilometres away. The organisers told PTI that the custom began at the Gosaninuagaon temple in 2000, and the committee's manager, Panchanan Choudhury, said the committee had reserved the right of pulling Subhadra's chariot for women only. The same report said Berhampur is believed to be the second place in Odisha after Baripada, where the practice started in 1975, to follow this tradition. The New Indian Express, reporting on the same festival, added that women's enthusiasm for taking part had grown every year since the custom began.\n\nAt the 2025 festival the city's mayor, Sanghamitra Dalai, was the first to pull Subhadra's chariot and the local MLA, K. Anil Kumar, led the pulling of Jagannath's chariot, according to PTI. The police deployed women officers near the chariot to manage the crowd."
+    },
+    {
+      "heading": "Power supply works",
+      "body": "In July 2023 the power distribution company TPSODL (Tata Power Southern Odisha Distribution Ltd) said it was strengthening the electricity network in Gosaninuagaon. According to the company's release, reported by Ommcom News and other outlets, the 11 kV Gosaninuagaon feeder from the NK Nagar power substation had been carrying a peak load of about 150 A (3 MW), which led to overloading and tripping. To relieve it, the company was building an alternate line of about 1.2 km from Mango Market to Royal Pharmacy College with 22 new poles, upgrading the conductor from 80 sq mm to 100 sq mm and shifting part of the load to a lightly loaded 11 kV HIG feeder. The work was expected to be finished by 16 July 2023."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Type",
+      "value": "Locality of Berhampur (Brahmapur)"
+    },
+    {
+      "label": "Temple",
+      "value": "Jagannath temple, run by the Jagannath Temple Development Committee"
+    },
+    {
+      "label": "Rath Yatra custom",
+      "value": "Subhadra's chariot pulled only by women, since 2000 (PTI)"
+    },
+    {
+      "label": "Chariot route",
+      "value": "About 1.5 km from the temple to the Gundicha temple (PTI)"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Rath Yatra: Women pull Subhadra's chariot in Berhampur (27 June 2025)",
+      "url": "https://theprint.in/india/rath-yatra-women-pull-subhadras-chariot-in-berhampur/2673031/",
+      "publisher": "ThePrint (PTI)"
+    },
+    {
+      "title": "Women Devotees Pull Devi Subhadra's Rath (28 June 2025)",
+      "url": "https://www.magzter.com/en/stories/newspaper/The-New-Indian-Express-Sambalpur/WOMEN-DEVOTEES-PULL-DEVI-SUBHADRAS-RATH",
+      "publisher": "The New Indian Express (via Magzter)"
+    },
+    {
+      "title": "TPSODL Enhances Feeder And Network Strength In Gosaninuagon In Berhampur City (12 July 2023)",
+      "url": "https://ommcomnews.com/?p=485895",
+      "publisher": "Ommcom News"
+    },
+    {
+      "title": "TPSODL enhances feeder and network strength in Gosaninuagaon, Berhampur (12 July 2023)",
+      "url": "https://odishabarta.com/tpsodl-enhances-feeder-and-network-strength-in-gosaninuagaon-berhampur/",
+      "publisher": "Odishabarta"
+    },
+    {
+      "title": "Berhampur: fairs and festivals",
+      "url": "https://odisha.bsnl.co.in/berhampur/about_us.html",
+      "publisher": "BSNL Odisha"
+    }
+  ],
+  "updated": "2026-12-15"
+}
