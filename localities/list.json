@@ -1436,28 +1436,32 @@
   "district": "ganjam",
   "slug": "bada-bazar-berhampur",
   "name": "Bada Bazar Berhampur",
-  "status": "candidate",
+  "status": "thin",
   "kind": "Locality",
   "town": "brahmapur",
-  "source": "team"
+  "source": "team",
+  "note": "Thin: only a 2021 OdishaBytes report on traders closing Bada Bazar shops for 17 days during COVID, a 2025 mention of the Thakurani Yatra procession passing through 'Bada Bazaar', and a bank branch listing; nothing on its history, extent, trades or landmarks."
  },
  {
   "district": "ganjam",
   "slug": "gandhi-nagar-berhampur",
   "name": "Gandhi Nagar Berhampur",
-  "status": "candidate",
+  "status": "thin",
   "kind": "Locality",
   "town": "brahmapur",
-  "source": "team"
+  "source": "team",
+  "note": "Thin: only PIN/map listings (PIN 760001; map apps place Berhampur Town police station there); no news, official or research material on the locality's history, layout, institutions or civic works."
  },
  {
   "district": "ganjam",
   "slug": "gosaninuagaon",
   "name": "Gosaninuagaon",
-  "status": "candidate",
+  "status": "published",
   "kind": "Locality",
   "town": "brahmapur",
-  "source": "team"
+  "source": "team",
+  "rev": "2026-12-15",
+  "nameOd": "ଗୋସାଣିନୂଆଗାଁ"
  },
  {
   "district": "ganjam",
