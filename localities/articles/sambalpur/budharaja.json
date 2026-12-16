@@ -1,0 +1,75 @@
+{
+  "district": "sambalpur",
+  "slug": "budharaja",
+  "name": "Budharaja",
+  "nameOd": "ବୁଢ଼ାରାଜା",
+  "kind": "Hill and temple",
+  "town": "sambalpur",
+  "summary": "Budharaja is a forested hill in the middle of Sambalpur town, crowned by an early 18th-century Shiva temple built under the Chauhan rulers. The hilltop, part of the Budharaja Reserve Forest, has been the focus of a tourism development project with a watch tower.",
+  "sections": [
+    {
+      "heading": "Budharaja temple",
+      "body": "The Sambalpur district administration describes Budharaja Hill as centrally located in the heart of the town, with a winding road leading up to the summit, where the Budharaja temple of the 18th century stands and a national flag flies. The district's history page says the temple is dedicated to Shiva.\n\nA heritage documentation form prepared for the Indira Gandhi National Centre for the Arts (IGNCA) gives more detail. It records the temple, also called the Burharai temple, as built by Chhatrasai, the seventh Chauhan ruler (1690–1705), and completed by his son Raja Ajit Singh, to commemorate the death of Prince Burha Rai, and dates it to the first quarter of the 18th century. The presiding deity is a Shiva linga set in a circular yonipitha. The east-facing temple has a rekha vimana (tower over the sanctum) and a pidha jagamohana (porch with a stepped roof), and is about 10 m tall. Images of a twelve-armed dancing Shiva and an eight-armed Mahishasuramardini Durga are on the walls of the jagamohana, whose interior has later been faced with marble. The form describes the temple as a living temple in fair condition, owned by the Siva Bhagat Committee, where Shivaratri, Sankranti and Kartika Purnima are observed and marriages and thread ceremonies are held. It gives the elevation as 760 ft."
+    },
+    {
+      "heading": "Reserve forest and hilltop development",
+      "body": "The hill is covered by the Budharaja Reserve Forest, which a PTI report of September 2016 put at 63 hectares. According to that report, Rs 1 crore had been sanctioned to develop 0.99 hectare of the hilltop, after the land was converted from forest to non-forest use, with a watch tower, public toilets, parking, a musical fountain, seating and kiosks to be built by the state Roads and Buildings Department. The Odisha Environmental Management Fund had separately sanctioned Rs 3 crore for a walking track and a protection wall. A later Online Sambalpur report dates the Rs 1 crore watch-tower sanction to 2017 and describes a review of the slow work by the district collector, Divyajyoti Parida.\n\nThe district's tourism page lists the watch tower as under construction, with food kiosks and a seating gallery planned around it. An undated Online Sambalpur report says the project, which also included an open-air gym, an amphitheatre, food stalls and a selfie point, cost about Rs 3.5 crore, but that the finished tower had never been opened to visitors, its glass windows had been broken by miscreants and the other facilities had fallen into disuse; it blamed poor coordination between the tourism and works departments.\n\nThe forest has also suffered fires. In March 2018 OdishaTV reported that a fire had damaged a large area of vegetation on the hilltop before fire and forest staff brought it under control, that it was suspected to have been set deliberately, and that such fires were a regular occurrence there."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Type",
+      "value": "Hill with a Shiva temple, in Sambalpur town"
+    },
+    {
+      "label": "Temple built",
+      "value": "First quarter of the 18th century, under Chauhan ruler Chhatrasai and his son Ajit Singh (IGNCA form)"
+    },
+    {
+      "label": "Deity",
+      "value": "Shiva (linga)"
+    },
+    {
+      "label": "Reserve forest",
+      "value": "Budharaja Reserve Forest, 63 hectares (PTI, 2016)"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tourist Attractions",
+      "url": "https://sambalpur.odisha.gov.in/en/tourism/tourist-attractions",
+      "publisher": "Sambalpur district administration"
+    },
+    {
+      "title": "History",
+      "url": "https://sambalpur.odisha.gov.in/en/about-district/history",
+      "publisher": "Sambalpur district administration"
+    },
+    {
+      "title": "Documentation format for Archaeological / Heritage Sites / Monuments: Budharaja Temple, Sambalpur Town",
+      "url": "https://ignca.gov.in/asi_reports/orsmblpr006.pdf",
+      "publisher": "Indira Gandhi National Centre for the Arts"
+    },
+    {
+      "title": "Funds sanctioned to develop Budharaja hilltop in Sambalpur (1 September 2016)",
+      "url": "https://odishatv.in/odisha-news/body-slider/funds-sanctioned-to-develop-budharaja-hilltop-in-sambalpur-163608",
+      "publisher": "OdishaTV (PTI)"
+    },
+    {
+      "title": "Foul play behind Budharaja Reserve Forest fire! (4 March 2018)",
+      "url": "https://odishatv.in/odisha-news/body-slider/foul-play-behind-budharaja-reserve-forest-fire-280082",
+      "publisher": "OdishaTV"
+    },
+    {
+      "title": "Sambalpur: Tower work on Budharaja hilltop to be completed soon, district magistrate's review",
+      "url": "https://onlinesambalpur.com/?p=4757",
+      "publisher": "Online Sambalpur"
+    },
+    {
+      "title": "Rs 3.5 crore wasted due to neglect by Works Department: Budharaja watch tower locked, tourist spot turns into hub for miscreants",
+      "url": "https://onlinesambalpur.com/rs-3-5-crore-wasted-due-to-neglect-by-works-department-budharaja-watch-tower-locked-tourist-spot-turns-into-hub-for-miscreants/",
+      "publisher": "Online Sambalpur"
+    }
+  ],
+  "updated": "2026-12-16"
+}

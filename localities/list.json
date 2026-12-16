@@ -1467,28 +1467,32 @@
   "district": "ganjam",
   "slug": "ankuli",
   "name": "Ankuli",
-  "status": "candidate",
+  "status": "thin",
   "kind": "Locality",
   "town": "brahmapur",
-  "source": "team"
+  "source": "team",
+  "note": "Thin: only a Sept 2025 OdishaTV report on the defunct Ankuli industrial estate (once 60+ factories, now 4-5 working) and the DIC Ganjam office address at Industrial Estate, Ankuli; PIN listings otherwise. Nothing on the locality's history, extent or landmarks. (The 2020 OdishaBytes landslide report is about a different Ankuli in Patrapur block.)"
  },
  {
   "district": "ganjam",
   "slug": "lanjipalli",
   "name": "Lanjipalli",
-  "status": "candidate",
+  "status": "thin",
   "kind": "Locality",
   "town": "brahmapur",
-  "source": "team"
+  "source": "team",
+  "note": "Thin: only PIN (760008), school, property and map listings (a Lanjipalli police outpost appears on map apps); no news, official or research material on its history, layout or civic works."
  },
  {
   "district": "sambalpur",
   "slug": "budharaja",
   "name": "Budharaja",
-  "status": "candidate",
-  "kind": "Locality",
+  "status": "published",
+  "kind": "Hill and temple",
   "town": "sambalpur",
-  "source": "team"
+  "source": "team",
+  "rev": "2026-12-16",
+  "nameOd": "ବୁଢ଼ାରାଜା"
  },
  {
   "district": "sambalpur",
