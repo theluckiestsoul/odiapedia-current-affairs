@@ -1,0 +1,85 @@
+{
+  "district": "sambalpur",
+  "slug": "ainthapali",
+  "name": "Ainthapali",
+  "nameOd": "ଐଁଠାପାଲି",
+  "kind": "Locality",
+  "town": "sambalpur",
+  "summary": "Ainthapali is a busy area on the main road into Sambalpur town, near the foot of Budharaja Hill. It has a police station of the same name, the District Institute of Education and Training, the city's bus terminal and a municipal food street near Ainthapali Chowk.",
+  "sections": [
+    {
+      "heading": "Location, road and institutions",
+      "body": "The District Institute of Education and Training (DIET), Sambalpur, describes itself as situated at the foot of Budharaja Hill at Ainthapali, on its own land and in its own building. According to its history page, it was set up in 1989 by upgrading the existing Women Secondary Training School, is one of the 13 old DIETs of Odisha, runs a two-year D.El.Ed course with an intake of 100 a session, and trains elementary school teachers from the district's nine blocks.\n\nA PTI report of March 2017 called the Ainthapali–Budharaja road the entrance to Sambalpur city and one of its busiest roads, where vegetable vendors occupying the roadside caused traffic problems. The Sambalpur Municipal Corporation (SMC) planned to move those vendors to a new vegetable market it was building at Shantinagar, on 4,500 sq m at an estimated cost of Rs 48 lakh, with room for more than 200 vendors.\n\nFast-food stalls had a similar history. An undated Online Sambalpur report says snack stalls once lined the road from Jagannath Colony to Ainthapali Chowk, and that the PHD ground near Ainthapali was set aside as a food vending area. It describes a food street there with about 102 stalls, Rs 15 lakh allocated for its development and a tender to pave the one-acre ground with paver blocks."
+    },
+    {
+      "heading": "Bus terminal",
+      "body": "An SMC news bulletin dated 22 November 2016 reports that Chief Minister Naveen Patnaik inaugurated an \"ultra modern\" bus terminus at Ainthapali.\n\nOn 10 January 2026 the Chief Minister's Office reported that Chief Minister Mohan Charan Majhi had launched 25 electric buses in Sambalpur, with 25 more to follow, and that a bus terminal of the Capital Region Urban Transport (CRUT) had been inaugurated the same day at Ainthapali. The release said Rs 238.14 crore had been provided for the maintenance of the terminal and the buses over the next 10 years; an OdishaBytes report of September 2026 repeats that figure for the Ainthapali bus terminal and its 10-year maintenance. The sources do not say whether the 2026 terminal replaced or rebuilt the one opened in 2016."
+    },
+    {
+      "heading": "Ainthapali police station",
+      "body": "Ainthapali has a police station that serves this part of the town and surrounding villages. In February 2018 it was attacked after a 22-year-old tribal man from Bhaluapalli village, held on a theft charge, was found hanging in its lock-up. PTI reported that a mob ransacked the station, burnt documents and set fire to vehicles in its premises, that three police personnel including the inspector-in-charge were suspended for negligence, and that the Chief Minister announced Rs 5 lakh ex gratia for the family, who alleged that he had been beaten. OdishaBytes reported in May 2018 that 15 people had been arrested for setting the station on fire.\n\nIn April 2023, during violence that followed a Hanuman Jayanti rally in Sambalpur, OdishaBytes listed the Ainthapali police station area among those where arson and vandalism were reported."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Type",
+      "value": "Locality in Sambalpur town"
+    },
+    {
+      "label": "Institutions",
+      "value": "DIET Sambalpur (set up 1989); Ainthapali police station"
+    },
+    {
+      "label": "Bus terminal",
+      "value": "Opened 2016; CRUT terminal inaugurated 10 January 2026"
+    }
+  ],
+  "sources": [
+    {
+      "title": "History of DIET, Sambalpur",
+      "url": "https://dietsambalpur.scert.odisha.gov.in/?p=120",
+      "publisher": "DIET Sambalpur (SCERT Odisha)"
+    },
+    {
+      "title": "New vegetable market coming up at Sambalpur (24 March 2017)",
+      "url": "https://www.business-standard.com/article/pti-stories/new-vegetable-market-coming-up-at-sambalpur-117032400391_1.html",
+      "publisher": "Business Standard (PTI)"
+    },
+    {
+      "title": "Sambalpur Residents Enjoying the Food Street Experience in Ainthapali; 102 Stalls Selling Various Food Items, Plans Worth Rs. 15 Lakh for Development",
+      "url": "https://onlinesambalpur.com/?p=18921",
+      "publisher": "Online Sambalpur"
+    },
+    {
+      "title": "E-News, Sambalpur Municipal Corporation (22 November 2016)",
+      "url": "https://smcsambalpur.nic.in/wp-content/uploads/2018/04/E-News-SMC-Dec-16.pdf",
+      "publisher": "Sambalpur Municipal Corporation"
+    },
+    {
+      "title": "A new chapter has been added to the Sambalpur transport system (10 January 2026)",
+      "url": "https://cm.odisha.gov.in/en/node/469",
+      "publisher": "Chief Minister's Office, Odisha"
+    },
+    {
+      "title": "Nuakhai Bhet For Sambalpur: CM Mohan Majhi Launches Rs 960 Cr Projects, Reaffirms 'Prosperous Odisha 2036' Vision (16 September 2026)",
+      "url": "https://odishabytes.com/nuakhai-bhet-for-sambalpur-cm-mohan-majhi-launches-rs-960-cr-projects-reaffirms-prosperous-odisha-2036-vision/",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "Mob sets police station on fire as tribal man dies in custody (9 February 2018)",
+      "url": "https://www.business-standard.com/article/pti-stories/mob-sets-police-station-on-fire-as-tribal-man-dies-in-custody-118020901811_1.html",
+      "publisher": "Business Standard (PTI)"
+    },
+    {
+      "title": "15 Arrested In Sambalpur's Ainthapali Police Station Torching Case (19 May 2018)",
+      "url": "https://odishabytes.com/15-arrested-in-sambalpurs-ainthapali-police-station-torching-case/",
+      "publisher": "OdishaBytes"
+    },
+    {
+      "title": "10 Cops Injured In Arson During Hanuman Jayanti Rally In Odisha's Sambalpur, Sec 144 Clamped (12 April 2023)",
+      "url": "https://odishabytes.com/10-cops-injured-in-arson-during-hanuman-jayanti-rally-in-odishas-sambalpur-sec-144-clamped/",
+      "publisher": "OdishaBytes"
+    }
+  ],
+  "updated": "2026-12-17"
+}

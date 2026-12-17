@@ -1498,28 +1498,34 @@
   "district": "sambalpur",
   "slug": "ainthapali",
   "name": "Ainthapali",
-  "status": "candidate",
+  "status": "published",
   "kind": "Locality",
   "town": "sambalpur",
-  "source": "team"
+  "source": "team",
+  "rev": "2026-12-17",
+  "nameOd": "ଐଁଠାପାଲି"
  },
  {
   "district": "sambalpur",
   "slug": "modipara",
   "name": "Modipara",
-  "status": "candidate",
+  "status": "thin",
   "kind": "Locality",
   "town": "sambalpur",
-  "source": "team"
+  "source": "team",
+  "rev": "2026-12-17",
+  "note": "Thin: only a Gurudwara Sri Guru Singh Sabha blog, a Modipara primary school (ward 17) listing, Mudipara PIN 768002 listings and a 2024 memoir line that two big tanks in Modipara supplied the town's water in 1966; no official or news material on its history, extent or landmarks."
  },
  {
   "district": "sambalpur",
   "slug": "golebazar",
   "name": "Golebazar",
-  "status": "candidate",
-  "kind": "Locality",
+  "status": "published",
+  "kind": "Market and locality",
   "town": "sambalpur",
-  "source": "team"
+  "source": "team",
+  "rev": "2026-12-17",
+  "nameOd": "ଗୋଲବଜାର"
  },
  {
   "district": "puri",
