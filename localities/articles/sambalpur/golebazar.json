@@ -1,0 +1,61 @@
+{
+  "district": "sambalpur",
+  "slug": "golebazar",
+  "name": "Golebazar",
+  "nameOd": "ଗୋଲବଜାର",
+  "kind": "Market and locality",
+  "town": "sambalpur",
+  "summary": "Golebazar (also written Gole Bazar or Golbazar) is the old central market of Sambalpur town, with a vegetable market surrounded by shops. It was badly damaged by a fire in 2017, and a multi-storey market complex built to modernize it has been slow to come into use.",
+  "sections": [
+    {
+      "heading": "The market",
+      "body": "Recalling Sambalpur in 1966, the retired All India Radio official Prafulla Kumar Majhi wrote in 2024 that Gole Bazar was then the town's main business area, with the vegetable market in the middle and shops and showrooms on all sides. In 2020 the local news site My Sambalpur still called Golebazar the busiest market place in the city, with vendors on both sides of the road narrowing the way through.\n\nAn undated Online Sambalpur report calls the market century-old, says it was built in 1903 and given a permanent structure in 1954, when Ratnakar Behera was mayor, and counts 180 shops inside it and more than 200 stalls selling food and other goods. These dates come from that one report.\n\nOn 4 April 2017 a fire broke out in Golebazar at about 4 am and engulfed a large part of the market. PTI reported that 11 fire tenders took about three and a half hours to control it, that property worth about Rs 80 lakh was destroyed and 27 shop owners were affected, and that the Collector, Samarth Verma, gave an electrical short circuit as the likely cause. During the COVID-19 lockdown in April 2020, the Sambalpur Municipal Corporation (SMC) moved a major part of the Golebazar vegetable market to the Town Hall field in front of its office, and barred two-wheelers from the market area."
+    },
+    {
+      "heading": "Modernization and the market complex",
+      "body": "Online Sambalpur has followed a long-running plan to rebuild the market. One report quotes the municipal commissioner, Pradeep Sahu, as saying the first of four phases was a two-storey market with parking costing Rs 4.5 crore, and that the old market would eventually become a four-storey building with wide roads around it; it also records complaints about slow progress and poor-quality work.\n\nA later report describes a four-floor complex behind Golbazar, estimated at Rs 40 crore, with a basement for parking, shops on the ground floor and a vegetable market planned on the upper level. It says the project was proposed in 2008 by Kanak Vardhan Singh Deo, then Urban Development Minister, that construction began in 2017 and that the complex was inaugurated during Ganesh Puja in 2023. Thirteen months after the inauguration, according to the report, only the basement and ground floor were partly finished, the building was unused and its basement often flooded, while residents demanded that the work be completed to ease congestion on the market streets."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Type",
+      "value": "Central market and locality in Sambalpur town"
+    },
+    {
+      "label": "2017 fire",
+      "value": "4 April 2017; about Rs 80 lakh of property destroyed, 27 shop owners affected (PTI)"
+    },
+    {
+      "label": "Market complex",
+      "value": "Construction began 2017; inaugurated during Ganesh Puja 2023 (Online Sambalpur)"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Sambalpur-a journey through time and memories (17 September 2024)",
+      "url": "https://www.samacharjustclick.com/sambalpur-a-journey-through-time-and-memories/",
+      "publisher": "Samachar Just Click"
+    },
+    {
+      "title": "Sambalpur's busy Golebazar market gets new address amid coronavirus lockdown (2 April 2020)",
+      "url": "https://www.mysambalpur.in/?p=5568",
+      "publisher": "My Sambalpur"
+    },
+    {
+      "title": "Major fire in Sambalpur market (4 April 2017)",
+      "url": "https://www.business-standard.com/article/pti-stories/major-fire-in-sambalpur-market-117040400846_1.html",
+      "publisher": "Business Standard (PTI)"
+    },
+    {
+      "title": "Sambalpur: Modernization of the Golebazar market is progressing at a slow pace, Complaints of inferior substandard quality work",
+      "url": "https://onlinesambalpur.com/?p=7480",
+      "publisher": "Online Sambalpur"
+    },
+    {
+      "title": "Sambalpur: Renewed Demand to Complete Golbazar Market Complex in Sambalpur; Residents Call for Immediate Action",
+      "url": "https://onlinesambalpur.com/?p=17950",
+      "publisher": "Online Sambalpur"
+    }
+  ],
+  "updated": "2026-12-17"
+}
