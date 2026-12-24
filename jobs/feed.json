@@ -177,7 +177,8 @@
       "od": "ବିସ୍ତୃତ ବିଜ୍ଞପ୍ତିରେ ଆଉ ୧୧ଟି ପଦ ଯୋଡ଼ାଯାଇପାରେ କିମ୍ବା ବାଦ୍ ପଡ଼ିପାରେ: ୨ଟି ସମବାୟ ସମିତି ନିରୀକ୍ଷକ ଓ OSSCରେ ୯ଟି କନିଷ୍ଠ ସହାୟକ । ଏଗୁଡ଼ିକ ୧,୧୩୩ ପଦରେ ମିଶିନାହିଁ ।"
      }
     ]
-   }
+   },
+   "notificationPdf": "https://odiapedia.com/notices/ossc-cglre-2026-advt-4674.pdf"
   }
  },
  {
@@ -298,23 +299,53 @@
     "steps": [
      {
       "title": {
-       "en": "Register and pay by 24 December",
-       "od": "୨୪ ଡିସେମ୍ବର ସୁଦ୍ଧା ପଞ୍ଜୀକରଣ ଓ ଦେୟ"
+       "en": "Register by 24 December",
+       "od": "୨୪ ଡିସେମ୍ବର ସୁଦ୍ଧା ପଞ୍ଜୀକରଣ କରନ୍ତୁ"
       },
       "text": {
-       "en": "Open ossc.gov.in and choose Apply Online. Register with a working e-mail and mobile number, then pay the fee if it applies to you.",
-       "od": "ossc.gov.in ଖୋଲି Apply Online ବାଛନ୍ତୁ । ଚାଲୁଥିବା ଇ-ମେଲ୍ ଓ ମୋବାଇଲ୍ ନମ୍ବରରେ ପଞ୍ଜୀକରଣ କରନ୍ତୁ ଏବଂ ଲାଗୁ ହେଲେ ଦେୟ ଦିଅନ୍ତୁ ।"
+       "en": "On ossc.gov.in click APPLY ONLINE. If you are applying to OSSC for the first time choose NEW USER, otherwise Registered User. You get a user ID and password: write them down.",
+       "od": "ossc.gov.in ରେ APPLY ONLINE ଦବାନ୍ତୁ । OSSC ରେ ପ୍ରଥମ ଥର ଆବେଦନ କରୁଥିଲେ NEW USER, ନହେଲେ Registered User ବାଛନ୍ତୁ । ୟୁଜର୍ ଆଇଡି ଓ ପାସୱାର୍ଡ ମିଳିବ; ଲେଖି ରଖନ୍ତୁ ।"
       },
       "url": "https://www.ossc.gov.in/Public/OSSC/Default.aspx"
      },
      {
       "title": {
-       "en": "Submit the form by 28 December",
-       "od": "୨୮ ଡିସେମ୍ବର ସୁଦ୍ଧା ଫର୍ମ ଦାଖଲ"
+       "en": "Upload your photo, signature and thumb impression",
+       "od": "ଫଟୋ, ଦସ୍ତଖତ ଓ ଟିପଚିହ୍ନ ଅପଲୋଡ୍ କରନ୍ତୁ"
       },
       "text": {
-       "en": "Choose your posts in order of preference and check every entry. No printed copy has to be sent.",
-       "od": "ପସନ୍ଦ କ୍ରମରେ ପଦ ବାଛନ୍ତୁ ଓ ସବୁ ତଥ୍ୟ ଯାଞ୍ଚ କରନ୍ତୁ । କୌଣସି ଛପା କପି ପଠାଇବାକୁ ପଡ଼ିବ ନାହିଁ ।"
+       "en": "Use clear scans in the sizes given below. Forms with a blurred photo or signature are rejected.",
+       "od": "ତଳେ ଦିଆଯାଇଥିବା ସାଇଜରେ ସ୍ପଷ୍ଟ ସ୍କାନ୍ ଦିଅନ୍ତୁ । ଅସ୍ପଷ୍ଟ ଫଟୋ କିମ୍ବା ଦସ୍ତଖତ ଥିଲେ ଫର୍ମ ବାତିଲ ହୁଏ ।"
+      }
+     },
+     {
+      "title": {
+       "en": "Pay the fee by 24 December",
+       "od": "୨୪ ଡିସେମ୍ବର ସୁଦ୍ଧା ଫି ଦିଅନ୍ତୁ"
+      },
+      "text": {
+       "en": "₹500 online. SC, ST and PwD candidates pay nothing. The fee is returned to those who sit the first exam.",
+       "od": "ଅନଲାଇନରେ ₹୫୦୦ । SC, ST ଓ ଭିନ୍ନକ୍ଷମ ପ୍ରାର୍ଥୀଙ୍କୁ ଫି ଲାଗିବ ନାହିଁ । ପ୍ରଥମ ପରୀକ୍ଷା ଦେଇଥିବା ପ୍ରାର୍ଥୀଙ୍କୁ ଫି ଫେରସ୍ତ ହେବ ।"
+      }
+     },
+     {
+      "title": {
+       "en": "Fill in the form and choose your posts",
+       "od": "ଫର୍ମ ପୂରଣ କରି ପଦ ବାଛନ୍ତୁ"
+      },
+      "text": {
+       "en": "Copy names and date of birth from your HSC certificate. Put the posts you are eligible for in your order of preference, and choose Odia or English for the exam: that choice cannot be changed later.",
+       "od": "ନାମ ଓ ଜନ୍ମ ତାରିଖ HSC ସାର୍ଟିଫିକେଟ୍ ଅନୁସାରେ ଲେଖନ୍ତୁ । ଯୋଗ୍ୟ ଥିବା ପଦଗୁଡ଼ିକୁ ପସନ୍ଦ କ୍ରମରେ ଦିଅନ୍ତୁ ଏବଂ ପରୀକ୍ଷା ପାଇଁ ଓଡ଼ିଆ କିମ୍ବା ଇଂରାଜୀ ବାଛନ୍ତୁ: ଏହା ପରେ ବଦଳିବ ନାହିଁ ।"
+      }
+     },
+     {
+      "title": {
+       "en": "Submit by 28 December and print it",
+       "od": "୨୮ ଡିସେମ୍ବର ସୁଦ୍ଧା ଦାଖଲ କରି ପ୍ରିଣ୍ଟ ରଖନ୍ତୁ"
+      },
+      "text": {
+       "en": "Check every field first. Keep the printed form for certificate verification. No copy has to be posted to OSSC.",
+       "od": "ପ୍ରଥମେ ସବୁ ତଥ୍ୟ ଯାଞ୍ଚ କରନ୍ତୁ । ସାର୍ଟିଫିକେଟ୍ ଯାଞ୍ଚ ପାଇଁ ପ୍ରିଣ୍ଟ ରଖନ୍ତୁ । OSSC କୁ କୌଣସି କପି ଡାକରେ ପଠାଇବାକୁ ପଡ଼ିବ ନାହିଁ ।"
       }
      },
      {
@@ -323,8 +354,8 @@
        "od": "୩୦ ଡିସେମ୍ବର ସୁଦ୍ଧା ଭୁଲ୍ ସୁଧାରନ୍ତୁ"
       },
       "text": {
-       "en": "The form can be edited online until then.",
-       "od": "ସେ ପର୍ଯ୍ୟନ୍ତ ଫର୍ମ ଅନଲାଇନରେ ସଂଶୋଧନ କରିହେବ ।"
+       "en": "The form can be edited online until then. After that nothing can be changed.",
+       "od": "ସେ ପର୍ଯ୍ୟନ୍ତ ଫର୍ମ ଅନଲାଇନରେ ସଂଶୋଧନ କରିହେବ । ତା'ପରେ କିଛି ବଦଳିବ ନାହିଁ ।"
       }
      }
     ],
@@ -358,6 +389,48 @@
      {
       "en": "Give a valid, active bank account in the form: OSSC sends the fee refund there.",
       "od": "ଫର୍ମରେ ସଠିକ୍ ଓ ସକ୍ରିୟ ବ୍ୟାଙ୍କ ଆକାଉଣ୍ଟ ଦିଅନ୍ତୁ: OSSC ସେଠାକୁ ଦେୟ ଫେରାଇବ ।"
+     }
+    ],
+    "documents": [
+     {
+      "en": "A working e-mail address and mobile number; keep both active until the final result",
+      "od": "ଚାଲୁଥିବା ଇ-ମେଲ୍ ଓ ମୋବାଇଲ୍ ନମ୍ବର; ଚୂଡ଼ାନ୍ତ ଫଳ ପର୍ଯ୍ୟନ୍ତ ଦୁଇଟିଯାକ ଚାଲୁ ରଖନ୍ତୁ"
+     },
+     {
+      "en": "Recent passport size colour photo: JPG, 20 KB to 100 KB",
+      "od": "ନୂଆ ପାସପୋର୍ଟ ସାଇଜ୍ ରଙ୍ଗିନ୍ ଫଟୋ: JPG, ୨୦ KB ରୁ ୧୦୦ KB"
+     },
+     {
+      "en": "Full signature and thumb impression: JPG, up to 20 KB",
+      "od": "ପୂରା ଦସ୍ତଖତ ଓ ଟିପଚିହ୍ନ: JPG, ୨୦ KB ପର୍ଯ୍ୟନ୍ତ"
+     },
+     {
+      "en": "HSC certificate: your name, parents' names and date of birth must match it",
+      "od": "HSC ସାର୍ଟିଫିକେଟ୍: ନାମ, ପିତାମାତାଙ୍କ ନାମ ଓ ଜନ୍ମ ତାରିଖ ଏହା ସହ ମିଶିବା ଦରକାର"
+     },
+     {
+      "en": "Marksheets and certificates for the qualification of your post",
+      "od": "ଆପଣଙ୍କ ପଦର ଯୋଗ୍ୟତା ପାଇଁ ମାର୍କସିଟ୍ ଓ ସାର୍ଟିଫିକେଟ୍"
+     },
+     {
+      "en": "Proof that you passed Odia",
+      "od": "ଓଡ଼ିଆ ପାସ୍ କରିଥିବାର ପ୍ରମାଣ"
+     },
+     {
+      "en": "SC, ST, SEBC: online caste certificate, or the self-declaration in the form. An OBC certificate is not accepted for SEBC",
+      "od": "SC, ST, SEBC: ଅନଲାଇନ୍ ଜାତି ପ୍ରମାଣପତ୍ର, କିମ୍ବା ଫର୍ମରେ ଥିବା ସ୍ୱୟଂ ଘୋଷଣା । SEBC ପାଇଁ OBC ସାର୍ଟିଫିକେଟ୍ ଗ୍ରହଣ ହେବ ନାହିଁ"
+     },
+     {
+      "en": "PwD: UDID disability certificate, PDF, 100 KB to 500 KB",
+      "od": "ଭିନ୍ନକ୍ଷମ: UDID ସାର୍ଟିଫିକେଟ୍, PDF, ୧୦୦ KB ରୁ ୫୦୦ KB"
+     },
+     {
+      "en": "Ex-servicemen: discharge certificate, identity card or PPO. Sports persons: sports identity card. PDF, 100 KB to 500 KB",
+      "od": "ପୂର୍ବତନ ସୈନିକ: ଡିସଚାର୍ଜ ସାର୍ଟିଫିକେଟ୍, ପରିଚୟପତ୍ର କିମ୍ବା PPO । କ୍ରୀଡ଼ାବିତ୍: କ୍ରୀଡ଼ା ପରିଚୟପତ୍ର । PDF, ୧୦୦ KB ରୁ ୫୦୦ KB"
+     },
+     {
+      "en": "Government or PSU employees: No Objection Certificate",
+      "od": "ସରକାରୀ କିମ୍ବା PSU କର୍ମଚାରୀ: ଅନାପତ୍ତି ପ୍ରମାଣପତ୍ର (NOC)"
      }
     ]
    }
@@ -747,23 +820,63 @@
     "steps": [
      {
       "title": {
-       "en": "Register and pay by 4 February 2027",
-       "od": "୪ ଫେବୃଆରୀ ୨୦୨୭ ସୁଦ୍ଧା ପଞ୍ଜୀକରଣ ଓ ଦେୟ"
+       "en": "Wait for the form to open",
+       "od": "ଫର୍ମ ଖୋଲିବା ପର୍ଯ୍ୟନ୍ତ ଅପେକ୍ଷା କରନ୍ତୁ"
       },
       "text": {
-       "en": "From 5 January, open ossc.gov.in and choose Apply Online. Register with a working e-mail and mobile number, then pay the fee if it applies to you.",
-       "od": "୫ ଜାନୁଆରୀରୁ ossc.gov.in ଖୋଲି Apply Online ବାଛନ୍ତୁ । ଚାଲୁଥିବା ଇ-ମେଲ୍ ଓ ମୋବାଇଲ୍ ନମ୍ବରରେ ପଞ୍ଜୀକରଣ କରନ୍ତୁ ଏବଂ ଲାଗୁ ହେଲେ ଦେୟ ଦିଅନ୍ତୁ ।"
+       "en": "It opens on 5 January 2027. Keep the documents below ready.",
+       "od": "ଏହା ୫ ଜାନୁଆରୀ ୨୦୨୭ରେ ଖୋଲିବ । ତଳେ ଥିବା କାଗଜପତ୍ର ପ୍ରସ୍ତୁତ ରଖନ୍ତୁ ।"
+      }
+     },
+     {
+      "title": {
+       "en": "Register by 4 February 2027",
+       "od": "୪ ଫେବୃଆରୀ ୨୦୨୭ ସୁଦ୍ଧା ପଞ୍ଜୀକରଣ କରନ୍ତୁ"
+      },
+      "text": {
+       "en": "On ossc.gov.in click APPLY ONLINE. If you are applying to OSSC for the first time choose NEW USER, otherwise Registered User. You get a user ID and password: write them down.",
+       "od": "ossc.gov.in ରେ APPLY ONLINE ଦବାନ୍ତୁ । OSSC ରେ ପ୍ରଥମ ଥର ଆବେଦନ କରୁଥିଲେ NEW USER, ନହେଲେ Registered User ବାଛନ୍ତୁ । ୟୁଜର୍ ଆଇଡି ଓ ପାସୱାର୍ଡ ମିଳିବ; ଲେଖି ରଖନ୍ତୁ ।"
       },
       "url": "https://www.ossc.gov.in/Public/OSSC/Default.aspx"
      },
      {
       "title": {
-       "en": "Submit the form by 7 February 2027",
-       "od": "୭ ଫେବୃଆରୀ ୨୦୨୭ ସୁଦ୍ଧା ଫର୍ମ ଦାଖଲ"
+       "en": "Upload your photo, signature and thumb impression",
+       "od": "ଫଟୋ, ଦସ୍ତଖତ ଓ ଟିପଚିହ୍ନ ଅପଲୋଡ୍ କରନ୍ତୁ"
       },
       "text": {
-       "en": "You can apply for more than one post if you are eligible; put them in order of preference. The preference is final. No printed copy has to be sent.",
-       "od": "ଯୋଗ୍ୟ ଥିଲେ ଏକାଧିକ ପଦ ପାଇଁ ଆବେଦନ କରିହେବ; ପସନ୍ଦ କ୍ରମରେ ଦିଅନ୍ତୁ । ଏହି ପସନ୍ଦ ଚୂଡ଼ାନ୍ତ । କୌଣସି ଛପା କପି ପଠାଇବାକୁ ପଡ଼ିବ ନାହିଁ ।"
+       "en": "Use clear scans in the sizes given below. Forms with a blurred photo or signature are rejected.",
+       "od": "ତଳେ ଦିଆଯାଇଥିବା ସାଇଜରେ ସ୍ପଷ୍ଟ ସ୍କାନ୍ ଦିଅନ୍ତୁ । ଅସ୍ପଷ୍ଟ ଫଟୋ କିମ୍ବା ଦସ୍ତଖତ ଥିଲେ ଫର୍ମ ବାତିଲ ହୁଏ ।"
+      }
+     },
+     {
+      "title": {
+       "en": "Pay the fee by 4 February 2027",
+       "od": "୪ ଫେବୃଆରୀ ୨୦୨୭ ସୁଦ୍ଧା ଫି ଦିଅନ୍ତୁ"
+      },
+      "text": {
+       "en": "₹500 online. SC, ST and PwD candidates pay nothing. The fee is returned to those who sit the first exam.",
+       "od": "ଅନଲାଇନରେ ₹୫୦୦ । SC, ST ଓ ଭିନ୍ନକ୍ଷମ ପ୍ରାର୍ଥୀଙ୍କୁ ଫି ଲାଗିବ ନାହିଁ । ପ୍ରଥମ ପରୀକ୍ଷା ଦେଇଥିବା ପ୍ରାର୍ଥୀଙ୍କୁ ଫି ଫେରସ୍ତ ହେବ ।"
+      }
+     },
+     {
+      "title": {
+       "en": "Fill in the form and choose your posts",
+       "od": "ଫର୍ମ ପୂରଣ କରି ପଦ ବାଛନ୍ତୁ"
+      },
+      "text": {
+       "en": "Copy names and date of birth from your HSC certificate. Put the posts you are eligible for in your order of preference, and choose Odia or English for the exam: that choice cannot be changed later.",
+       "od": "ନାମ ଓ ଜନ୍ମ ତାରିଖ HSC ସାର୍ଟିଫିକେଟ୍ ଅନୁସାରେ ଲେଖନ୍ତୁ । ଯୋଗ୍ୟ ଥିବା ପଦଗୁଡ଼ିକୁ ପସନ୍ଦ କ୍ରମରେ ଦିଅନ୍ତୁ ଏବଂ ପରୀକ୍ଷା ପାଇଁ ଓଡ଼ିଆ କିମ୍ବା ଇଂରାଜୀ ବାଛନ୍ତୁ: ଏହା ପରେ ବଦଳିବ ନାହିଁ ।"
+      }
+     },
+     {
+      "title": {
+       "en": "Submit by 7 February 2027 and print it",
+       "od": "୭ ଫେବୃଆରୀ ୨୦୨୭ ସୁଦ୍ଧା ଦାଖଲ କରି ପ୍ରିଣ୍ଟ ରଖନ୍ତୁ"
+      },
+      "text": {
+       "en": "Check every field first. Keep the printed form for certificate verification. No copy has to be posted to OSSC.",
+       "od": "ପ୍ରଥମେ ସବୁ ତଥ୍ୟ ଯାଞ୍ଚ କରନ୍ତୁ । ସାର୍ଟିଫିକେଟ୍ ଯାଞ୍ଚ ପାଇଁ ପ୍ରିଣ୍ଟ ରଖନ୍ତୁ । OSSC କୁ କୌଣସି କପି ଡାକରେ ପଠାଇବାକୁ ପଡ଼ିବ ନାହିଁ ।"
       }
      },
      {
@@ -772,8 +885,8 @@
        "od": "୧୦ ଫେବୃଆରୀ ୨୦୨୭ ସୁଦ୍ଧା ଭୁଲ୍ ସୁଧାରନ୍ତୁ"
       },
       "text": {
-       "en": "The form can be edited online until then.",
-       "od": "ସେ ପର୍ଯ୍ୟନ୍ତ ଫର୍ମ ଅନଲାଇନରେ ସଂଶୋଧନ କରିହେବ ।"
+       "en": "The form can be edited online until then. After that nothing can be changed.",
+       "od": "ସେ ପର୍ଯ୍ୟନ୍ତ ଫର୍ମ ଅନଲାଇନରେ ସଂଶୋଧନ କରିହେବ । ତା'ପରେ କିଛି ବଦଳିବ ନାହିଁ ।"
       }
      }
     ],
@@ -807,6 +920,48 @@
      {
       "en": "Give a valid, active bank account in the form: OSSC sends the fee refund there.",
       "od": "ଫର୍ମରେ ସଠିକ୍ ଓ ସକ୍ରିୟ ବ୍ୟାଙ୍କ ଆକାଉଣ୍ଟ ଦିଅନ୍ତୁ: OSSC ସେଠାକୁ ଦେୟ ଫେରାଇବ ।"
+     }
+    ],
+    "documents": [
+     {
+      "en": "A working e-mail address and mobile number; keep both active until the final result",
+      "od": "ଚାଲୁଥିବା ଇ-ମେଲ୍ ଓ ମୋବାଇଲ୍ ନମ୍ବର; ଚୂଡ଼ାନ୍ତ ଫଳ ପର୍ଯ୍ୟନ୍ତ ଦୁଇଟିଯାକ ଚାଲୁ ରଖନ୍ତୁ"
+     },
+     {
+      "en": "Recent passport size colour photo: JPG, 20 KB to 100 KB",
+      "od": "ନୂଆ ପାସପୋର୍ଟ ସାଇଜ୍ ରଙ୍ଗିନ୍ ଫଟୋ: JPG, ୨୦ KB ରୁ ୧୦୦ KB"
+     },
+     {
+      "en": "Full signature and thumb impression: JPG, up to 20 KB",
+      "od": "ପୂରା ଦସ୍ତଖତ ଓ ଟିପଚିହ୍ନ: JPG, ୨୦ KB ପର୍ଯ୍ୟନ୍ତ"
+     },
+     {
+      "en": "HSC certificate: your name, parents' names and date of birth must match it",
+      "od": "HSC ସାର୍ଟିଫିକେଟ୍: ନାମ, ପିତାମାତାଙ୍କ ନାମ ଓ ଜନ୍ମ ତାରିଖ ଏହା ସହ ମିଶିବା ଦରକାର"
+     },
+     {
+      "en": "Marksheets and certificates for the qualification of your post",
+      "od": "ଆପଣଙ୍କ ପଦର ଯୋଗ୍ୟତା ପାଇଁ ମାର୍କସିଟ୍ ଓ ସାର୍ଟିଫିକେଟ୍"
+     },
+     {
+      "en": "Proof that you passed Odia",
+      "od": "ଓଡ଼ିଆ ପାସ୍ କରିଥିବାର ପ୍ରମାଣ"
+     },
+     {
+      "en": "SC, ST, SEBC: online caste certificate, or the self-declaration in the form. An OBC certificate is not accepted for SEBC",
+      "od": "SC, ST, SEBC: ଅନଲାଇନ୍ ଜାତି ପ୍ରମାଣପତ୍ର, କିମ୍ବା ଫର୍ମରେ ଥିବା ସ୍ୱୟଂ ଘୋଷଣା । SEBC ପାଇଁ OBC ସାର୍ଟିଫିକେଟ୍ ଗ୍ରହଣ ହେବ ନାହିଁ"
+     },
+     {
+      "en": "PwD: UDID disability certificate, PDF, 100 KB to 500 KB",
+      "od": "ଭିନ୍ନକ୍ଷମ: UDID ସାର୍ଟିଫିକେଟ୍, PDF, ୧୦୦ KB ରୁ ୫୦୦ KB"
+     },
+     {
+      "en": "Ex-servicemen: discharge certificate, identity card or PPO. Sports persons: sports identity card. PDF, 100 KB to 500 KB",
+      "od": "ପୂର୍ବତନ ସୈନିକ: ଡିସଚାର୍ଜ ସାର୍ଟିଫିକେଟ୍, ପରିଚୟପତ୍ର କିମ୍ବା PPO । କ୍ରୀଡ଼ାବିତ୍: କ୍ରୀଡ଼ା ପରିଚୟପତ୍ର । PDF, ୧୦୦ KB ରୁ ୫୦୦ KB"
+     },
+     {
+      "en": "Government or PSU employees: No Objection Certificate",
+      "od": "ସରକାରୀ କିମ୍ବା PSU କର୍ମଚାରୀ: ଅନାପତ୍ତି ପ୍ରମାଣପତ୍ର (NOC)"
      }
     ]
    }
