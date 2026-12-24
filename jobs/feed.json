@@ -1302,7 +1302,117 @@
    "applyEnd": "2026-04-27",
    "fee": "₹500 online, not for SC, ST and PwD; refunded to those who sit the first exam",
    "examDate": "Physical Measurement and Physical Efficiency Test on 11 and 12 January 2027, from 6 am, at OSAP 7th Battalion Ground, Chandrasekharpur, Bhubaneswar",
-   "note": "7 posts of Civil Defence Instructor / Senior Store Inspector, 2 for women. Shortlisted candidates can download the admission letter for the physical test from ossc.gov.in from 5 January 2027."
+   "note": "7 posts of Civil Defence Instructor / Senior Store Inspector, 2 for women. Shortlisted candidates can download the admission letter for the physical test from ossc.gov.in from 5 January 2027.",
+   "guide": {
+    "summary": {
+     "en": "OSSC is filling 7 posts of Civil Defence Instructor / Senior Store Inspector, 2 of them for women. The written exam is over and 75 candidates were called for the physical tests on 11 and 12 January 2027 in Bhubaneswar.",
+     "od": "OSSC ସିଭିଲ ଡିଫେନ୍ସ ଇନଷ୍ଟ୍ରକ୍ଟର / ସିନିୟର ଷ୍ଟୋର ଇନସ୍ପେକ୍ଟରର ୭ଟି ପଦ ପୂରଣ କରୁଛି; ୨ଟି ମହିଳାଙ୍କ ପାଇଁ । ଲିଖିତ ପରୀକ୍ଷା ସରିଛି ଏବଂ ୭୫ ଜଣଙ୍କୁ ୧୧ ଓ ୧୨ ଜାନୁଆରୀ ୨୦୨୭ରେ ଭୁବନେଶ୍ୱରରେ ଶାରୀରିକ ପରୀକ୍ଷା ପାଇଁ ଡକାଯାଇଛି ।"
+    },
+    "whoCanApply": [
+     {
+      "en": "Bachelor's degree in any discipline, with basic computer skill",
+      "od": "ଯେକୌଣସି ବିଷୟରେ ସ୍ନାତକ ଏବଂ ମୌଳିକ କମ୍ପ୍ୟୁଟର ଦକ୍ଷତା"
+     },
+     {
+      "en": "Age 21 to 32 years as on 1 January 2025; 5 years more for SEBC, SC, ST and women",
+      "od": "୧ ଜାନୁଆରୀ ୨୦୨୫ ସୁଦ୍ଧା ବୟସ ୨୧ରୁ ୩୨ ବର୍ଷ; SEBC, SC, ST ଓ ମହିଳାଙ୍କୁ ଆଉ ୫ ବର୍ଷ"
+     },
+     {
+      "en": "Must read, write and speak Odia, and have passed it at Middle School level or by one of the other proofs in the advertisement",
+      "od": "ଓଡ଼ିଆ ପଢ଼ି, ଲେଖି ଓ କହି ଜାଣିଥିବେ ଏବଂ ମଧ୍ୟ ବିଦ୍ୟାଳୟ ସ୍ତରରେ କିମ୍ବା ବିଜ୍ଞପ୍ତିର ଅନ୍ୟ ପ୍ରମାଣ ଅନୁସାରେ ପାସ୍ କରିଥିବେ"
+     }
+    ],
+    "keyDates": [
+     {
+      "label": {
+       "en": "Admission letter from",
+       "od": "ପ୍ରବେଶ ପତ୍ର"
+      },
+      "date": "2027-01-05",
+      "text": {
+       "en": "5 January 2027, on ossc.gov.in",
+       "od": "୫ ଜାନୁଆରୀ ୨୦୨୭ରୁ ossc.gov.in ରେ"
+      }
+     },
+     {
+      "label": {
+       "en": "Physical tests",
+       "od": "ଶାରୀରିକ ପରୀକ୍ଷା"
+      },
+      "date": "2027-01-11",
+      "text": {
+       "en": "11 and 12 January 2027, from 6 am",
+       "od": "୧୧ ଓ ୧୨ ଜାନୁଆରୀ ୨୦୨୭, ସକାଳ ୬ଟାରୁ"
+      }
+     }
+    ],
+    "documents": [
+     {
+      "en": "Admission letter for the test or verification, printed from ossc.gov.in",
+      "od": "ossc.gov.in ରୁ ପ୍ରିଣ୍ଟ କରାଯାଇଥିବା ପ୍ରବେଶ ପତ୍ର"
+     },
+     {
+      "en": "Original photo identity card, such as Aadhaar, voter card, PAN or driving licence",
+      "od": "ମୂଳ ଫଟୋ ପରିଚୟପତ୍ର: ଆଧାର, ଭୋଟର କାର୍ଡ, PAN କିମ୍ବା ଡ୍ରାଇଭିଂ ଲାଇସେନ୍ସ"
+     },
+     {
+      "en": "Original certificates and marksheets, with self-attested copies",
+      "od": "ମୂଳ ସାର୍ଟିଫିକେଟ୍ ଓ ମାର୍କସିଟ୍ ଏବଂ ସ୍ୱ-ପ୍ରମାଣିତ କପି"
+     },
+     {
+      "en": "Caste, disability or ex-serviceman certificate, if you claimed it",
+      "od": "ଦାବି କରିଥିଲେ ଜାତି, ଭିନ୍ନକ୍ଷମ କିମ୍ବା ପୂର୍ବତନ ସୈନିକ ପ୍ରମାଣପତ୍ର"
+     },
+     {
+      "en": "No Objection Certificate, if you work for the government or a PSU",
+      "od": "ସରକାର କିମ୍ବା PSU ରେ କାମ କରୁଥିଲେ ଅନାପତ୍ତି ପ୍ରମାଣପତ୍ର"
+     },
+     {
+      "en": "A signed print of your online application form",
+      "od": "ଅନଲାଇନ୍ ଆବେଦନ ଫର୍ମର ଦସ୍ତଖତ କରାଯାଇଥିବା ପ୍ରିଣ୍ଟ"
+     }
+    ],
+    "selection": [
+     {
+      "en": "Written exam: 150 questions, 150 marks, 180 minutes (over)",
+      "od": "ଲିଖିତ ପରୀକ୍ଷା: ୧୫୦ ପ୍ରଶ୍ନ, ୧୫୦ ମାର୍କ, ୧୮୦ ମିନିଟ୍ (ସରିଛି)"
+     },
+     {
+      "en": "Measurement, men: UR and SEBC 168 cm, 55 kg, chest 79 cm and 84 cm expanded; SC and ST 163 cm, 50 kg, chest 76 cm and 81 cm expanded",
+      "od": "ଶାରୀରିକ ମାପ, ପୁରୁଷ: UR ଓ SEBC ୧୬୮ ସେମି, ୫୫ କେଜି, ଛାତି ୭୯ ସେମି ଓ ଫୁଲାଇଲେ ୮୪ ସେମି; SC ଓ ST ୧୬୩ ସେମି, ୫୦ କେଜି, ଛାତି ୭୬ ସେମି ଓ ଫୁଲାଇଲେ ୮୧ ସେମି"
+     },
+     {
+      "en": "Measurement, women: UR and SEBC 155 cm, 47.5 kg; SC and ST 150 cm, 45 kg",
+      "od": "ଶାରୀରିକ ମାପ, ମହିଳା: UR ଓ SEBC ୧୫୫ ସେମି, ୪୭.୫ କେଜି; SC ଓ ST ୧୫୦ ସେମି, ୪୫ କେଜି"
+     },
+     {
+      "en": "Efficiency, men: 1.6 km run in 8 minutes and a long jump of 3.66 metres in three attempts",
+      "od": "ଦକ୍ଷତା, ପୁରୁଷ: ୮ ମିନିଟରେ ୧.୬ କିମି ଦୌଡ଼ ଓ ତିନି ଥରରେ ୩.୬୬ ମିଟର ଲମ୍ବ ଡିଆଁ"
+     },
+     {
+      "en": "Efficiency, women: 1.6 km run in 10 minutes and a long jump of 2.77 metres in three attempts",
+      "od": "ଦକ୍ଷତା, ମହିଳା: ୧୦ ମିନିଟରେ ୧.୬ କିମି ଦୌଡ଼ ଓ ତିନି ଥରରେ ୨.୭୭ ମିଟର ଲମ୍ବ ଡିଆଁ"
+     },
+     {
+      "en": "The physical tests only have to be passed; they carry no marks. Those who pass both are called for certificate verification",
+      "od": "ଶାରୀରିକ ପରୀକ୍ଷାରେ କେବଳ ପାସ୍ କରିବା ଦରକାର; ମାର୍କ ମିଳେ ନାହିଁ । ଦୁଇଟିଯାକ ପାସ୍ କଲେ ସାର୍ଟିଫିକେଟ୍ ଯାଞ୍ଚ ପାଇଁ ଡକାଯିବ"
+     }
+    ],
+    "pay": {
+     "en": "Pay Matrix Level 9, Cell 1 of the ORSP Rules, 2017",
+     "od": "ORSP ନିୟମ ୨୦୧୭ ର ଲେଭଲ ୯, ସେଲ୍ ୧"
+    },
+    "watch": [
+     {
+      "en": "If you miss any stage, your candidature is cancelled",
+      "od": "କୌଣସି ପର୍ଯ୍ୟାୟରେ ଅନୁପସ୍ଥିତ ରହିଲେ ପ୍ରାର୍ଥୀତ୍ୱ ବାତିଲ ହେବ"
+     },
+     {
+      "en": "You sign an undertaking that you are responsible for any injury in the test",
+      "od": "ପରୀକ୍ଷାରେ ଆଘାତ ଲାଗିଲେ ନିଜେ ଦାୟୀ ବୋଲି ଅଙ୍ଗୀକାରପତ୍ର ଦେବାକୁ ହେବ"
+     }
+    ]
+   }
   }
  },
  {
@@ -1317,7 +1427,91 @@
    "applyEnd": "2026-07-02",
    "fee": "₹500 online, not for SC, ST and PwD; refunded to those who sit the first exam",
    "examDate": "Preliminary exam held; tentative answer key and objection link published on 30 October 2026. Main exam date to be announced",
-   "note": "709 posts, 233 for women: 606 Junior Engineer (Civil), 66 Tracer, 23 Architectural Assistant, 7 Junior Draughtsman and 7 in Information and Public Relations. The count includes the 63 Tracer posts OSSC added on 30 May 2026."
+   "note": "709 posts, 233 for women: 606 Junior Engineer (Civil), 66 Tracer, 23 Architectural Assistant, 7 Junior Draughtsman and 7 in Information and Public Relations. The count includes the 63 Tracer posts OSSC added on 30 May 2026.",
+   "guide": {
+    "summary": {
+     "en": "OSSC is filling 709 technical posts, 233 for women; 606 are Junior Engineer (Civil). The preliminary exam is over and the tentative answer key came on 30 October 2026. The main technical paper is next.",
+     "od": "OSSC ୭୦୯ଟି ବୈଷୟିକ ପଦ ପୂରଣ କରୁଛି, ୨୩୩ଟି ମହିଳାଙ୍କ ପାଇଁ; ୬୦୬ଟି ଜୁନିୟର ଇଞ୍ଜିନିୟର (ସିଭିଲ) । ପ୍ରାରମ୍ଭିକ ପରୀକ୍ଷା ସରିଛି ଏବଂ ଅସ୍ଥାୟୀ ଉତ୍ତର ସୂଚୀ ୩୦ ଅକ୍ଟୋବର ୨୦୨୬ରେ ବାହାରିଛି । ଏହାପରେ ମୁଖ୍ୟ ବୈଷୟିକ ପରୀକ୍ଷା ।"
+    },
+    "whoCanApply": [
+     {
+      "en": "Junior Engineer (606): Diploma in Civil Engineering",
+      "od": "ଜୁନିୟର ଇଞ୍ଜିନିୟର (୬୦୬): ସିଭିଲ ଇଞ୍ଜିନିୟରିଂ ଡିପ୍ଲୋମା"
+     },
+     {
+      "en": "Architectural Assistant (23): Diploma in Architectural Assistantship",
+      "od": "ଆର୍କିଟେକ୍ଚରାଲ ଆସିଷ୍ଟାଣ୍ଟ (୨୩): ଆର୍କିଟେକ୍ଚରାଲ ଆସିଷ୍ଟାଣ୍ଟସିପ୍ ଡିପ୍ଲୋମା"
+     },
+     {
+      "en": "Tracer (66) and Junior Draughtsman (7): HSC with an NTC in Draughtsman (Civil)",
+      "od": "ଟ୍ରେସର (୬୬) ଓ ଜୁନିୟର ଡ୍ରାଫ୍ଟସମ୍ୟାନ୍ (୭): HSC ଓ ଡ୍ରାଫ୍ଟସମ୍ୟାନ୍ (ସିଭିଲ) NTC"
+     },
+     {
+      "en": "Information and Public Relations posts (7): +2 with a diploma in the trade",
+      "od": "ସୂଚନା ଓ ଲୋକସମ୍ପର୍କ ପଦ (୭): +୨ ଓ ସମ୍ପୃକ୍ତ ବିଷୟରେ ଡିପ୍ଲୋମା"
+     },
+     {
+      "en": "Age 21 to 42 years as on 1 January 2025; 5 years more for SEBC, SC, ST and women",
+      "od": "୧ ଜାନୁଆରୀ ୨୦୨୫ ସୁଦ୍ଧା ବୟସ ୨୧ରୁ ୪୨ ବର୍ଷ; SEBC, SC, ST ଓ ମହିଳାଙ୍କୁ ଆଉ ୫ ବର୍ଷ"
+     },
+     {
+      "en": "Must read, write and speak Odia, and have passed it at Middle School level or by one of the other proofs in the advertisement",
+      "od": "ଓଡ଼ିଆ ପଢ଼ି, ଲେଖି ଓ କହି ଜାଣିଥିବେ ଏବଂ ମଧ୍ୟ ବିଦ୍ୟାଳୟ ସ୍ତରରେ କିମ୍ବା ବିଜ୍ଞପ୍ତିର ଅନ୍ୟ ପ୍ରମାଣ ଅନୁସାରେ ପାସ୍ କରିଥିବେ"
+     }
+    ],
+    "documents": [
+     {
+      "en": "Admission letter for the test or verification, printed from ossc.gov.in",
+      "od": "ossc.gov.in ରୁ ପ୍ରିଣ୍ଟ କରାଯାଇଥିବା ପ୍ରବେଶ ପତ୍ର"
+     },
+     {
+      "en": "Original photo identity card, such as Aadhaar, voter card, PAN or driving licence",
+      "od": "ମୂଳ ଫଟୋ ପରିଚୟପତ୍ର: ଆଧାର, ଭୋଟର କାର୍ଡ, PAN କିମ୍ବା ଡ୍ରାଇଭିଂ ଲାଇସେନ୍ସ"
+     },
+     {
+      "en": "Original certificates and marksheets, with self-attested copies",
+      "od": "ମୂଳ ସାର୍ଟିଫିକେଟ୍ ଓ ମାର୍କସିଟ୍ ଏବଂ ସ୍ୱ-ପ୍ରମାଣିତ କପି"
+     },
+     {
+      "en": "Caste, disability or ex-serviceman certificate, if you claimed it",
+      "od": "ଦାବି କରିଥିଲେ ଜାତି, ଭିନ୍ନକ୍ଷମ କିମ୍ବା ପୂର୍ବତନ ସୈନିକ ପ୍ରମାଣପତ୍ର"
+     },
+     {
+      "en": "No Objection Certificate, if you work for the government or a PSU",
+      "od": "ସରକାର କିମ୍ବା PSU ରେ କାମ କରୁଥିଲେ ଅନାପତ୍ତି ପ୍ରମାଣପତ୍ର"
+     },
+     {
+      "en": "A signed print of your online application form",
+      "od": "ଅନଲାଇନ୍ ଆବେଦନ ଫର୍ମର ଦସ୍ତଖତ କରାଯାଇଥିବା ପ୍ରିଣ୍ଟ"
+     }
+    ],
+    "selection": [
+     {
+      "en": "Preliminary: 150 marks in 150 minutes, 0.25 mark cut for a wrong answer (over)",
+      "od": "ପ୍ରାରମ୍ଭିକ: ୧୫୦ ମିନିଟରେ ୧୫୦ ମାର୍କ, ଭୁଲ୍ ଉତ୍ତରରେ ୦.୨୫ ମାର୍କ କଟେ (ସରିଛି)"
+     },
+     {
+      "en": "About 5 times the vacancies go to the main exam, 10 times where a category has fewer than ten posts",
+      "od": "ପଦ ସଂଖ୍ୟାର ପ୍ରାୟ ୫ ଗୁଣ ମୁଖ୍ୟ ପରୀକ୍ଷାକୁ ଯିବେ; ଯେଉଁ ବର୍ଗରେ ଦଶରୁ କମ୍ ପଦ, ସେଠାରେ ୧୦ ଗୁଣ"
+     },
+     {
+      "en": "Main: one technical paper of 200 marks in 2 hours, on the subjects of your post",
+      "od": "ମୁଖ୍ୟ: ଆପଣଙ୍କ ପଦର ବିଷୟ ଉପରେ ଗୋଟିଏ ବୈଷୟିକ ପେପର, ୨ ଘଣ୍ଟାରେ ୨୦୦ ମାର୍କ"
+     },
+     {
+      "en": "Certificate verification for 1.5 times the vacancies, on the marks of the main paper",
+      "od": "ମୁଖ୍ୟ ପରୀକ୍ଷାର ମାର୍କ ଅନୁସାରେ ପଦ ସଂଖ୍ୟାର ୧.୫ ଗୁଣଙ୍କ ସାର୍ଟିଫିକେଟ୍ ଯାଞ୍ଚ"
+     },
+     {
+      "en": "Both exams are in Odia and English; the choice made in the form cannot be changed",
+      "od": "ଦୁଇଟି ପରୀକ୍ଷା ଓଡ଼ିଆ ଓ ଇଂରାଜୀରେ ହୁଏ; ଫର୍ମରେ ଦିଆଯାଇଥିବା ପସନ୍ଦ ବଦଳିବ ନାହିଁ"
+     }
+    ],
+    "pay": {
+     "en": "Level 9 of the ORSP Rules, 2017 for most posts; Level 8 for Junior Draughtsman and Level 5 for Tracer",
+     "od": "ଅଧିକାଂଶ ପଦ ପାଇଁ ORSP ନିୟମ ୨୦୧୭ ର ଲେଭଲ ୯; ଜୁନିୟର ଡ୍ରାଫ୍ଟସମ୍ୟାନ୍ ଲେଭଲ ୮ ଓ ଟ୍ରେସର ଲେଭଲ ୫"
+    }
+   }
   }
  },
  {
@@ -1332,7 +1526,66 @@
    "applyEnd": "2026-03-04",
    "fee": "₹500 online, not for SC, ST and PwD; refunded to those who sit the first exam",
    "examDate": "Final result out: list of recommended candidates published on 7 November 2026. Marks can be seen on ossc.gov.in from 23 December 2026 to 6 January 2027",
-   "note": "102 posts, 32 for women: 53 Teacher Educator, 21 Physical Education Instructor and 28 Art Education Instructor. Candidates can see their marks under Result/Marks on ossc.gov.in until 6 January 2027."
+   "note": "102 posts, 32 for women: 53 Teacher Educator, 21 Physical Education Instructor and 28 Art Education Instructor. Candidates can see their marks under Result/Marks on ossc.gov.in until 6 January 2027.",
+   "guide": {
+    "summary": {
+     "en": "OSSC filled 102 posts in teacher training: 53 Teacher Educator, 21 Physical Education Instructor and 28 Art Education Instructor. The list of selected candidates came out on 7 November 2026.",
+     "od": "OSSC ଶିକ୍ଷକ ଶିକ୍ଷା ପାଇଁ ୧୦୨ଟି ପଦ ପୂରଣ କଲା: ୫୩ ଟିଚର ଏଜୁକେଟର, ୨୧ ଶାରୀରିକ ଶିକ୍ଷା ଓ ୨୮ କଳା ଶିକ୍ଷା ଇନଷ୍ଟ୍ରକ୍ଟର । ମନୋନୀତ ପ୍ରାର୍ଥୀଙ୍କ ତାଲିକା ୭ ନଭେମ୍ବର ୨୦୨୬ରେ ବାହାରିଥିଲା ।"
+    },
+    "whoCanApply": [
+     {
+      "en": "Teacher Educator: master's degree in the subject and M.Ed., 50% marks in each (Foundation Course has its own list)",
+      "od": "ଟିଚର ଏଜୁକେଟର: ବିଷୟରେ ସ୍ନାତକୋତ୍ତର ଓ M.Ed., ଉଭୟରେ ୫୦% ମାର୍କ (ଫାଉଣ୍ଡେସନ୍ କୋର୍ସର ଅଲଗା ତାଲିକା)"
+     },
+     {
+      "en": "Physical Education Instructor: M.P.Ed. with 50% marks",
+      "od": "ଶାରୀରିକ ଶିକ୍ଷା ଇନଷ୍ଟ୍ରକ୍ଟର: ୫୦% ମାର୍କ ସହ M.P.Ed."
+     },
+     {
+      "en": "Art Education Instructor: master's in Fine, Visual or Performing Arts with 50% marks",
+      "od": "କଳା ଶିକ୍ଷା ଇନଷ୍ଟ୍ରକ୍ଟର: ୫୦% ମାର୍କ ସହ ଚାରୁକଳା, ଦୃଶ୍ୟକଳା କିମ୍ବା ପରିବେଷଣ କଳାରେ ସ୍ନାତକୋତ୍ତର"
+     },
+     {
+      "en": "Age 21 to 42 years as on 1 January 2025; 5 years more for SEBC, SC, ST and women",
+      "od": "୧ ଜାନୁଆରୀ ୨୦୨୫ ସୁଦ୍ଧା ବୟସ ୨୧ରୁ ୪୨ ବର୍ଷ; SEBC, SC, ST ଓ ମହିଳାଙ୍କୁ ଆଉ ୫ ବର୍ଷ"
+     },
+     {
+      "en": "Must read, write and speak Odia, and have passed it at Middle School level or by one of the other proofs in the advertisement",
+      "od": "ଓଡ଼ିଆ ପଢ଼ି, ଲେଖି ଓ କହି ଜାଣିଥିବେ ଏବଂ ମଧ୍ୟ ବିଦ୍ୟାଳୟ ସ୍ତରରେ କିମ୍ବା ବିଜ୍ଞପ୍ତିର ଅନ୍ୟ ପ୍ରମାଣ ଅନୁସାରେ ପାସ୍ କରିଥିବେ"
+     }
+    ],
+    "keyDates": [
+     {
+      "label": {
+       "en": "Marks can be seen until",
+       "od": "ମାର୍କ ଦେଖିବାର ଶେଷ ତାରିଖ"
+      },
+      "date": "2027-01-06",
+      "text": {
+       "en": "6 January 2027",
+       "od": "୬ ଜାନୁଆରୀ ୨୦୨୭"
+      }
+     }
+    ],
+    "selection": [
+     {
+      "en": "Preliminary exam: 150 marks; about 6 times the vacancies went to the main exam",
+      "od": "ପ୍ରାରମ୍ଭିକ ପରୀକ୍ଷା: ୧୫୦ ମାର୍କ; ପଦ ସଂଖ୍ୟାର ପ୍ରାୟ ୬ ଗୁଣ ମୁଖ୍ୟ ପରୀକ୍ଷାକୁ ଗଲେ"
+     },
+     {
+      "en": "Main exam: technical paper of 200 marks, held on 10 and 11 August 2026",
+      "od": "ମୁଖ୍ୟ ପରୀକ୍ଷା: ୨୦୦ ମାର୍କର ବୈଷୟିକ ପେପର, ୧୦ ଓ ୧୧ ଅଗଷ୍ଟ ୨୦୨୬ରେ ହୋଇଥିଲା"
+     },
+     {
+      "en": "Certificate verification: 29, 30 and 31 October 2026",
+      "od": "ସାର୍ଟିଫିକେଟ୍ ଯାଞ୍ଚ: ୨୯, ୩୦ ଓ ୩୧ ଅକ୍ଟୋବର ୨୦୨୬"
+     }
+    ],
+    "pay": {
+     "en": "Level 9 of the ORSP Rules, 2017: ₹35,400 to ₹1,12,400",
+     "od": "ORSP ନିୟମ ୨୦୧୭ ର ଲେଭଲ ୯: ₹୩୫,୪୦୦ ରୁ ₹୧,୧୨,୪୦୦"
+    }
+   }
   }
  },
  {
@@ -1341,7 +1594,31 @@
   "job": {
    "org": "OSSC",
    "examDate": "Final result out: OSSC published the merit list of 1,578 recommended candidates on 14 December 2026",
-   "note": "Phases III and IV of certificate verification are over. The merit list of 1,578 candidates is on ossc.gov.in."
+   "note": "Phases III and IV of certificate verification are over. The merit list of 1,578 candidates is on ossc.gov.in.",
+   "guide": {
+    "summary": {
+     "en": "The 2025 round of OSSC CGL is over. OSSC published the list of 1,578 recommended candidates on 14 December 2026. The next round, CGL 2026 with 1,133 posts, is already advertised.",
+     "od": "OSSC CGL ୨୦୨୫ ସରିଛି । OSSC ୧୪ ଡିସେମ୍ବର ୨୦୨୬ରେ ୧,୫୭୮ ଜଣ ମନୋନୀତ ପ୍ରାର୍ଥୀଙ୍କ ତାଲିକା ପ୍ରକାଶ କଲା । ପରବର୍ତ୍ତୀ CGL ୨୦୨୬ ରେ ୧,୧୩୩ଟି ପଦ ପାଇଁ ବିଜ୍ଞପ୍ତି ବାହାରିଛି ।"
+    },
+    "selection": [
+     {
+      "en": "Preliminary exam: 19 April 2026; 8,037 candidates went to the main exam",
+      "od": "ପ୍ରାରମ୍ଭିକ ପରୀକ୍ଷା: ୧୯ ଏପ୍ରିଲ ୨୦୨୬; ୮,୦୩୭ ଜଣ ମୁଖ୍ୟ ପରୀକ୍ଷାକୁ ଗଲେ"
+     },
+     {
+      "en": "Main papers in language and General Studies, Mathematics Test and Computer Skill Test: 7 and 8 July 2026",
+      "od": "ଭାଷା ଓ ସାଧାରଣ ଜ୍ଞାନ ମୁଖ୍ୟ ପେପର, ଗଣିତ ପରୀକ୍ଷା ଓ କମ୍ପ୍ୟୁଟର ଦକ୍ଷତା ପରୀକ୍ଷା: ୭ ଓ ୮ ଜୁଲାଇ ୨୦୨୬"
+     },
+     {
+      "en": "Certificate verification: 2,431 candidates were called, in four phases",
+      "od": "ସାର୍ଟିଫିକେଟ୍ ଯାଞ୍ଚ: ୨,୪୩୧ ଜଣଙ୍କୁ ଚାରି ପର୍ଯ୍ୟାୟରେ ଡକାଗଲା"
+     },
+     {
+      "en": "Merit list of 1,578 candidates: 14 December 2026",
+      "od": "୧,୫୭୮ ଜଣଙ୍କ ମେଧା ତାଲିକା: ୧୪ ଡିସେମ୍ବର ୨୦୨୬"
+     }
+    ]
+   }
   }
  }
 ]
