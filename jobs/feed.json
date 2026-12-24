@@ -1427,6 +1427,49 @@
       "en": "You sign an undertaking that you are responsible for any injury in the test",
       "od": "ପରୀକ୍ଷାରେ ଆଘାତ ଲାଗିଲେ ନିଜେ ଦାୟୀ ବୋଲି ଅଙ୍ଗୀକାରପତ୍ର ଦେବାକୁ ହେବ"
      }
+    ],
+    "steps": [
+     {
+      "title": {
+       "en": "Find your name in the list of 75",
+       "od": "୭୫ ଜଣଙ୍କ ତାଲିକାରେ ନାମ ଦେଖନ୍ତୁ"
+      },
+      "text": {
+       "en": "OSSC published it on 12 October 2026.",
+       "od": "OSSC ଏହା ୧୨ ଅକ୍ଟୋବର ୨୦୨୬ରେ ପ୍ରକାଶ କରିଥିଲା ।"
+      },
+      "url": "https://www.ossc.gov.in/Public/OSSC/Default.aspx"
+     },
+     {
+      "title": {
+       "en": "Download the admission letter from 5 January",
+       "od": "୫ ଜାନୁଆରୀରୁ ପ୍ରବେଶ ପତ୍ର ଡାଉନଲୋଡ୍ କରନ୍ତୁ"
+      },
+      "text": {
+       "en": "It says which day and at what time you must report.",
+       "od": "କେଉଁ ଦିନ ଓ କେତେବେଳେ ପହଞ୍ଚିବେ, ସେଥିରେ ଥିବ ।"
+      }
+     },
+     {
+      "title": {
+       "en": "Practise the run and the long jump",
+       "od": "ଦୌଡ଼ ଓ ଲମ୍ବ ଡିଆଁ ଅଭ୍ୟାସ କରନ୍ତୁ"
+      },
+      "text": {
+       "en": "Time yourself over 1.6 km, and check your height and weight against the figures below.",
+       "od": "୧.୬ କିମି ଦୌଡ଼ର ସମୟ ମାପନ୍ତୁ ଏବଂ ତଳେ ଥିବା ଉଚ୍ଚତା ଓ ଓଜନ ସହ ନିଜର ମିଳାନ୍ତୁ ।"
+      }
+     },
+     {
+      "title": {
+       "en": "Reach OSAP 7th Battalion Ground by 6 am",
+       "od": "ସକାଳ ୬ଟା ସୁଦ୍ଧା OSAP ସପ୍ତମ ବାଟାଲିଅନ ପଡ଼ିଆରେ ପହଞ୍ଚନ୍ତୁ"
+      },
+      "text": {
+       "en": "It is at Chandrasekharpur, Bhubaneswar.",
+       "od": "ଏହା ଚନ୍ଦ୍ରଶେଖରପୁର, ଭୁବନେଶ୍ୱରରେ ଅଛି ।"
+      }
+     }
     ]
    }
   }
@@ -1526,7 +1569,30 @@
     "pay": {
      "en": "Level 9 of the ORSP Rules, 2017 for most posts; Level 8 for Junior Draughtsman and Level 5 for Tracer",
      "od": "ଅଧିକାଂଶ ପଦ ପାଇଁ ORSP ନିୟମ ୨୦୧୭ ର ଲେଭଲ ୯; ଜୁନିୟର ଡ୍ରାଫ୍ଟସମ୍ୟାନ୍ ଲେଭଲ ୮ ଓ ଟ୍ରେସର ଲେଭଲ ୫"
-    }
+    },
+    "steps": [
+     {
+      "title": {
+       "en": "Watch for the final answer key and the Prelims result",
+       "od": "ଚୂଡ଼ାନ୍ତ ଉତ୍ତର ସୂଚୀ ଓ ପ୍ରାରମ୍ଭିକ ଫଳ ଉପରେ ନଜର ରଖନ୍ତୁ"
+      },
+      "text": {
+       "en": "OSSC puts both on its home page. The main exam date is not announced yet.",
+       "od": "OSSC ଦୁଇଟିଯାକ ନିଜ ୱେବସାଇଟରେ ଦିଏ । ମୁଖ୍ୟ ପରୀକ୍ଷାର ତାରିଖ ଏପର୍ଯ୍ୟନ୍ତ ଘୋଷଣା ହୋଇନାହିଁ ।"
+      },
+      "url": "https://www.ossc.gov.in/Public/OSSC/Default.aspx"
+     },
+     {
+      "title": {
+       "en": "Start the technical paper now",
+       "od": "ବୈଷୟିକ ପେପରର ପ୍ରସ୍ତୁତି ଏବେ ଆରମ୍ଭ କରନ୍ତୁ"
+      },
+      "text": {
+       "en": "It decides who is called for certificate verification. Our civil engineering lessons are linked further down this page.",
+       "od": "ଏହି ପେପର ଅନୁସାରେ ସାର୍ଟିଫିକେଟ୍ ଯାଞ୍ଚ ପାଇଁ ଡକାଯାଏ । ଆମର ସିଭିଲ ଇଞ୍ଜିନିୟରିଂ ପାଠ ଏହି ପୃଷ୍ଠାରେ ତଳେ ଅଛି ।"
+      }
+     }
+    ]
    }
   }
  },
@@ -1600,7 +1666,30 @@
     "pay": {
      "en": "Level 9 of the ORSP Rules, 2017: ₹35,400 to ₹1,12,400",
      "od": "ORSP ନିୟମ ୨୦୧୭ ର ଲେଭଲ ୯: ₹୩୫,୪୦୦ ରୁ ₹୧,୧୨,୪୦୦"
-    }
+    },
+    "steps": [
+     {
+      "title": {
+       "en": "See your marks by 6 January 2027",
+       "od": "୬ ଜାନୁଆରୀ ୨୦୨୭ ସୁଦ୍ଧା ନିଜ ମାର୍କ ଦେଖନ୍ତୁ"
+      },
+      "text": {
+       "en": "Open Result/Marks on ossc.gov.in.",
+       "od": "ossc.gov.in ରେ Result/Marks ଖୋଲନ୍ତୁ ।"
+      },
+      "url": "https://www.ossc.gov.in/Public/OSSC/Default.aspx"
+     },
+     {
+      "title": {
+       "en": "Not selected? Prepare for the next round",
+       "od": "ମନୋନୀତ ହୋଇନାହାନ୍ତି? ପରବର୍ତ୍ତୀ ପରୀକ୍ଷା ପାଇଁ ପ୍ରସ୍ତୁତ ହୁଅନ୍ତୁ"
+      },
+      "text": {
+       "en": "OSSC has not announced it yet. The study plan and an official past paper are linked further down this page.",
+       "od": "OSSC ଏହା ଏପର୍ଯ୍ୟନ୍ତ ଘୋଷଣା କରିନାହିଁ । ପଢ଼ିବା ଯୋଜନା ଓ ପୁରୁଣା ସରକାରୀ ପ୍ରଶ୍ନପତ୍ର ଏହି ପୃଷ୍ଠାରେ ତଳେ ଅଛି ।"
+      }
+     }
+    ]
    }
   }
  },
@@ -1632,6 +1721,29 @@
      {
       "en": "Merit list of 1,578 candidates: 14 December 2026",
       "od": "୧,୫୭୮ ଜଣଙ୍କ ମେଧା ତାଲିକା: ୧୪ ଡିସେମ୍ବର ୨୦୨୬"
+     }
+    ],
+    "steps": [
+     {
+      "title": {
+       "en": "Check your roll number in the merit list",
+       "od": "ମେଧା ତାଲିକାରେ ନିଜ ରୋଲ ନମ୍ବର ଦେଖନ୍ତୁ"
+      },
+      "text": {
+       "en": "The list is among the notices on ossc.gov.in, dated 14 December 2026.",
+       "od": "ଏହି ତାଲିକା ossc.gov.in ର ବିଜ୍ଞପ୍ତି ମଧ୍ୟରେ ଅଛି, ତାରିଖ ୧୪ ଡିସେମ୍ବର ୨୦୨୬ ।"
+      },
+      "url": "https://www.ossc.gov.in/Public/OSSC/Default.aspx"
+     },
+     {
+      "title": {
+       "en": "Not selected? Prepare for CGL 2026",
+       "od": "ମନୋନୀତ ହୋଇନାହାନ୍ତି? CGL ୨୦୨୬ ପାଇଁ ପ୍ରସ୍ତୁତ ହୁଅନ୍ତୁ"
+      },
+      "text": {
+       "en": "See the CGL 2026 job page on Odiapedia, and the study plan, mocks and past papers further down this page.",
+       "od": "Odiapedia ରେ CGL ୨୦୨୬ ଚାକିରି ପୃଷ୍ଠା ଦେଖନ୍ତୁ; ପଢ଼ିବା ଯୋଜନା, ମକ୍ ଓ ପୁରୁଣା ପ୍ରଶ୍ନପତ୍ର ଏହି ପୃଷ୍ଠାରେ ତଳେ ଅଛି ।"
+      }
      }
     ]
    }
