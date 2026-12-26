@@ -1,0 +1,88 @@
+{
+  "day": "2026-12-23",
+  "items": [
+    {
+      "scope": "national",
+      "category": "Sports",
+      "headline": {
+        "en": "Maharashtra wins the Khelo India Youth Games for the fourth year running",
+        "od": "ଲଗାତାର ଚତୁର୍ଥ ଥର ଖେଲୋ ଇଣ୍ଡିଆ ଯୁବ କ୍ରୀଡ଼ା ଜିତିଲା ମହାରାଷ୍ଟ୍ର"
+      },
+      "what": {
+        "en": "The 8th Khelo India Youth Games ended in Hyderabad on 22 December 2026 with Maharashtra winning the overall title for the fourth consecutive time with 143 medals (58 gold, 35 silver, 50 bronze). Haryana (49 gold) was second and Rajasthan (22 gold) third. President Droupadi Murmu was chief guest at the closing ceremony.",
+        "od": "ଡିସେମ୍ବର ୨୨, ୨୦୨୬ରେ ହାଇଦ୍ରାବାଦରେ ଅଷ୍ଟମ ଖେଲୋ ଇଣ୍ଡିଆ ଯୁବ କ୍ରୀଡ଼ା ଶେଷ ହୋଇଛି ଏବଂ ମହାରାଷ୍ଟ୍ର ୧୪୩ଟି ପଦକ (୫୮ ସ୍ୱର୍ଣ୍ଣ, ୩୫ ରୌପ୍ୟ, ୫୦ ବ୍ରୋଞ୍ଜ) ସହ ଲଗାତାର ଚତୁର୍ଥ ଥର ସାମଗ୍ରିକ ଖିତାବ ଜିତିଛି । ହରିୟାଣା (୪୯ ସ୍ୱର୍ଣ୍ଣ) ଦ୍ୱିତୀୟ ଓ ରାଜସ୍ଥାନ (୨୨ ସ୍ୱର୍ଣ୍ଣ) ତୃତୀୟ ସ୍ଥାନରେ ରହିଛନ୍ତି । ସମାପନୀ ସମାରୋହରେ ରାଷ୍ଟ୍ରପତି ଦ୍ରୌପଦୀ ମୁର୍ମୁ ମୁଖ୍ୟ ଅତିଥି ଥିଲେ ।"
+      },
+      "why": {
+        "en": "National games, hosts and winners are standard sports questions.",
+        "od": "ଜାତୀୟ କ୍ରୀଡ଼ା, ଆୟୋଜକ ଓ ବିଜେତା କ୍ରୀଡ଼ା ବିଭାଗର ସାଧାରଣ ପ୍ରଶ୍ନ ।"
+      },
+      "facts": [
+        {
+          "en": "The Games were held in Telangana and opened on 11 December",
+          "od": "ଏହି କ୍ରୀଡ଼ା ତେଲେଙ୍ଗାନାରେ ହୋଇଥିଲା ଓ ଡିସେମ୍ବର ୧୧ରେ ଆରମ୍ଭ ହୋଇଥିଲା"
+        },
+        {
+          "en": "Khelo India Youth Games began in 2018 and are for athletes under 18",
+          "od": "ଖେଲୋ ଇଣ୍ଡିଆ ଯୁବ କ୍ରୀଡ଼ା ୨୦୧୮ରେ ଆରମ୍ଭ ଓ ୧୮ ବର୍ଷରୁ କମ ଖେଳାଳିଙ୍କ ପାଇଁ"
+        }
+      ],
+      "image": null,
+      "source": {
+        "title": "Akashvani News: Khelo India Youth Games conclude with Maharashtra clinching its fourth consecutive title",
+        "url": "https://newsonair.gov.in/khelo-india-youth-games-conclude-with-maharashtra-clinching-its-fourth-consecutive-championship-title/"
+      },
+      "questions": [
+        {
+          "q": {
+            "en": "Which state won the 8th Khelo India Youth Games (2026)?",
+            "od": "ଅଷ୍ଟମ ଖେଲୋ ଇଣ୍ଡିଆ ଯୁବ କ୍ରୀଡ଼ା (୨୦୨୬) କେଉଁ ରାଜ୍ୟ ଜିତିଲା ?"
+          },
+          "options": {
+            "en": [
+              "Haryana",
+              "Maharashtra",
+              "Rajasthan",
+              "Telangana"
+            ],
+            "od": [
+              "ହରିୟାଣା",
+              "ମହାରାଷ୍ଟ୍ର",
+              "ରାଜସ୍ଥାନ",
+              "ତେଲେଙ୍ଗାନା"
+            ]
+          },
+          "answer": 1,
+          "why": {
+            "en": "Maharashtra won for the fourth time in a row.",
+            "od": "ମହାରାଷ୍ଟ୍ର ଲଗାତାର ଚତୁର୍ଥ ଥର ଜିତିଲା ।"
+          }
+        },
+        {
+          "q": {
+            "en": "Where were the 8th Khelo India Youth Games held?",
+            "od": "ଅଷ୍ଟମ ଖେଲୋ ଇଣ୍ଡିଆ ଯୁବ କ୍ରୀଡ଼ା କେଉଁଠି ହୋଇଥିଲା ?"
+          },
+          "options": {
+            "en": [
+              "Hyderabad",
+              "Patna",
+              "Chennai",
+              "Bhubaneswar"
+            ],
+            "od": [
+              "ହାଇଦ୍ରାବାଦ",
+              "ପାଟନା",
+              "ଚେନ୍ନାଇ",
+              "ଭୁବନେଶ୍ୱର"
+            ]
+          },
+          "answer": 0,
+          "why": {
+            "en": "They were held in Hyderabad, Telangana.",
+            "od": "ଏହା ତେଲେଙ୍ଗାନାର ହାଇଦ୍ରାବାଦରେ ହୋଇଥିଲା ।"
+          }
+        }
+      ]
+    }
+  ]
+}

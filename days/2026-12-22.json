@@ -1,0 +1,63 @@
+{
+  "day": "2026-12-22",
+  "items": [
+    {
+      "scope": "national",
+      "category": "Defence",
+      "headline": {
+        "en": "IAF to induct its first indigenous HTT-40 'Ankur' basic trainers at Tambaram",
+        "od": "ତାମ୍ବରମରେ ପ୍ରଥମ ସ୍ୱଦେଶୀ HTT-40 ‘ଅଙ୍କୁର’ ପ୍ରାଥମିକ ପ୍ରଶିକ୍ଷଣ ବିମାନ ସାମିଲ କରିବ ବାୟୁସେନା"
+      },
+      "what": {
+        "en": "The Indian Air Force scheduled the induction of its first three HAL HTT-40 'Ankur' basic trainer aircraft at Air Force Station Tambaram, near Chennai, on 22 December 2026. They are part of an order for 70 aircraft worth ₹6,828.36 crore signed with Hindustan Aeronautics Limited in March 2023.",
+        "od": "ଭାରତୀୟ ବାୟୁସେନା ଡିସେମ୍ବର ୨୨, ୨୦୨୬ରେ ଚେନ୍ନାଇ ନିକଟ ତାମ୍ବରମ ବାୟୁସେନା ଷ୍ଟେସନରେ ପ୍ରଥମ ତିନୋଟି HAL HTT-40 ‘ଅଙ୍କୁର’ ପ୍ରାଥମିକ ପ୍ରଶିକ୍ଷଣ ବିମାନ ସାମିଲ କରିବା ପାଇଁ ସ୍ଥିର କରିଛି । ମାର୍ଚ୍ଚ ୨୦୨୩ରେ ହିନ୍ଦୁସ୍ତାନ ଏରୋନଟିକ୍ସ ଲିମିଟେଡ ସହ ୬,୮୨୮.୩୬ କୋଟି ଟଙ୍କାରେ ୭୦ଟି ବିମାନ ପାଇଁ ହୋଇଥିବା ଚୁକ୍ତିର ଏଗୁଡ଼ିକ ଅଂଶ ।"
+      },
+      "why": {
+        "en": "Indigenous aircraft under Make in India are regular defence questions.",
+        "od": "ମେକ୍ ଇନ୍ ଇଣ୍ଡିଆ ଅଧୀନରେ ସ୍ୱଦେଶୀ ବିମାନ ପ୍ରତିରକ୍ଷା ବିଭାଗର ନିୟମିତ ପ୍ରଶ୍ନ ।"
+      },
+      "facts": [
+        {
+          "en": "The HTT-40 was designed by HAL's Aircraft Research and Design Centre",
+          "od": "HTT-40 HALର ବିମାନ ଗବେଷଣା ଓ ଡିଜାଇନ କେନ୍ଦ୍ରରେ ଡିଜାଇନ ହୋଇଛି"
+        },
+        {
+          "en": "They will train pilots at the Flying Instructors School, Tambaram",
+          "od": "ଏଗୁଡ଼ିକ ତାମ୍ବରମର ଫ୍ଲାଇଙ୍ଗ ଇନଷ୍ଟ୍ରକ୍ଟର୍ସ ସ୍କୁଲରେ ପାଇଲଟ ପ୍ରଶିକ୍ଷଣ ଦେବ"
+        }
+      ],
+      "image": null,
+      "source": {
+        "title": "Akashvani News: IAF to induct indigenous HTT-40 basic trainer aircraft 'Ankur' in Chennai",
+        "url": "https://newsonair.gov.in/iaf-to-induct-indigenous-htt-40-basic-trainer-aircraft-ankur-in-chennai/"
+      },
+      "questions": [
+        {
+          "q": {
+            "en": "HTT-40 'Ankur' is a:",
+            "od": "HTT-40 ‘ଅଙ୍କୁର’ କ’ଣ ?"
+          },
+          "options": {
+            "en": [
+              "Fighter jet",
+              "Basic trainer aircraft",
+              "Transport aircraft",
+              "Attack helicopter"
+            ],
+            "od": [
+              "ଯୁଦ୍ଧ ବିମାନ",
+              "ପ୍ରାଥମିକ ପ୍ରଶିକ୍ଷଣ ବିମାନ",
+              "ପରିବହନ ବିମାନ",
+              "ଆକ୍ରମଣ ହେଲିକପ୍ଟର"
+            ]
+          },
+          "answer": 1,
+          "why": {
+            "en": "It is HAL's indigenous basic trainer; 70 are on order.",
+            "od": "ଏହା HALର ସ୍ୱଦେଶୀ ପ୍ରାଥମିକ ପ୍ରଶିକ୍ଷଣ ବିମାନ; ୭୦ଟି ଅର୍ଡର ହୋଇଛି ।"
+          }
+        }
+      ]
+    }
+  ]
+}
