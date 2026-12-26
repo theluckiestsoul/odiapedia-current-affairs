@@ -1,0 +1,266 @@
+{
+  "day": "2026-12-18",
+  "items": [
+    {
+      "scope": "odisha",
+      "category": "Environment",
+      "headline": {
+        "en": "Odisha plans a ₹1,573.25 crore, five-year restoration of Chilika Lake",
+        "od": "ଚିଲିକା ହ୍ରଦର ପୁନରୁଦ୍ଧାର ପାଇଁ ୧,୫୭୩.୨୫ କୋଟି ଟଙ୍କାର ପାଞ୍ଚ ବର୍ଷିଆ ଯୋଜନା"
+      },
+      "what": {
+        "en": "Chief Minister Mohan Charan Majhi reviewed a ₹1,573.25 crore, five-year plan to restore Chilika Lake at a meeting in Bhubaneswar on 17 December 2026. The project report was prepared by the Chilika Development Authority with IIT Madras. It proposes a new 500-metre lake mouth at Sipakuda, because the mouth opened in 2000 has silted up, and the Chief Minister suggested battery-powered boats in place of diesel ones.",
+        "od": "ମୁଖ୍ୟମନ୍ତ୍ରୀ ମୋହନ ଚରଣ ମାଝୀ ଡିସେମ୍ବର ୧୭, ୨୦୨୬ରେ ଭୁବନେଶ୍ୱରରେ ଏକ ବୈଠକରେ ଚିଲିକା ହ୍ରଦର ପୁନରୁଦ୍ଧାର ପାଇଁ ୧,୫୭୩.୨୫ କୋଟି ଟଙ୍କାର ପାଞ୍ଚ ବର୍ଷିଆ ଯୋଜନାର ସମୀକ୍ଷା କରିଛନ୍ତି । ଚିଲିକା ଉନ୍ନୟନ କର୍ତ୍ତୃପକ୍ଷ IIT ମାଡ୍ରାସ ସହ ମିଶି ଏହି ପ୍ରକଳ୍ପ ରିପୋର୍ଟ ପ୍ରସ୍ତୁତ କରିଛନ୍ତି । ୨୦୦୦ ମସିହାରେ ଖୋଲାଯାଇଥିବା ମୁହାଣ ପୋତି ହୋଇଯାଇଥିବାରୁ ସିପାକୁଦାଠାରେ ୫୦୦ ମିଟରର ନୂଆ ମୁହାଣ ପ୍ରସ୍ତାବ ଦିଆଯାଇଛି ଏବଂ ମୁଖ୍ୟମନ୍ତ୍ରୀ ଡିଜେଲ ଡଙ୍ଗା ବଦଳରେ ବ୍ୟାଟେରୀ ଚାଳିତ ଡଙ୍ଗା ବ୍ୟବହାର ପରାମର୍ଶ ଦେଇଛନ୍ତି ।"
+      },
+      "why": {
+        "en": "Chilika is Asia's largest brackish water lagoon and India's first Ramsar site (1981); Odisha exams often ask about it.",
+        "od": "ଚିଲିକା ଏସିଆର ସବୁଠୁ ବଡ଼ ଲୁଣିପାଣି ହ୍ରଦ ଏବଂ ଭାରତର ପ୍ରଥମ ରାମସର ସାଇଟ (୧୯୮୧); ଓଡ଼ିଶାର ପରୀକ୍ଷାରେ ଏହା ବିଷୟରେ ପ୍ରାୟ ପ୍ରଶ୍ନ ଆସେ ।"
+      },
+      "facts": [
+        {
+          "en": "₹372 crore is for dredging the lake mouth and major channels",
+          "od": "ମୁହାଣ ଓ ମୁଖ୍ୟ ନାଳ ଡ୍ରେଜିଂ ପାଇଁ ୩୭୨ କୋଟି ଟଙ୍କା"
+        },
+        {
+          "en": "₹500 crore is proposed for fisheries and ₹300 crore for tourism",
+          "od": "ମତ୍ସ୍ୟ ପାଇଁ ୫୦୦ କୋଟି ଓ ପର୍ଯ୍ୟଟନ ପାଇଁ ୩୦୦ କୋଟି ଟଙ୍କା ପ୍ରସ୍ତାବିତ"
+        },
+        {
+          "en": "More than 2 lakh fishers depend on the lake",
+          "od": "୨ ଲକ୍ଷରୁ ଅଧିକ ମତ୍ସ୍ୟଜୀବୀ ହ୍ରଦ ଉପରେ ନିର୍ଭରଶୀଳ"
+        }
+      ],
+      "image": null,
+      "source": {
+        "title": "Nation Press: Odisha plans ₹1,573.25 crore Chilika restoration",
+        "url": "https://www.nationpress.com/national/odisha-plans-indian-rupee157325-crore-chilika-restoration"
+      },
+      "questions": [
+        {
+          "q": {
+            "en": "Where is a new lake mouth proposed in the Chilika restoration plan?",
+            "od": "ଚିଲିକା ପୁନରୁଦ୍ଧାର ଯୋଜନାରେ ନୂଆ ମୁହାଣ କେଉଁଠାରେ ପ୍ରସ୍ତାବିତ ?"
+          },
+          "options": {
+            "en": [
+              "Sipakuda",
+              "Satapada",
+              "Balugaon",
+              "Rambha"
+            ],
+            "od": [
+              "ସିପାକୁଦା",
+              "ସାତପଡ଼ା",
+              "ବାଲୁଗାଁ",
+              "ରମ୍ଭା"
+            ]
+          },
+          "answer": 0,
+          "why": {
+            "en": "A 500-metre mouth is planned at Sipakuda.",
+            "od": "ସିପାକୁଦାଠାରେ ୫୦୦ ମିଟରର ମୁହାଣ ଯୋଜନା କରାଯାଇଛି ।"
+          }
+        },
+        {
+          "q": {
+            "en": "Which institute helped the Chilika Development Authority prepare the plan?",
+            "od": "ଚିଲିକା ଉନ୍ନୟନ କର୍ତ୍ତୃପକ୍ଷଙ୍କୁ ଯୋଜନା ପ୍ରସ୍ତୁତିରେ କେଉଁ ପ୍ରତିଷ୍ଠାନ ସାହାଯ୍ୟ କରିଥିଲା ?"
+          },
+          "options": {
+            "en": [
+              "IIT Madras",
+              "IIT Bhubaneswar",
+              "NIT Rourkela",
+              "IIT Kharagpur"
+            ],
+            "od": [
+              "IIT ମାଡ୍ରାସ",
+              "IIT ଭୁବନେଶ୍ୱର",
+              "NIT ରାଉରକେଲା",
+              "IIT ଖଡ଼ଗପୁର"
+            ]
+          },
+          "answer": 0,
+          "why": {
+            "en": "The report was prepared with IIT Madras.",
+            "od": "IIT ମାଡ୍ରାସ ସହ ରିପୋର୍ଟ ପ୍ରସ୍ତୁତ ହୋଇଥିଲା ।"
+          }
+        }
+      ]
+    },
+    {
+      "scope": "odisha",
+      "category": "Culture",
+      "headline": {
+        "en": "Parab 2026, Odisha's tribal festival, begins on 18 December",
+        "od": "ଓଡ଼ିଶାର ଆଦିବାସୀ ମହୋତ୍ସବ ପରବ ୨୦୨୬ ଡିସେମ୍ବର ୧୮ରୁ ଆରମ୍ଭ"
+      },
+      "what": {
+        "en": "Chief Minister Mohan Charan Majhi announced on 17 December 2026 that Parab 2026, the state's annual tribal festival of dance, music, crafts and community gatherings, would begin the next day. He highlighted the Dhemsa dance and tribal identity.",
+        "od": "ମୁଖ୍ୟମନ୍ତ୍ରୀ ମୋହନ ଚରଣ ମାଝୀ ଡିସେମ୍ବର ୧୭, ୨୦୨୬ରେ ଘୋଷଣା କରିଥିଲେ ଯେ ନୃତ୍ୟ, ସଙ୍ଗୀତ, ହସ୍ତଶିଳ୍ପ ଓ ସାମୂହିକ ମିଳନର ବାର୍ଷିକ ଆଦିବାସୀ ମହୋତ୍ସବ ପରବ ୨୦୨୬ ପରଦିନ ଆରମ୍ଭ ହେବ । ସେ ଢେମସା ନୃତ୍ୟ ଓ ଆଦିବାସୀ ପରିଚୟକୁ ଗୁରୁତ୍ୱ ଦେଇଥିଲେ ।"
+      },
+      "why": {
+        "en": "Odisha has 62 Scheduled Tribes, the most of any state, and questions on its tribal culture are common.",
+        "od": "ଓଡ଼ିଶାରେ ୬୨ଟି ଅନୁସୂଚିତ ଜନଜାତି ଅଛନ୍ତି, ଯାହା ଯେକୌଣସି ରାଜ୍ୟ ଅପେକ୍ଷା ଅଧିକ, ଏବଂ ଆଦିବାସୀ ସଂସ୍କୃତି ଉପରେ ପ୍ରଶ୍ନ ସାଧାରଣ ।"
+      },
+      "facts": [
+        {
+          "en": "Odisha has 62 Scheduled Tribes, including 13 Particularly Vulnerable Tribal Groups",
+          "od": "ଓଡ଼ିଶାରେ ୬୨ଟି ଅନୁସୂଚିତ ଜନଜାତି, ଯେଉଁଥିରେ ୧୩ଟି ବିଶେଷ ଅସୁରକ୍ଷିତ ଜନଜାତି ଗୋଷ୍ଠୀ"
+        },
+        {
+          "en": "Dhemsa is a group dance of the tribes of southern Odisha, especially Koraput",
+          "od": "ଢେମସା ଦକ୍ଷିଣ ଓଡ଼ିଶା, ବିଶେଷକରି କୋରାପୁଟର ଆଦିବାସୀଙ୍କ ଦଳଗତ ନୃତ୍ୟ"
+        }
+      ],
+      "image": null,
+      "source": {
+        "title": "Nation Press: Odisha CM announces Parab 2026",
+        "url": "https://www.nationpress.com/national/odisha-cm-announces-parab-2026"
+      },
+      "questions": [
+        {
+          "q": {
+            "en": "How many Scheduled Tribes does Odisha have?",
+            "od": "ଓଡ଼ିଶାରେ କେତୋଟି ଅନୁସୂଚିତ ଜନଜାତି ଅଛନ୍ତି ?"
+          },
+          "options": {
+            "en": [
+              "42",
+              "52",
+              "62",
+              "72"
+            ],
+            "od": [
+              "୪୨",
+              "୫୨",
+              "୬୨",
+              "୭୨"
+            ]
+          },
+          "answer": 2,
+          "why": {
+            "en": "Odisha has 62 Scheduled Tribes, the most of any state.",
+            "od": "ଓଡ଼ିଶାରେ ୬୨ଟି ଅନୁସୂଚିତ ଜନଜାତି ଅଛନ୍ତି ।"
+          }
+        }
+      ]
+    },
+    {
+      "scope": "national",
+      "category": "Environment",
+      "headline": {
+        "en": "Supreme Court bans construction in the Ganga's entire 100-year floodplain",
+        "od": "ଗଙ୍ଗାର ସମଗ୍ର ୧୦୦ ବର୍ଷିଆ ବନ୍ୟା ସମତଳରେ ନିର୍ମାଣ ଉପରେ ସୁପ୍ରିମକୋର୍ଟଙ୍କ ନିଷେଧ"
+      },
+      "what": {
+        "en": "On 17 December 2026 a Supreme Court bench of Justices J.B. Pardiwala and K.V. Viswanathan banned construction across the entire 100-year floodplain zone of the Ganga. It ordered unauthorised structures removed and real-time satellite surveillance with ISRO-linked centres, and told eleven states and Delhi to demarcate the floodplains of the river and its tributaries.",
+        "od": "ଡିସେମ୍ବର ୧୭, ୨୦୨୬ରେ ବିଚାରପତି ଜେ.ବି. ପାର୍ଦିୱାଲା ଓ କେ.ଭି. ବିଶ୍ୱନାଥନଙ୍କ ସୁପ୍ରିମକୋର୍ଟ ଖଣ୍ଡପୀଠ ଗଙ୍ଗାର ସମଗ୍ର ୧୦୦ ବର୍ଷିଆ ବନ୍ୟା ସମତଳ ଅଞ୍ଚଳରେ ନିର୍ମାଣ ନିଷେଧ କରିଛନ୍ତି । ଅନଧିକୃତ ଢାଞ୍ଚା ହଟାଇବା ଓ ISRO ସମ୍ପୃକ୍ତ କେନ୍ଦ୍ର ସହ ସାଟେଲାଇଟ ନଜର ରଖିବାକୁ ନିର୍ଦ୍ଦେଶ ଦେଇଛନ୍ତି ଏବଂ ଏଗାରଟି ରାଜ୍ୟ ଓ ଦିଲ୍ଲୀକୁ ନଦୀ ଓ ଉପନଦୀର ବନ୍ୟା ସମତଳ ଚିହ୍ନଟ କରିବାକୁ କହିଛନ୍ତି ।"
+      },
+      "why": {
+        "en": "River protection orders and the National Mission for Clean Ganga are regular general studies topics.",
+        "od": "ନଦୀ ସୁରକ୍ଷା ଆଦେଶ ଓ ନିର୍ମଳ ଗଙ୍ଗା ଜାତୀୟ ମିଶନ ସାଧାରଣ ଅଧ୍ୟୟନର ନିୟମିତ ବିଷୟ ।"
+      },
+      "facts": [
+        {
+          "en": "The order came on an appeal against an amendment to the River Ganga (Rejuvenation, Protection and Management) Authorities Order, 2016",
+          "od": "ନଦୀ ଗଙ୍ଗା (ପୁନରୁଜ୍ଜୀବନ, ସୁରକ୍ଷା ଓ ପରିଚାଳନା) କର୍ତ୍ତୃପକ୍ଷ ଆଦେଶ, ୨୦୧୬ର ସଂଶୋଧନ ବିରୋଧରେ ଅପିଲରେ ଏହି ଆଦେଶ"
+        },
+        {
+          "en": "Satellite mapping will use the Space Applications Centre and the National Remote Sensing Centre",
+          "od": "ସାଟେଲାଇଟ ମାନଚିତ୍ର ପାଇଁ ସ୍ପେସ ଆପ୍ଲିକେସନ ସେଣ୍ଟର ଓ ଜାତୀୟ ସୁଦୂର ସମ୍ବେଦନ କେନ୍ଦ୍ର ବ୍ୟବହୃତ ହେବ"
+        }
+      ],
+      "image": null,
+      "source": {
+        "title": "Akashvani News: Supreme Court bans construction in entire 100-year floodplain zone of river Ganga",
+        "url": "https://newsonair.gov.in/supreme-court-bans-construction-in-entire-100-year-floodplain-zone-of-river-ganga/"
+      },
+      "questions": [
+        {
+          "q": {
+            "en": "In December 2026 the Supreme Court banned construction in which floodplain zone of the Ganga?",
+            "od": "ଡିସେମ୍ବର ୨୦୨୬ରେ ସୁପ୍ରିମକୋର୍ଟ ଗଙ୍ଗାର କେଉଁ ବନ୍ୟା ସମତଳ ଅଞ୍ଚଳରେ ନିର୍ମାଣ ନିଷେଧ କଲେ ?"
+          },
+          "options": {
+            "en": [
+              "25-year",
+              "50-year",
+              "100-year",
+              "500-year"
+            ],
+            "od": [
+              "୨୫ ବର୍ଷିଆ",
+              "୫୦ ବର୍ଷିଆ",
+              "୧୦୦ ବର୍ଷିଆ",
+              "୫୦୦ ବର୍ଷିଆ"
+            ]
+          },
+          "answer": 2,
+          "why": {
+            "en": "The ban covers the whole 100-year floodplain zone.",
+            "od": "ନିଷେଧ ସମଗ୍ର ୧୦୦ ବର୍ଷିଆ ବନ୍ୟା ସମତଳ ଅଞ୍ଚଳ ପାଇଁ ।"
+          }
+        }
+      ]
+    },
+    {
+      "scope": "national",
+      "category": "Defence",
+      "headline": {
+        "en": "Coast Guard inducts Samudra Prachet, its second indigenous pollution control vessel",
+        "od": "ଉପକୂଳ ରକ୍ଷୀ ବାହିନୀରେ ଦ୍ୱିତୀୟ ସ୍ୱଦେଶୀ ପ୍ରଦୂଷଣ ନିୟନ୍ତ୍ରଣ ଜାହାଜ ‘ସମୁଦ୍ର ପ୍ରଚେତ’ ସାମିଲ"
+      },
+      "what": {
+        "en": "The Indian Coast Guard inducted Samudra Prachet, its second indigenously built pollution control vessel, at Goa Shipyard Limited on 17 December 2026. The vessel has over 70% indigenous content and will be based at Chennai, where it will also handle coastal surveillance, law enforcement and search and rescue.",
+        "od": "ଭାରତୀୟ ଉପକୂଳ ରକ୍ଷୀ ବାହିନୀ ଡିସେମ୍ବର ୧୭, ୨୦୨୬ରେ ଗୋଆ ସିପ୍‌ୟାର୍ଡ ଲିମିଟେଡଠାରେ ଏହାର ଦ୍ୱିତୀୟ ସ୍ୱଦେଶୀ ପ୍ରଦୂଷଣ ନିୟନ୍ତ୍ରଣ ଜାହାଜ ସମୁଦ୍ର ପ୍ରଚେତକୁ ସାମିଲ କରିଛି । ଜାହାଜରେ ୭୦%ରୁ ଅଧିକ ସ୍ୱଦେଶୀ ଉପାଦାନ ଅଛି ଏବଂ ଏହା ଚେନ୍ନାଇରେ ରହି ଉପକୂଳ ନଜରଦାରି, ଆଇନ ପ୍ରଣୟନ ଓ ଉଦ୍ଧାର କାର୍ଯ୍ୟ ମଧ୍ୟ କରିବ ।"
+      },
+      "why": {
+        "en": "The east-coast base strengthens oil-spill response in the Bay of Bengal, including near Paradip and Dhamra.",
+        "od": "ପୂର୍ବ ଉପକୂଳରେ ଆଧାର ଥିବାରୁ ପାରାଦୀପ ଓ ଧାମରା ସମେତ ବଙ୍ଗୋପସାଗରରେ ତୈଳ ନିଃସରଣ ମୁକାବିଲା ଶକ୍ତିଶାଳୀ ହେବ ।"
+      },
+      "facts": [
+        {
+          "en": "It is the second ship of the '02 PCV Project' built by Goa Shipyard",
+          "od": "ଗୋଆ ସିପ୍‌ୟାର୍ଡ ନିର୍ମିତ ‘୦୨ PCV ପ୍ରକଳ୍ପ’ର ଦ୍ୱିତୀୟ ଜାହାଜ"
+        },
+        {
+          "en": "It carries an oil fingerprinting machine and a pollution control lab",
+          "od": "ଏଥିରେ ତୈଳ ଫିଙ୍ଗରପ୍ରିଣ୍ଟିଂ ଯନ୍ତ୍ର ଓ ପ୍ରଦୂଷଣ ନିୟନ୍ତ୍ରଣ ଲ୍ୟାବ ଅଛି"
+        }
+      ],
+      "image": null,
+      "source": {
+        "title": "ThePrint (PTI): ICG inducts second indigenous pollution control vessel Samudra Prachet",
+        "url": "https://theprint.in/india/icg-inducts-second-indigenous-pollution-control-vessel-samudra-prachet/3129912/"
+      },
+      "questions": [
+        {
+          "q": {
+            "en": "Where will the pollution control vessel Samudra Prachet be based?",
+            "od": "ପ୍ରଦୂଷଣ ନିୟନ୍ତ୍ରଣ ଜାହାଜ ସମୁଦ୍ର ପ୍ରଚେତ କେଉଁଠି ରହିବ ?"
+          },
+          "options": {
+            "en": [
+              "Chennai",
+              "Paradip",
+              "Visakhapatnam",
+              "Kochi"
+            ],
+            "od": [
+              "ଚେନ୍ନାଇ",
+              "ପାରାଦୀପ",
+              "ବିଶାଖାପାଟଣା",
+              "କୋଚି"
+            ]
+          },
+          "answer": 0,
+          "why": {
+            "en": "It is based at Chennai on the east coast.",
+            "od": "ଏହା ପୂର୍ବ ଉପକୂଳର ଚେନ୍ନାଇରେ ରହିବ ।"
+          }
+        }
+      ]
+    }
+  ]
+}

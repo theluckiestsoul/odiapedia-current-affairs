@@ -1,0 +1,88 @@
+{
+  "day": "2026-12-20",
+  "items": [
+    {
+      "scope": "world",
+      "category": "International Relations",
+      "headline": {
+        "en": "Last BRICS Sherpa meeting of India's chairship begins in Jaipur; China to chair in 2027",
+        "od": "ଜୟପୁରରେ ଭାରତର ଅଧ୍ୟକ୍ଷତାର ଶେଷ BRICS ଶେର୍ପା ବୈଠକ ଆରମ୍ଭ; ୨୦୨୭ରେ ଚୀନ ଅଧ୍ୟକ୍ଷ"
+      },
+      "what": {
+        "en": "The Fourth Meeting of BRICS Sherpas and Sous-Sherpas began in Jaipur, Rajasthan, on 19 December 2026, chaired by India's BRICS Sherpa, Secretary (East) Rudrendra Tandon. The two-day meeting reviewed India's 2026 chairship, themed 'Building for Resilience, Innovation, Cooperation and Sustainability', and marked the handover of the chair to China for 2027.",
+        "od": "ଡିସେମ୍ବର ୧୯, ୨୦୨୬ରେ ରାଜସ୍ଥାନର ଜୟପୁରରେ BRICS ଶେର୍ପା ଓ ସୁ-ଶେର୍ପାଙ୍କ ଚତୁର୍ଥ ବୈଠକ ଆରମ୍ଭ ହୋଇଛି, ଯାହାର ଅଧ୍ୟକ୍ଷତା ଭାରତର BRICS ଶେର୍ପା ସଚିବ (ପୂର୍ବ) ରୁଦ୍ରେନ୍ଦ୍ର ଟଣ୍ଡନ କରିଥିଲେ । ଦୁଇ ଦିନିଆ ବୈଠକରେ ‘ସ୍ଥିତିସ୍ଥାପକତା, ଉଦ୍ଭାବନ, ସହଯୋଗ ଓ ସ୍ଥାୟିତ୍ୱ ପାଇଁ ନିର୍ମାଣ’ ଥିମରେ ଭାରତର ୨୦୨୬ ଅଧ୍ୟକ୍ଷତାର ସମୀକ୍ଷା ହୋଇଥିଲା ଏବଂ ୨୦୨୭ ପାଇଁ ଚୀନକୁ ଅଧ୍ୟକ୍ଷତା ହସ୍ତାନ୍ତର ହୋଇଥିଲା ।"
+      },
+      "why": {
+        "en": "BRICS chairships and summit themes are frequent international relations questions.",
+        "od": "BRICS ଅଧ୍ୟକ୍ଷତା ଓ ଶିଖର ସମ୍ମିଳନୀ ଥିମ ଅନ୍ତର୍ଜାତୀୟ ସମ୍ପର୍କରେ ବାରମ୍ବାର ପ୍ରଶ୍ନ ।"
+      },
+      "facts": [
+        {
+          "en": "India took over the BRICS chair from Brazil for 2026",
+          "od": "ଭାରତ ୨୦୨୬ ପାଇଁ ବ୍ରାଜିଲଠାରୁ BRICS ଅଧ୍ୟକ୍ଷତା ନେଇଥିଲା"
+        },
+        {
+          "en": "A Sherpa is a leader's personal representative who prepares summits",
+          "od": "ଶେର୍ପା ହେଉଛନ୍ତି ଶିଖର ସମ୍ମିଳନୀ ପ୍ରସ୍ତୁତ କରୁଥିବା ନେତାଙ୍କ ବ୍ୟକ୍ତିଗତ ପ୍ରତିନିଧି"
+        }
+      ],
+      "image": null,
+      "source": {
+        "title": "Akashvani News: 4th meeting of BRICS Sherpas, Sous-Sherpas begins in Jaipur",
+        "url": "https://newsonair.gov.in/4th-meeting-of-brics-sherpas-sous-sherpas-begins-in-jaipur-rajasthan/"
+      },
+      "questions": [
+        {
+          "q": {
+            "en": "Which country takes over the BRICS chairship from India for 2027?",
+            "od": "୨୦୨୭ ପାଇଁ ଭାରତଠାରୁ BRICS ଅଧ୍ୟକ୍ଷତା କେଉଁ ଦେଶ ନେବ ?"
+          },
+          "options": {
+            "en": [
+              "Brazil",
+              "Russia",
+              "China",
+              "South Africa"
+            ],
+            "od": [
+              "ବ୍ରାଜିଲ",
+              "ରୁଷିଆ",
+              "ଚୀନ",
+              "ଦକ୍ଷିଣ ଆଫ୍ରିକା"
+            ]
+          },
+          "answer": 2,
+          "why": {
+            "en": "India handed the chair to China after the Jaipur meeting.",
+            "od": "ଜୟପୁର ବୈଠକ ପରେ ଭାରତ ଚୀନକୁ ଅଧ୍ୟକ୍ଷତା ହସ୍ତାନ୍ତର କରିଥିଲା ।"
+          }
+        },
+        {
+          "q": {
+            "en": "The fourth BRICS Sherpa meeting of 2026 was held in:",
+            "od": "୨୦୨୬ର ଚତୁର୍ଥ BRICS ଶେର୍ପା ବୈଠକ କେଉଁଠି ହୋଇଥିଲା ?"
+          },
+          "options": {
+            "en": [
+              "New Delhi",
+              "Jaipur",
+              "Varanasi",
+              "Bhubaneswar"
+            ],
+            "od": [
+              "ନୂଆଦିଲ୍ଲୀ",
+              "ଜୟପୁର",
+              "ବାରାଣସୀ",
+              "ଭୁବନେଶ୍ୱର"
+            ]
+          },
+          "answer": 1,
+          "why": {
+            "en": "It was held in Jaipur, Rajasthan.",
+            "od": "ଏହା ରାଜସ୍ଥାନର ଜୟପୁରରେ ହୋଇଥିଲା ।"
+          }
+        }
+      ]
+    }
+  ]
+}

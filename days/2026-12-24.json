@@ -1,0 +1,63 @@
+{
+  "day": "2026-12-24",
+  "items": [
+    {
+      "scope": "national",
+      "category": "Sports",
+      "headline": {
+        "en": "Rajya Sabha passes the National Anti-Doping (Amendment) Bill, 2026",
+        "od": "ରାଜ୍ୟସଭାରେ ଜାତୀୟ ଡୋପିଂ ବିରୋଧୀ (ସଂଶୋଧନ) ବିଲ, ୨୦୨୬ ପାରିତ"
+      },
+      "what": {
+        "en": "The Rajya Sabha passed the National Anti-Doping (Amendment) Bill, 2026 on 23 December. Trafficking, selling or prescribing prohibited substances for doping can bring up to five years in jail and a fine of up to ₹2 lakh, rising to ten years and ₹5 lakh where athletes under 18 are involved. All offences are cognisable and non-bailable and tried by a Sessions Court.",
+        "od": "ଡିସେମ୍ବର ୨୩ରେ ରାଜ୍ୟସଭା ଜାତୀୟ ଡୋପିଂ ବିରୋଧୀ (ସଂଶୋଧନ) ବିଲ, ୨୦୨୬ ପାରିତ କରିଛି । ଡୋପିଂ ପାଇଁ ନିଷିଦ୍ଧ ପଦାର୍ଥ ଚାଲାଣ, ବିକ୍ରି ବା ପ୍ରେସକ୍ରାଇବ କଲେ ୫ ବର୍ଷ ପର୍ଯ୍ୟନ୍ତ ଜେଲ ଓ ୨ ଲକ୍ଷ ଟଙ୍କା ପର୍ଯ୍ୟନ୍ତ ଜରିମାନା ହେବ, ଏବଂ ୧୮ ବର୍ଷରୁ କମ ଖେଳାଳି ଜଡ଼ିତ ଥିଲେ ୧୦ ବର୍ଷ ଓ ୫ ଲକ୍ଷ ଟଙ୍କା ପର୍ଯ୍ୟନ୍ତ ହେବ । ସମସ୍ତ ଅପରାଧ ସଂଜ୍ଞେୟ ଓ ଅଜାମିନଯୋଗ୍ୟ ଏବଂ ଦାୟରା କୋର୍ଟରେ ବିଚାର ହେବ ।"
+      },
+      "why": {
+        "en": "The bill amends the National Anti-Doping Act, 2022 to match the revised World Anti-Doping Code 2027.",
+        "od": "ଏହି ବିଲ ସଂଶୋଧିତ ବିଶ୍ୱ ଡୋପିଂ ବିରୋଧୀ ସଂହିତା ୨୦୨୭ ସହ ମେଳ ପାଇଁ ଜାତୀୟ ଡୋପିଂ ବିରୋଧୀ ଆଇନ, ୨୦୨୨କୁ ସଂଶୋଧନ କରେ ।"
+      },
+      "facts": [
+        {
+          "en": "NADA India enforces anti-doping rules",
+          "od": "NADA ଇଣ୍ଡିଆ ଡୋପିଂ ବିରୋଧୀ ନିୟମ ଲାଗୁ କରେ"
+        },
+        {
+          "en": "The nodal ministry is Youth Affairs and Sports",
+          "od": "ନୋଡାଲ ମନ୍ତ୍ରଣାଳୟ ଯୁବ ବ୍ୟାପାର ଓ କ୍ରୀଡ଼ା"
+        }
+      ],
+      "image": null,
+      "source": {
+        "title": "Akashvani News: RS passes bill to align penal provisions for doping with revised World Anti-Doping Code",
+        "url": "https://newsonair.gov.in/rs-passes-bill-to-align-penal-provisions-for-doping-with-revised-world-anti-doping-code/"
+      },
+      "questions": [
+        {
+          "q": {
+            "en": "Under the anti-doping amendment, offences involving athletes under 18 carry imprisonment of up to:",
+            "od": "ଡୋପିଂ ବିରୋଧୀ ସଂଶୋଧନରେ ୧୮ରୁ କମ ବୟସର ଖେଳାଳି ଜଡ଼ିତ ଅପରାଧ ପାଇଁ ସର୍ବାଧିକ କେତେ ବର୍ଷ ଜେଲ ?"
+          },
+          "options": {
+            "en": [
+              "3 years",
+              "5 years",
+              "7 years",
+              "10 years"
+            ],
+            "od": [
+              "୩ ବର୍ଷ",
+              "୫ ବର୍ଷ",
+              "୭ ବର୍ଷ",
+              "୧୦ ବର୍ଷ"
+            ]
+          },
+          "answer": 3,
+          "why": {
+            "en": "Up to 10 years and a fine of up to ₹5 lakh.",
+            "od": "୧୦ ବର୍ଷ ପର୍ଯ୍ୟନ୍ତ ଜେଲ ଓ ୫ ଲକ୍ଷ ଟଙ୍କା ପର୍ଯ୍ୟନ୍ତ ଜରିମାନା ।"
+          }
+        }
+      ]
+    }
+  ]
+}

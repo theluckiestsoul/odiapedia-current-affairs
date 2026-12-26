@@ -1,0 +1,63 @@
+{
+  "day": "2026-12-21",
+  "items": [
+    {
+      "scope": "odisha",
+      "category": "Governance",
+      "headline": {
+        "en": "Odisha speeds up data collection on SEBC representation in local bodies",
+        "od": "ସ୍ଥାନୀୟ ସଂସ୍ଥାରେ SEBC ପ୍ରତିନିଧିତ୍ୱ ତଥ୍ୟ ସଂଗ୍ରହ ତ୍ୱରାନ୍ୱିତ କରୁଛି ଓଡ଼ିଶା"
+      },
+      "what": {
+        "en": "Chief Secretary Anu Garg reviewed the collection of data on Socially and Educationally Backward Classes (SEBCs) elected to Panchayati Raj Institutions and Urban Local Bodies in the last elections. Tahsildars and block or executive officers will certify each representative's category, including those elected from unreserved seats, and the ST & SC Development Department will send the compiled data to the Commission for SEBCs.",
+        "od": "ମୁଖ୍ୟ ଶାସନ ସଚିବ ଅନୁ ଗର୍ଗ ଗତ ନିର୍ବାଚନରେ ପଞ୍ଚାୟତିରାଜ ସଂସ୍ଥା ଓ ସହରାଞ୍ଚଳ ସ୍ଥାନୀୟ ସଂସ୍ଥାକୁ ନିର୍ବାଚିତ ସାମାଜିକ ଓ ଶିକ୍ଷାଗତ ଭାବେ ପଛୁଆ ବର୍ଗ (SEBC) ପ୍ରତିନିଧିଙ୍କ ତଥ୍ୟ ସଂଗ୍ରହର ସମୀକ୍ଷା କରିଛନ୍ତି । ତହସିଲଦାର ଓ ବ୍ଲକ ବା କାର୍ଯ୍ୟନିର୍ବାହୀ ଅଧିକାରୀ ଅସଂରକ୍ଷିତ ଆସନରୁ ନିର୍ବାଚିତଙ୍କ ସମେତ ପ୍ରତ୍ୟେକ ପ୍ରତିନିଧିଙ୍କ ବର୍ଗ ପ୍ରମାଣିତ କରିବେ ଏବଂ ଅନୁସୂଚିତ ଜନଜାତି ଓ ଜାତି ଉନ୍ନୟନ ବିଭାଗ ସଂକଳିତ ତଥ୍ୟ SEBC ଆୟୋଗକୁ ପଠାଇବ ।"
+      },
+      "why": {
+        "en": "Reservation in local bodies (Articles 243D and 243T) and backward class commissions are key polity topics.",
+        "od": "ସ୍ଥାନୀୟ ସଂସ୍ଥାରେ ସଂରକ୍ଷଣ (ଧାରା ୨୪୩D ଓ ୨୪୩T) ଏବଂ ପଛୁଆ ବର୍ଗ ଆୟୋଗ ରାଜନୀତି ବିଜ୍ଞାନର ମୁଖ୍ୟ ବିଷୟ ।"
+      },
+      "facts": [
+        {
+          "en": "The ST & SC Development Department is the nodal department",
+          "od": "ଅନୁସୂଚିତ ଜନଜାତି ଓ ଜାତି ଉନ୍ନୟନ ବିଭାଗ ନୋଡାଲ ବିଭାଗ"
+        },
+        {
+          "en": "Data formats were set in a departmental letter of 23 November 2026",
+          "od": "ତଥ୍ୟ ଫର୍ମାଟ ନଭେମ୍ବର ୨୩, ୨୦୨୬ର ବିଭାଗୀୟ ପତ୍ରରେ ସ୍ଥିର ହୋଇଥିଲା"
+        }
+      ],
+      "image": null,
+      "source": {
+        "title": "OdishaBytes: Odisha to expedite data collection on SEBC representation in local bodies",
+        "url": "https://odishabytes.com/odisha-to-expedite-data-collection-on-sebc-representation-in-local-bodies/"
+      },
+      "questions": [
+        {
+          "q": {
+            "en": "Which articles of the Constitution deal with reservation of seats in Panchayats and Municipalities?",
+            "od": "ପଞ୍ଚାୟତ ଓ ପୌରସଂସ୍ଥାରେ ଆସନ ସଂରକ୍ଷଣ ସମ୍ବିଧାନର କେଉଁ ଧାରାରେ ଅଛି ?"
+          },
+          "options": {
+            "en": [
+              "243D and 243T",
+              "243A and 243B",
+              "244 and 244A",
+              "330 and 332"
+            ],
+            "od": [
+              "୨୪୩D ଓ ୨୪୩T",
+              "୨୪୩A ଓ ୨୪୩B",
+              "୨୪୪ ଓ ୨୪୪A",
+              "୩୩୦ ଓ ୩୩୨"
+            ]
+          },
+          "answer": 0,
+          "why": {
+            "en": "Article 243D covers Panchayats and 243T Municipalities.",
+            "od": "ଧାରା ୨୪୩D ପଞ୍ଚାୟତ ଓ ୨୪୩T ପୌରସଂସ୍ଥା ପାଇଁ ।"
+          }
+        }
+      ]
+    }
+  ]
+}

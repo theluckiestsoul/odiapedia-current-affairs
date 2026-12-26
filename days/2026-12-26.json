@@ -1,0 +1,63 @@
+{
+  "day": "2026-12-26",
+  "items": [
+    {
+      "scope": "national",
+      "category": "Governance",
+      "headline": {
+        "en": "Good Governance Day observed on Atal Bihari Vajpayee's birth anniversary",
+        "od": "ଅଟଳ ବିହାରୀ ବାଜପେୟୀଙ୍କ ଜନ୍ମ ଜୟନ୍ତୀରେ ସୁଶାସନ ଦିବସ ପାଳିତ"
+      },
+      "what": {
+        "en": "Good Governance Day was observed across India on 25 December 2026, the birth anniversary of former Prime Minister Atal Bihari Vajpayee. The day promotes transparency and accountability in government, and the government cited schemes such as PM Awas Yojana, PM-KISAN, PM Mudra Yojana and Ayushman Bharat as examples.",
+        "od": "ଡିସେମ୍ବର ୨୫, ୨୦୨୬ରେ ପୂର୍ବତନ ପ୍ରଧାନମନ୍ତ୍ରୀ ଅଟଳ ବିହାରୀ ବାଜପେୟୀଙ୍କ ଜନ୍ମ ଜୟନ୍ତୀରେ ସାରା ଦେଶରେ ସୁଶାସନ ଦିବସ ପାଳିତ ହୋଇଛି । ଏହି ଦିବସ ସରକାରରେ ସ୍ୱଚ୍ଛତା ଓ ଉତ୍ତରଦାୟିତ୍ୱକୁ ପ୍ରୋତ୍ସାହିତ କରେ ଏବଂ ସରକାର ପିଏମ ଆବାସ ଯୋଜନା, ପିଏମ-କିଷାନ, ପିଏମ ମୁଦ୍ରା ଯୋଜନା ଓ ଆୟୁଷ୍ମାନ ଭାରତକୁ ଉଦାହରଣ ଭାବେ ଦର୍ଶାଇଛନ୍ତି ।"
+      },
+      "why": {
+        "en": "Important days and the people they honour are asked in almost every general awareness paper.",
+        "od": "ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ଦିବସ ଓ ସେମାନେ ସମ୍ମାନ କରୁଥିବା ବ୍ୟକ୍ତି ପ୍ରାୟ ସବୁ ସାଧାରଣ ଜ୍ଞାନ ପରୀକ୍ଷାରେ ପଚରାଯାଏ ।"
+      },
+      "facts": [
+        {
+          "en": "Good Governance Day has been observed since 2014",
+          "od": "ସୁଶାସନ ଦିବସ ୨୦୧୪ରୁ ପାଳିତ ହେଉଛି"
+        },
+        {
+          "en": "Vajpayee was born on 25 December 1924 and received the Bharat Ratna in 2015",
+          "od": "ବାଜପେୟୀ ଡିସେମ୍ବର ୨୫, ୧୯୨୪ରେ ଜନ୍ମ ଓ ୨୦୧୫ରେ ଭାରତ ରତ୍ନ ପାଇଥିଲେ"
+        }
+      ],
+      "image": null,
+      "source": {
+        "title": "Akashvani News: Good Governance Day commemorates birth anniversary of former PM Atal Bihari Vajpayee",
+        "url": "https://newsonair.gov.in/good-governance-day-commemorates-birth-anniversary-of-former-pm-atal-bihari-vajpayee/"
+      },
+      "questions": [
+        {
+          "q": {
+            "en": "Good Governance Day is observed on 25 December to mark the birth anniversary of:",
+            "od": "ଡିସେମ୍ବର ୨୫ରେ କାହାର ଜନ୍ମ ଜୟନ୍ତୀରେ ସୁଶାସନ ଦିବସ ପାଳନ କରାଯାଏ ?"
+          },
+          "options": {
+            "en": [
+              "Lal Bahadur Shastri",
+              "Atal Bihari Vajpayee",
+              "Sardar Patel",
+              "Madan Mohan Malaviya"
+            ],
+            "od": [
+              "ଲାଲବାହାଦୁର ଶାସ୍ତ୍ରୀ",
+              "ଅଟଳ ବିହାରୀ ବାଜପେୟୀ",
+              "ସର୍ଦ୍ଦାର ପଟେଲ",
+              "ମଦନ ମୋହନ ମାଳବ୍ୟ"
+            ]
+          },
+          "answer": 1,
+          "why": {
+            "en": "It marks Atal Bihari Vajpayee's birth anniversary.",
+            "od": "ଏହା ଅଟଳ ବିହାରୀ ବାଜପେୟୀଙ୍କ ଜନ୍ମ ଜୟନ୍ତୀ ।"
+          }
+        }
+      ]
+    }
+  ]
+}

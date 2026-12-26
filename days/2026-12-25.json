@@ -1,0 +1,88 @@
+{
+  "day": "2026-12-25",
+  "items": [
+    {
+      "scope": "national",
+      "category": "Economy",
+      "headline": {
+        "en": "Lok Sabha passes three GST amendment bills; tax officers lose arrest powers",
+        "od": "ଲୋକସଭାରେ ତିନୋଟି GST ସଂଶୋଧନ ବିଲ ପାରିତ; କର ଅଧିକାରୀଙ୍କ ଗିରଫ କ୍ଷମତା ଉଠିଲା"
+      },
+      "what": {
+        "en": "The Lok Sabha passed three bills amending the Central GST, Integrated GST and Union Territory GST laws on 24 December 2026. They remove the arrest powers of tax officers, raise the threshold for criminal prosecution fivefold to ₹5 crore, set a minimum of ₹10,000 for show-cause notices and cut the general penalty from ₹25,000 to ₹10,000.",
+        "od": "ଡିସେମ୍ବର ୨୪, ୨୦୨୬ରେ ଲୋକସଭା କେନ୍ଦ୍ରୀୟ GST, ସମନ୍ୱିତ GST ଓ କେନ୍ଦ୍ରଶାସିତ ଅଞ୍ଚଳ GST ଆଇନ ସଂଶୋଧନ କରୁଥିବା ତିନୋଟି ବିଲ ପାରିତ କରିଛି । ଏଥିରେ କର ଅଧିକାରୀଙ୍କ ଗିରଫ କ୍ଷମତା ଉଠାଯାଇଛି, ଅପରାଧିକ ମାମଲା ସୀମା ପାଞ୍ଚ ଗୁଣ ବଢ଼ି ୫ କୋଟି ଟଙ୍କା ହୋଇଛି, କାରଣ ଦର୍ଶାଅ ନୋଟିସ ପାଇଁ ସର୍ବନିମ୍ନ ୧୦,୦୦୦ ଟଙ୍କା ସୀମା ରଖାଯାଇଛି ଏବଂ ସାଧାରଣ ଜରିମାନା ୨୫,୦୦୦ରୁ ୧୦,୦୦୦ ଟଙ୍କାକୁ କମାଯାଇଛି ।"
+      },
+      "why": {
+        "en": "GST was introduced by the 101st Constitutional Amendment in 2017; changes to it are key economy questions.",
+        "od": "GST ୨୦୧୭ରେ ୧୦୧ତମ ସମ୍ବିଧାନ ସଂଶୋଧନ ଦ୍ୱାରା ଆରମ୍ଭ ହୋଇଥିଲା; ଏହାର ପରିବର୍ତ୍ତନ ଅର୍ଥନୀତିର ମୁଖ୍ୟ ପ୍ରଶ୍ନ ।"
+      },
+      "facts": [
+        {
+          "en": "Provisional refunds of up to 90% of eligible claims are allowed",
+          "od": "ଯୋଗ୍ୟ ଦାବିର ୯୦% ପର୍ଯ୍ୟନ୍ତ ଅସ୍ଥାୟୀ ଫେରସ୍ତ ଅନୁମତି"
+        },
+        {
+          "en": "CGST and UTGST changes take effect from 1 April 2027",
+          "od": "CGST ଓ UTGST ପରିବର୍ତ୍ତନ ଏପ୍ରିଲ ୧, ୨୦୨୭ରୁ ଲାଗୁ"
+        }
+      ],
+      "image": null,
+      "source": {
+        "title": "The Week (PTI): LS passes three GST amendment bills; arrest powers scrapped, prosecution threshold raised to Rs 5 cr",
+        "url": "https://www.theweek.in/wire-updates/business/2026/12/24/ls-passes-three-gst-amendment-bills-arrest-powers-scrapped-prosecution-threshold-raised-to-rs-5-cr.amp.html"
+      },
+      "questions": [
+        {
+          "q": {
+            "en": "Under the GST amendment bills passed in December 2026, the threshold for criminal prosecution is:",
+            "od": "ଡିସେମ୍ବର ୨୦୨୬ରେ ପାରିତ GST ସଂଶୋଧନ ବିଲରେ ଅପରାଧିକ ମାମଲା ସୀମା କେତେ ?"
+          },
+          "options": {
+            "en": [
+              "₹1 crore",
+              "₹2 crore",
+              "₹5 crore",
+              "₹10 crore"
+            ],
+            "od": [
+              "୧ କୋଟି ଟଙ୍କା",
+              "୨ କୋଟି ଟଙ୍କା",
+              "୫ କୋଟି ଟଙ୍କା",
+              "୧୦ କୋଟି ଟଙ୍କା"
+            ]
+          },
+          "answer": 2,
+          "why": {
+            "en": "It was raised fivefold to ₹5 crore.",
+            "od": "ଏହାକୁ ପାଞ୍ଚ ଗୁଣ ବଢ଼ାଇ ୫ କୋଟି ଟଙ୍କା କରାଯାଇଛି ।"
+          }
+        },
+        {
+          "q": {
+            "en": "GST was introduced by which Constitutional Amendment?",
+            "od": "GST କେଉଁ ସମ୍ବିଧାନ ସଂଶୋଧନ ଦ୍ୱାରା ଆରମ୍ଭ ହୋଇଥିଲା ?"
+          },
+          "options": {
+            "en": [
+              "99th",
+              "100th",
+              "101st",
+              "103rd"
+            ],
+            "od": [
+              "୯୯ତମ",
+              "୧୦୦ତମ",
+              "୧୦୧ତମ",
+              "୧୦୩ତମ"
+            ]
+          },
+          "answer": 2,
+          "why": {
+            "en": "The 101st Amendment Act, 2016 brought in GST from July 2017.",
+            "od": "୧୦୧ତମ ସଂଶୋଧନ ଆଇନ, ୨୦୧୬ ଜୁଲାଇ ୨୦୧୭ରୁ GST ଆଣିଲା ।"
+          }
+        }
+      ]
+    }
+  ]
+}
