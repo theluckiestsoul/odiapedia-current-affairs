@@ -1,0 +1,150 @@
+{
+  "day": "2026-12-27",
+  "items": [
+    {
+      "scope": "odisha",
+      "category": "Economy",
+      "headline": {
+        "en": "Odisha clears 37 investment proposals worth ₹84,614 crore",
+        "od": "ଓଡ଼ିଶାରେ ୮୪,୬୧୪ କୋଟି ଟଙ୍କାର ୩୭ଟି ନିବେଶ ପ୍ରସ୍ତାବ ମଞ୍ଜୁର"
+      },
+      "what": {
+        "en": "The 47th High-Level Clearance Authority meeting chaired by Chief Minister Mohan Charan Majhi, along with the 153rd State Level Single Window Clearance Authority meeting, approved 37 projects worth ₹84,614.05 crore across 15 districts on 22 December 2026. They are expected to create 39,095 jobs. The largest is NTPC's ₹11,861.95 crore thermal expansion at Talcher, followed by a ₹9,000 crore AI data centre in Khordha and Vedanta's ₹7,899 crore aluminium smelter expansion at Jharsuguda.",
+        "od": "ମୁଖ୍ୟମନ୍ତ୍ରୀ ମୋହନ ଚରଣ ମାଝୀଙ୍କ ଅଧ୍ୟକ୍ଷତାରେ ୪୭ତମ ଉଚ୍ଚସ୍ତରୀୟ ମଞ୍ଜୁରି କର୍ତ୍ତୃପକ୍ଷ ବୈଠକ ଓ ୧୫୩ତମ ରାଜ୍ୟସ୍ତରୀୟ ଏକକ ୱିଣ୍ଡୋ ମଞ୍ଜୁରି କର୍ତ୍ତୃପକ୍ଷ ବୈଠକରେ ଡିସେମ୍ବର ୨୨, ୨୦୨୬ରେ ୧୫ଟି ଜିଲ୍ଲାରେ ୮୪,୬୧୪.୦୫ କୋଟି ଟଙ୍କାର ୩୭ଟି ପ୍ରକଳ୍ପ ମଞ୍ଜୁର ହୋଇଛି । ଏଥିରୁ ୩୯,୦୯୫ ନିଯୁକ୍ତି ସୃଷ୍ଟି ହେବାର ଆଶା । ସବୁଠୁ ବଡ଼ ପ୍ରକଳ୍ପ ତାଳଚେରରେ NTPCର ୧୧,୮୬୧.୯୫ କୋଟି ଟଙ୍କାର ତାପଜ ବିସ୍ତାର, ତା’ପରେ ଖୋର୍ଦ୍ଧାରେ ୯,୦୦୦ କୋଟି ଟଙ୍କାର AI ଡାଟା ସେଣ୍ଟର ଓ ଝାରସୁଗୁଡ଼ାରେ ବେଦାନ୍ତର ୭,୮୯୯ କୋଟି ଟଙ୍କାର ଆଲୁମିନିୟମ ସ୍ମେଲ୍ଟର ବିସ୍ତାର ।"
+      },
+      "why": {
+        "en": "Investment approvals, the HLCA and major industrial projects in Odisha are common OSSC and OPSC questions.",
+        "od": "ଓଡ଼ିଶାର ନିବେଶ ମଞ୍ଜୁରି, HLCA ଓ ବଡ଼ ଶିଳ୍ପ ପ୍ରକଳ୍ପ OSSC ଓ OPSCରେ ସାଧାରଣ ପ୍ରଶ୍ନ ।"
+      },
+      "facts": [
+        {
+          "en": "The HLCA is chaired by the Chief Minister; the SLSWCA by the Chief Secretary",
+          "od": "HLCAର ଅଧ୍ୟକ୍ଷ ମୁଖ୍ୟମନ୍ତ୍ରୀ; SLSWCAର ଅଧ୍ୟକ୍ଷ ମୁଖ୍ୟ ଶାସନ ସଚିବ"
+        },
+        {
+          "en": "NHPC's 1,000 MW pumped storage project (₹7,732 crore) was also cleared",
+          "od": "NHPCର ୧,୦୦୦ ମେଗାୱାଟ ପମ୍ପଡ ଷ୍ଟୋରେଜ ପ୍ରକଳ୍ପ (୭,୭୩୨ କୋଟି ଟଙ୍କା) ମଧ୍ୟ ମଞ୍ଜୁର"
+        },
+        {
+          "en": "Jindal Stainless will build a ₹7,830 crore ferro alloy complex in Jajpur",
+          "od": "ଜିନ୍ଦଲ ଷ୍ଟେନଲେସ ଯାଜପୁରରେ ୭,୮୩୦ କୋଟି ଟଙ୍କାର ଫେରୋ ଆଲଏ କମ୍ପ୍ଲେକ୍ସ ଗଢ଼ିବ"
+        }
+      ],
+      "image": null,
+      "source": {
+        "title": "OdishaBytes: Odisha approves Rs 84,614 cr investment proposals with 39,095 job potential",
+        "url": "https://odishabytes.com/odisha-approves-rs-84614-cr-investment-proposals-with-39095-job-potential/"
+      },
+      "questions": [
+        {
+          "q": {
+            "en": "Which company's Talcher thermal expansion was the largest project cleared at Odisha's 47th HLCA meeting?",
+            "od": "ଓଡ଼ିଶାର ୪୭ତମ HLCA ବୈଠକରେ ମଞ୍ଜୁର ସବୁଠୁ ବଡ଼ ପ୍ରକଳ୍ପ ତାଳଚେର ତାପଜ ବିସ୍ତାର କେଉଁ କମ୍ପାନୀର ?"
+          },
+          "options": {
+            "en": [
+              "NTPC",
+              "NALCO",
+              "Vedanta",
+              "Tata Power"
+            ],
+            "od": [
+              "NTPC",
+              "ନାଲକୋ",
+              "ବେଦାନ୍ତ",
+              "ଟାଟା ପାୱାର"
+            ]
+          },
+          "answer": 0,
+          "why": {
+            "en": "NTPC's ₹11,861.95 crore Talcher expansion was the largest.",
+            "od": "NTPCର ୧୧,୮୬୧.୯୫ କୋଟି ଟଙ୍କାର ତାଳଚେର ବିସ୍ତାର ସବୁଠୁ ବଡ଼ ।"
+          }
+        },
+        {
+          "q": {
+            "en": "Who chairs Odisha's High-Level Clearance Authority (HLCA)?",
+            "od": "ଓଡ଼ିଶାର ଉଚ୍ଚସ୍ତରୀୟ ମଞ୍ଜୁରି କର୍ତ୍ତୃପକ୍ଷ (HLCA)ର ଅଧ୍ୟକ୍ଷ କିଏ ?"
+          },
+          "options": {
+            "en": [
+              "Governor",
+              "Chief Minister",
+              "Chief Secretary",
+              "Industries Minister"
+            ],
+            "od": [
+              "ରାଜ୍ୟପାଳ",
+              "ମୁଖ୍ୟମନ୍ତ୍ରୀ",
+              "ମୁଖ୍ୟ ଶାସନ ସଚିବ",
+              "ଶିଳ୍ପ ମନ୍ତ୍ରୀ"
+            ]
+          },
+          "answer": 1,
+          "why": {
+            "en": "The HLCA is chaired by the Chief Minister.",
+            "od": "HLCAର ଅଧ୍ୟକ୍ଷ ମୁଖ୍ୟମନ୍ତ୍ରୀ ।"
+          }
+        }
+      ]
+    },
+    {
+      "scope": "national",
+      "category": "Governance",
+      "headline": {
+        "en": "PM Modi chairs the 6th National Conference of Chief Secretaries",
+        "od": "ପ୍ରଧାନମନ୍ତ୍ରୀ ମୋଦୀଙ୍କ ଅଧ୍ୟକ୍ଷତାରେ ମୁଖ୍ୟ ଶାସନ ସଚିବଙ୍କ ଷଷ୍ଠ ଜାତୀୟ ସମ୍ମିଳନୀ"
+      },
+      "what": {
+        "en": "Prime Minister Narendra Modi chaired the two-day 6th National Conference of Chief Secretaries in New Delhi on 26 December 2026, attended by Chief Secretaries of all states and Union Territories. Its four themes were 'Viksit Rajya for Viksit Bharat at 2047', mining for economic growth, stronger state finances and technology in governance.",
+        "od": "ପ୍ରଧାନମନ୍ତ୍ରୀ ନରେନ୍ଦ୍ର ମୋଦୀ ଡିସେମ୍ବର ୨୬, ୨୦୨୬ରେ ନୂଆଦିଲ୍ଲୀରେ ଦୁଇ ଦିନିଆ ମୁଖ୍ୟ ଶାସନ ସଚିବଙ୍କ ଷଷ୍ଠ ଜାତୀୟ ସମ୍ମିଳନୀର ଅଧ୍ୟକ୍ଷତା କରିଥିଲେ, ଯେଉଁଥିରେ ସମସ୍ତ ରାଜ୍ୟ ଓ କେନ୍ଦ୍ରଶାସିତ ଅଞ୍ଚଳର ମୁଖ୍ୟ ଶାସନ ସଚିବ ଯୋଗ ଦେଇଥିଲେ । ଏହାର ଚାରୋଟି ଥିମ ଥିଲା ‘୨୦୪୭ରେ ବିକଶିତ ଭାରତ ପାଇଁ ବିକଶିତ ରାଜ୍ୟ’, ଆର୍ଥିକ ଅଭିବୃଦ୍ଧି ପାଇଁ ଖଣି, ମଜବୁତ ରାଜ୍ୟ ଅର୍ଥ ଓ ଶାସନରେ ପ୍ରଯୁକ୍ତିବିଦ୍ୟା ।"
+      },
+      "why": {
+        "en": "Centre-state coordination and the Viksit Bharat 2047 goal are frequent polity and governance topics.",
+        "od": "କେନ୍ଦ୍ର-ରାଜ୍ୟ ସମନ୍ୱୟ ଓ ବିକଶିତ ଭାରତ ୨୦୪୭ ଲକ୍ଷ୍ୟ ରାଜନୀତି ଓ ଶାସନର ବାରମ୍ବାର ବିଷୟ ।"
+      },
+      "facts": [
+        {
+          "en": "Mining is one of the four themes, important for mineral-rich Odisha",
+          "od": "ଚାରି ଥିମ ମଧ୍ୟରୁ ଖଣି ଗୋଟିଏ, ଯାହା ଖଣିଜ ସମୃଦ୍ଧ ଓଡ଼ିଶା ପାଇଁ ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ"
+        },
+        {
+          "en": "The first such conference was held in 2022 in Dharamshala",
+          "od": "ପ୍ରଥମ ଏଭଳି ସମ୍ମିଳନୀ ୨୦୨୨ରେ ଧରମଶାଳାରେ ହୋଇଥିଲା"
+        }
+      ],
+      "image": null,
+      "source": {
+        "title": "Akashvani News: PM Modi chairs 6th National Conference of Chief Secretaries in New Delhi",
+        "url": "https://newsonair.gov.in/pm-modi-chairs-6th-national-conference-of-chief-secretaries-in-new-delhi/"
+      },
+      "questions": [
+        {
+          "q": {
+            "en": "Which of these was a theme of the 6th National Conference of Chief Secretaries (December 2026)?",
+            "od": "ମୁଖ୍ୟ ଶାସନ ସଚିବଙ୍କ ଷଷ୍ଠ ଜାତୀୟ ସମ୍ମିଳନୀ (ଡିସେମ୍ବର ୨୦୨୬)ର ଥିମ କେଉଁଟି ?"
+          },
+          "options": {
+            "en": [
+              "Mining for economic growth",
+              "Space exploration",
+              "Sports infrastructure",
+              "Foreign trade agreements"
+            ],
+            "od": [
+              "ଆର୍ଥିକ ଅଭିବୃଦ୍ଧି ପାଇଁ ଖଣି",
+              "ମହାକାଶ ଅନୁସନ୍ଧାନ",
+              "କ୍ରୀଡ଼ା ଭିତ୍ତିଭୂମି",
+              "ବିଦେଶୀ ବାଣିଜ୍ୟ ଚୁକ୍ତି"
+            ]
+          },
+          "answer": 0,
+          "why": {
+            "en": "Mining for economic growth was one of its four themes.",
+            "od": "ଆର୍ଥିକ ଅଭିବୃଦ୍ଧି ପାଇଁ ଖଣି ଏହାର ଚାରି ଥିମ ମଧ୍ୟରୁ ଗୋଟିଏ ।"
+          }
+        }
+      ]
+    }
+  ]
+}
