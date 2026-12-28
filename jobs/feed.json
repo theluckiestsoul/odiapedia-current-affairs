@@ -2392,5 +2392,89 @@
    "note": "Dates extended again by OSSSC Notification No. IIE-103/2026-3945/OSSSC (22 Dec 2026): register or re-register by 27 Dec 2026, and submit the online application by 31 Dec 2026. Check the notice on osssc.gov.in."
   },
   "updates": []
+ },
+ {
+  "id": "2026-12-28-ossc-ctsre-2026",
+  "slug": "ossc-advertisement-for-recruitment-to-various-posts-of-combined-techni",
+  "job": {
+   "org": "OSSC",
+   "title": "Combined Technical Services Recruitment Examination (CTSRE)-2026: Junior Engineer (Civil) and Architectural Assistant",
+   "advtNo": "4717/OSSC dated 24.12.2026",
+   "posts": 294,
+   "qualification": "Junior Engineer (Civil): Diploma in Civil Engineering or an equivalent qualification. Architectural Assistant: Diploma in Architectural Assistantship. The institution must be recognised by the Odisha council of technical education and vocational training. Candidates must also have passed Odia as the advertisement says.",
+   "ageLimit": "21 to 42 years on 1 January 2026, with relaxation as the advertisement says",
+   "applyStart": "2027-01-02",
+   "applyEnd": "2027-02-04",
+   "examDate": "To be announced on ossc.gov.in",
+   "fee": "₹500; no fee for SC, ST and PwD candidates. The fee is refunded to candidates who sit the first stage of the examination.",
+   "officialPage": "https://www.ossc.gov.in/Public/OSSC/Default.aspx",
+   "applyUrl": "https://www.ossc.gov.in/Public/OSSC/Default.aspx",
+   "stage": "upcoming",
+   "note": "Register and pay the fee from 2 January to 1 February 2027; submit the form by 4 February 2027. The form can be edited until 7 February 2027. 294 posts, 98 for women: 285 Junior Engineer (Civil), of which 214 are under the Engineer-in-Chief, Water Resources and 71 under the Engineer-in-Chief, Civil, and 9 Architectural Assistant.",
+   "source": "OSSC Advertisement No. 4717/OSSC dated 24.12.2026 (official PDF on ossc.gov.in)",
+   "confidence": "high"
+  },
+  "updates": []
+ },
+ {
+  "id": "2026-12-28-ossc-cglre-specialist-2026",
+  "slug": "ossc-indicative-advertisement-for-combined-graduate-level-recruitment",
+  "job": {
+   "org": "OSSC",
+   "title": "Combined Graduate Level Recruitment Examination for Group-B Specialist Posts (CGLRE Specialist)-2026",
+   "advtNo": "4710/OSSC dated 24.12.2026",
+   "posts": 77,
+   "ageLimit": "21 to 42 years on 1 January 2026, with the usual relaxation",
+   "examDate": "To be announced in the detailed advertisement",
+   "fee": "To be announced in the detailed advertisement",
+   "officialPage": "https://www.ossc.gov.in/Public/OSSC/Default.aspx",
+   "stage": "upcoming",
+   "note": "77 posts in Group-B (Pay Level 9): 28 Statistical Investigator and 25 Technical Assistant in DIETs and BIETs, 17 Field Assistant (Textiles and Handloom), 4 Inspector of Legal Metrology, 2 Physiotherapist (Sports and Youth Services) and 1 Statistical Assistant (OSSC). This is OSSC's indicative advertisement, which OSSC calls provisional. The online application dates will come in the detailed advertisement.",
+   "source": "OSSC Indicative Advertisement No. IIE-71/2026-4710/OSSC dated 24.12.2026 (official PDF)",
+   "confidence": "high"
+  },
+  "updates": []
+ },
+ {
+  "id": "2026-12-28-opsc-insurance-medical-officer-2026",
+  "slug": "opsc-23-insurance-medical-officer-written-examination-written-examinat",
+  "job": {
+   "org": "OPSC",
+   "title": "Insurance Medical Officer 2026",
+   "advtNo": "16 of 2026-27",
+   "posts": 58,
+   "examDate": "Written examination: 21 February 2027 (tentative, from OPSC's recruitment calendar)",
+   "officialPage": "https://opsc.gov.in/recruitment_calendar/",
+   "stage": "upcoming",
+   "note": "58 posts under the Labour and ESI Department. This comes from OPSC's tentative recruitment calendar for 2026, which gives 1 December 2026 as the date of the advertisement. On 28 December 2026 we did not find the advertisement on OPSC's website. The application dates will come with it.",
+   "source": "OPSC Tentative Recruitment Calendar for the year 2026, row 23 (opsc.gov.in), read on 28 December 2026",
+   "confidence": "high"
+  },
+  "updates": []
+ },
+ {
+  "id": "2026-12-28-ousssc-cpse-2024-validation-window",
+  "slug": "ousssc-special-validation-window-for-candidates-who-applied-under-orig",
+  "job": {
+   "org": "OUSSSC",
+   "title": "Combined Police Service Examination (CPSE)-2024: final data validation window for applicants",
+   "advtNo": "Notice No. 974 dated 25.11.2026",
+   "officialPage": "https://ousssc.odisha.gov.in/",
+   "stage": "closed",
+   "note": "Closed. The final window for data validation was open from 26 November 2026, 10 am to 4 December 2026, 10 pm, only for candidates who had already applied under Advertisement No. 02-CPSE-2024/OPRB. It took no new applications.",
+   "source": "OUSSSC website notice of 25 November 2026 (Notice No. 974)",
+   "confidence": "high"
+  },
+  "updates": []
+ },
+ {
+  "id": "2026-12-28-dup-aiims-pts2",
+  "slug": "aiims-bhubaneswar-11-recruitment-for-project-technical-support-ii-post",
+  "action": "discard"
+ },
+ {
+  "id": "2026-12-28-dup-aiims-sr",
+  "slug": "aiims-bhubaneswar-11-advertisement-for-senior-residents",
+  "action": "discard"
  }
 ]
