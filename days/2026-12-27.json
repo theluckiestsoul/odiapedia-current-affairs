@@ -89,6 +89,60 @@
       ]
     },
     {
+      "scope": "odisha",
+      "category": "Culture",
+      "headline": {
+        "en": "International Odissi Dance Festival begins in Bhubaneswar",
+        "od": "ଭୁବନେଶ୍ୱରରେ ଆନ୍ତର୍ଜାତୀୟ ଓଡ଼ିଶୀ ନୃତ୍ୟ ମହୋତ୍ସବ ଆରମ୍ଭ"
+      },
+      "what": {
+        "en": "The five-day International Odissi Dance Festival began on 26 December at Rabindra Mandap, Bhubaneswar, organised by the Guru Kelucharan Mohapatra Odissi Research Centre with the Culture Department. 116 performances, including 11 dancers from abroad, are scheduled until 30 December.",
+        "od": "ପାଞ୍ଚ ଦିନିଆ ଆନ୍ତର୍ଜାତୀୟ ଓଡ଼ିଶୀ ନୃତ୍ୟ ମହୋତ୍ସବ ୨୬ ଡିସେମ୍ବରରେ ଭୁବନେଶ୍ୱର ରବୀନ୍ଦ୍ର ମଣ୍ଡପରେ ଆରମ୍ଭ ହେଲା, ଗୁରୁ କେଳୁଚରଣ ମହାପାତ୍ର ଓଡ଼ିଶୀ ଗବେଷଣା କେନ୍ଦ୍ର ଓ ସଂସ୍କୃତି ବିଭାଗ ଦ୍ୱାରା ଆୟୋଜିତ । ୩୦ ଡିସେମ୍ବର ପର୍ଯ୍ୟନ୍ତ ବିଦେଶର ୧୧ ନୃତ୍ୟଶିଳ୍ପୀଙ୍କ ସମେତ ୧୧୬ଟି ପରିବେଷଣ ହେବ ।"
+      },
+      "why": {
+        "en": "Promotes Odissi, one of India's classical dances, on the global stage.",
+        "od": "ଭାରତର ଶାସ୍ତ୍ରୀୟ ନୃତ୍ୟ ଓଡ଼ିଶୀକୁ ବିଶ୍ୱ ମଞ୍ଚରେ ପ୍ରୋତ୍ସାହନ ।"
+      },
+      "facts": [
+        {
+          "en": "Dancers come from the USA, Australia, Thailand, Singapore, South Africa, Sri Lanka and Nepal.",
+          "od": "ଆମେରିକା, ଅଷ୍ଟ୍ରେଲିଆ, ଥାଇଲାଣ୍ଡ, ସିଙ୍ଗାପୁର, ଦକ୍ଷିଣ ଆଫ୍ରିକା, ଶ୍ରୀଲଙ୍କା ଓ ନେପାଳରୁ ନୃତ୍ୟଶିଳ୍ପୀ ।"
+        }
+      ],
+      "image": null,
+      "source": {
+        "title": "OdishaBytes",
+        "url": "https://odishabytes.com/bhubaneswar-to-stage-international-odissi-dance-festival-from-dec-26/"
+      },
+      "questions": [
+        {
+          "q": {
+            "en": "Where is the International Odissi Dance Festival 2026 being held?",
+            "od": "ଆନ୍ତର୍ଜାତୀୟ ଓଡ଼ିଶୀ ନୃତ୍ୟ ମହୋତ୍ସବ ୨୦୨୬ କେଉଁଠି ହେଉଛି ?"
+          },
+          "options": {
+            "en": [
+              "Jayadev Bhawan",
+              "Rabindra Mandap",
+              "Kalinga Stadium",
+              "Utkal Mandap"
+            ],
+            "od": [
+              "ଜୟଦେବ ଭବନ",
+              "ରବୀନ୍ଦ୍ର ମଣ୍ଡପ",
+              "କଳିଙ୍ଗ ଷ୍ଟାଡିୟମ",
+              "ଉତ୍କଳ ମଣ୍ଡପ"
+            ]
+          },
+          "answer": 1,
+          "why": {
+            "en": "Rabindra Mandap, Bhubaneswar.",
+            "od": "ଭୁବନେଶ୍ୱର ରବୀନ୍ଦ୍ର ମଣ୍ଡପ ।"
+          }
+        }
+      ]
+    },
+    {
       "scope": "national",
       "category": "Governance",
       "headline": {

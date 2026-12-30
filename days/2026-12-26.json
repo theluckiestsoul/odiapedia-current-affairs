@@ -2,6 +2,64 @@
   "day": "2026-12-26",
   "items": [
     {
+      "scope": "odisha",
+      "category": "Polity",
+      "headline": {
+        "en": "Odisha marks Good Governance Day on Vajpayee's 102nd birth anniversary",
+        "od": "ବାଜପେୟୀଙ୍କ ୧୦୨ତମ ଜୟନ୍ତୀରେ ଓଡ଼ିଶାରେ ସୁଶାସନ ଦିବସ ପାଳନ"
+      },
+      "what": {
+        "en": "At the state-level event in Bhubaneswar on 25 December, Deputy CM K V Singh Deo recalled that Atal Bihari Vajpayee announced eight irrigation projects for drought-prone Balangir, and that work has begun on the Upper Lanth Irrigation Project.",
+        "od": "୨୫ ଡିସେମ୍ବରରେ ଭୁବନେଶ୍ୱରରେ ରାଜ୍ୟସ୍ତରୀୟ କାର୍ଯ୍ୟକ୍ରମରେ ଉପମୁଖ୍ୟମନ୍ତ୍ରୀ କେ ଭି ସିଂହଦେଓ କହିଲେ ଯେ ଅଟଳ ବିହାରୀ ବାଜପେୟୀ ମରୁଡ଼ି ପ୍ରବଣ ବଲାଙ୍ଗୀର ପାଇଁ ଆଠଟି ଜଳସେଚନ ପ୍ରକଳ୍ପ ଘୋଷଣା କରିଥିଲେ ଏବଂ ଅପର ଲାନ୍ଥ ଜଳସେଚନ ପ୍ରକଳ୍ପର କାମ ଆରମ୍ଭ ହୋଇଛି ।"
+      },
+      "why": {
+        "en": "Links Vajpayee's legacy to Odisha's irrigation and rural roads.",
+        "od": "ଓଡ଼ିଶାର ଜଳସେଚନ ଓ ଗ୍ରାମୀଣ ରାସ୍ତାରେ ବାଜପେୟୀଙ୍କ ଅବଦାନ ।"
+      },
+      "facts": [
+        {
+          "en": "Good Governance Day has been observed on 25 December since 2014.",
+          "od": "୨୦୧୪ରୁ ୨୫ ଡିସେମ୍ବରକୁ ସୁଶାସନ ଦିବସ ଭାବେ ପାଳନ କରାଯାଉଛି ।"
+        },
+        {
+          "en": "PMGSY, launched under Vajpayee, gave rural connectivity a new direction.",
+          "od": "ବାଜପେୟୀଙ୍କ ସମୟରେ ଆରମ୍ଭ ପିଏମଜିଏସୱାଇ ଗ୍ରାମୀଣ ସଂଯୋଗକୁ ନୂଆ ଦିଗ ଦେଲା ।"
+        }
+      ],
+      "image": null,
+      "source": {
+        "title": "The Hawk",
+        "url": "https://www.thehawk.in/news/states-and-uts/odisha/odisha-dy-cm-recalls-vajpayees-affection-for-the-state"
+      },
+      "questions": [
+        {
+          "q": {
+            "en": "Vajpayee announced eight irrigation projects for which drought-prone Odisha district?",
+            "od": "ବାଜପେୟୀ ମରୁଡ଼ି ପ୍ରବଣ କେଉଁ ଜିଲ୍ଲା ପାଇଁ ଆଠଟି ଜଳସେଚନ ପ୍ରକଳ୍ପ ଘୋଷଣା କରିଥିଲେ ?"
+          },
+          "options": {
+            "en": [
+              "Kalahandi",
+              "Balangir",
+              "Nuapada",
+              "Bargarh"
+            ],
+            "od": [
+              "କଳାହାଣ୍ଡି",
+              "ବଲାଙ୍ଗୀର",
+              "ନୂଆପଡ଼ା",
+              "ବରଗଡ଼"
+            ]
+          },
+          "answer": 1,
+          "why": {
+            "en": "Balangir.",
+            "od": "ବଲାଙ୍ଗୀର ।"
+          }
+        }
+      ]
+    },
+    {
       "scope": "national",
       "category": "Governance",
       "headline": {
@@ -55,6 +113,172 @@
           "why": {
             "en": "It marks Atal Bihari Vajpayee's birth anniversary.",
             "od": "ଏହା ଅଟଳ ବିହାରୀ ବାଜପେୟୀଙ୍କ ଜନ୍ମ ଜୟନ୍ତୀ ।"
+          }
+        }
+      ]
+    },
+    {
+      "scope": "national",
+      "category": "Economy",
+      "headline": {
+        "en": "Cabinet approves revised Model Bilateral Investment Treaty",
+        "od": "କେନ୍ଦ୍ର କ୍ୟାବିନେଟରେ ସଂଶୋଧିତ ମଡେଲ ଦ୍ୱିପାକ୍ଷିକ ନିବେଶ ଚୁକ୍ତି ଅନୁମୋଦିତ"
+      },
+      "what": {
+        "en": "The Union Cabinet approved a revamped Model Bilateral Investment Treaty (BIT), replacing the 2015 model, to strengthen investment protection, shorten dispute-resolution timelines and speed up negotiations.",
+        "od": "କେନ୍ଦ୍ର କ୍ୟାବିନେଟ ୨୦୧୫ ମଡେଲର ସ୍ଥାନରେ ନୂଆ ମଡେଲ ଦ୍ୱିପାକ୍ଷିକ ନିବେଶ ଚୁକ୍ତି (ବିଆଇଟି) ଅନୁମୋଦନ କଲା, ଯାହା ନିବେଶ ସୁରକ୍ଷା ବଢ଼ାଇବ, ବିବାଦ ସମାଧାନ ସମୟ କମାଇବ ଓ ବୁଝାମଣା ଦ୍ରୁତ କରିବ ।"
+      },
+      "why": {
+        "en": "Aims to attract more foreign investment.",
+        "od": "ଅଧିକ ବିଦେଶୀ ନିବେଶ ଆକର୍ଷିତ କରିବା ଲକ୍ଷ୍ୟ ।"
+      },
+      "facts": [
+        {
+          "en": "India has signed nearly 90 BITs.",
+          "od": "ଭାରତ ପ୍ରାୟ ୯୦ଟି ବିଆଇଟି ସ୍ୱାକ୍ଷର କରିଛି ।"
+        },
+        {
+          "en": "The revamp was announced in the 2025-26 Budget.",
+          "od": "୨୦୨୫-୨୬ ବଜେଟରେ ଏହା ଘୋଷଣା ହୋଇଥିଲା ।"
+        }
+      ],
+      "image": null,
+      "source": {
+        "title": "The Week (PTI)",
+        "url": "https://www.theweek.in/wire-updates/business/2026/12/25/cabinet-approves-revamped-model-bilateral-investment-treaty-to-boost-foreign-investment.html"
+      },
+      "questions": [
+        {
+          "q": {
+            "en": "The new Model BIT replaces the model of which year?",
+            "od": "ନୂଆ ମଡେଲ ବିଆଇଟି କେଉଁ ବର୍ଷର ମଡେଲକୁ ବଦଳାଉଛି ?"
+          },
+          "options": {
+            "en": [
+              "2005",
+              "2012",
+              "2015",
+              "2020"
+            ],
+            "od": [
+              "୨୦୦୫",
+              "୨୦୧୨",
+              "୨୦୧୫",
+              "୨୦୨୦"
+            ]
+          },
+          "answer": 2,
+          "why": {
+            "en": "It replaces the 2015 model.",
+            "od": "ଏହା ୨୦୧୫ ମଡେଲକୁ ବଦଳାଏ ।"
+          }
+        }
+      ]
+    },
+    {
+      "scope": "national",
+      "category": "Defence",
+      "headline": {
+        "en": "DRDO completes deep-dive trials of High Endurance Autonomous Underwater Vehicle",
+        "od": "ଡିଆରଡିଓର ଉଚ୍ଚ ସହନଶୀଳ ସ୍ୱୟଂଚାଳିତ ଜଳତଳ ଯାନର ଗଭୀର ଡାଇଭ ପରୀକ୍ଷା ସମ୍ପୂର୍ଣ୍ଣ"
+      },
+      "what": {
+        "en": "DRDO's Naval Science and Technological Laboratory completed deep-dive trials of the indigenous High Endurance Autonomous Underwater Vehicle (HEAUV) in the Arabian Sea. Its indigenous SONARs, developed by NPOL, detected targets and mapped the seabed.",
+        "od": "ଡିଆରଡିଓର ନୌସେନା ବିଜ୍ଞାନ ଓ ପ୍ରଯୁକ୍ତି ପରୀକ୍ଷାଗାର ଆରବ ସାଗରରେ ସ୍ୱଦେଶୀ ଉଚ୍ଚ ସହନଶୀଳ ସ୍ୱୟଂଚାଳିତ ଜଳତଳ ଯାନ (ଏଚଇଏୟୁଭି)ର ଗଭୀର ଡାଇଭ ପରୀକ୍ଷା ସମ୍ପୂର୍ଣ୍ଣ କଲା । ଏନପିଓଏଲ ନିର୍ମିତ ସ୍ୱଦେଶୀ ସୋନାର ଲକ୍ଷ୍ୟ ଚିହ୍ନଟ କଲା ଓ ସମୁଦ୍ର ତଳର ମାନଚିତ୍ର କଲା ।"
+      },
+      "why": {
+        "en": "Boosts the Navy's underwater surveillance with home-grown technology.",
+        "od": "ସ୍ୱଦେଶୀ ପ୍ରଯୁକ୍ତିରେ ନୌସେନାର ଜଳତଳ ନିରୀକ୍ଷଣ ବଢ଼ାଏ ।"
+      },
+      "facts": [
+        {
+          "en": "NSTL is in Visakhapatnam.",
+          "od": "ଏନଏସଟିଏଲ ବିଶାଖାପାଟଣାରେ ଅଛି ।"
+        }
+      ],
+      "image": null,
+      "source": {
+        "title": "News On AIR",
+        "url": "https://newsonair.gov.in/drdo-successfully-completes-deep-dive-trials-of-high-endurance-autonomous-underwater-vehicle-in-arabian-sea/"
+      },
+      "questions": [
+        {
+          "q": {
+            "en": "Which DRDO lab conducted the HEAUV deep-dive trials?",
+            "od": "କେଉଁ ଡିଆରଡିଓ ପରୀକ୍ଷାଗାର ଏଚଇଏୟୁଭି ପରୀକ୍ଷା କଲା ?"
+          },
+          "options": {
+            "en": [
+              "DRDL",
+              "NSTL",
+              "ARDE",
+              "DLRL"
+            ],
+            "od": [
+              "ଡିଆରଡିଏଲ",
+              "ଏନଏସଟିଏଲ",
+              "ଏଆରଡିଇ",
+              "ଡିଏଲଆରଏଲ"
+            ]
+          },
+          "answer": 1,
+          "why": {
+            "en": "The Naval Science and Technological Laboratory.",
+            "od": "ନୌସେନା ବିଜ୍ଞାନ ଓ ପ୍ରଯୁକ୍ତି ପରୀକ୍ଷାଗାର ।"
+          }
+        }
+      ]
+    },
+    {
+      "scope": "national",
+      "category": "Environment",
+      "headline": {
+        "en": "New springtail species 'Willowsia jaswanti' found in Arunachal Pradesh",
+        "od": "ଅରୁଣାଚଳରେ ନୂଆ ସ୍ପ୍ରିଙ୍ଗଟେଲ ପ୍ରଜାତି 'ୱିଲୋସିଆ ଜସୱନ୍ତି'"
+      },
+      "what": {
+        "en": "Zoological Survey of India researchers found a new springtail species, Willowsia jaswanti, in the pine forests of Tawang district. It is named after Rifleman Jaswant Singh Rawat, Maha Vir Chakra hero of the 1962 Battle of Nuranang.",
+        "od": "ଭାରତୀୟ ପ୍ରାଣୀ ସର୍ବେକ୍ଷଣ ଗବେଷକମାନେ ତାୱାଙ୍ଗ ଜିଲ୍ଲାର ପାଇନ ଜଙ୍ଗଲରେ ନୂଆ ସ୍ପ୍ରିଙ୍ଗଟେଲ ପ୍ରଜାତି ୱିଲୋସିଆ ଜସୱନ୍ତି ଆବିଷ୍କାର କଲେ । ୧୯୬୨ ନୁରାନଙ୍ଗ ଯୁଦ୍ଧର ମହାବୀର ଚକ୍ର ବିଜେତା ରାଇଫଲମ୍ୟାନ ଜସୱନ୍ତ ସିଂହ ରାୱତଙ୍କ ନାମରେ ଏହାର ନାମକରଣ ।"
+      },
+      "why": {
+        "en": "Adds to India's biodiversity records and honours a war hero.",
+        "od": "ଭାରତର ଜୈବ ବିବିଧତା ତାଲିକାରେ ଯୋଗ ଓ ଜଣେ ଯୁଦ୍ଧ ବୀରଙ୍କୁ ସମ୍ମାନ ।"
+      },
+      "facts": [
+        {
+          "en": "Springtails belong to the order Collembola.",
+          "od": "ସ୍ପ୍ରିଙ୍ଗଟେଲ କଲେମ୍ବୋଲା ବର୍ଗର ।"
+        }
+      ],
+      "image": null,
+      "source": {
+        "title": "The Week (PTI)",
+        "url": "https://www.theweek.in/wire-updates/national/2026/12/25/new-springtail-species-discovered-in-arunachal-named-after-war-hero-jaswant-singh-rawat.html"
+      },
+      "questions": [
+        {
+          "q": {
+            "en": "Willowsia jaswanti was discovered in which district?",
+            "od": "ୱିଲୋସିଆ ଜସୱନ୍ତି କେଉଁ ଜିଲ୍ଲାରେ ମିଳିଲା ?"
+          },
+          "options": {
+            "en": [
+              "Tawang",
+              "Ziro",
+              "Changlang",
+              "West Kameng"
+            ],
+            "od": [
+              "ତାୱାଙ୍ଗ",
+              "ଜିରୋ",
+              "ଚାଙ୍ଗଲାଙ୍ଗ",
+              "ପଶ୍ଚିମ କାମେଙ୍ଗ"
+            ]
+          },
+          "answer": 0,
+          "why": {
+            "en": "Tawang district, Arunachal Pradesh.",
+            "od": "ଅରୁଣାଚଳର ତାୱାଙ୍ଗ ଜିଲ୍ଲା ।"
           }
         }
       ]

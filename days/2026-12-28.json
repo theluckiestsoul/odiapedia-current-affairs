@@ -166,6 +166,60 @@
           }
         }
       ]
+    },
+    {
+      "scope": "world",
+      "category": "Important Days",
+      "headline": {
+        "en": "International Day of Epidemic Preparedness observed on 27 December",
+        "od": "୨୭ ଡିସେମ୍ବରରେ ଆନ୍ତର୍ଜାତୀୟ ମହାମାରୀ ପ୍ରସ୍ତୁତି ଦିବସ"
+      },
+      "what": {
+        "en": "The International Day of Epidemic Preparedness is observed every year on 27 December, as set by UN General Assembly resolution 75/27 in 2020, to stress prevention of and preparedness for epidemics.",
+        "od": "ଜାତିସଂଘ ସାଧାରଣ ସଭାର ୨୦୨୦ ପ୍ରସ୍ତାବ ୭୫/୨୭ ଅନୁସାରେ ପ୍ରତିବର୍ଷ ୨୭ ଡିସେମ୍ବରରେ ଆନ୍ତର୍ଜାତୀୟ ମହାମାରୀ ପ୍ରସ୍ତୁତି ଦିବସ ପାଳନ କରାଯାଏ, ମହାମାରୀ ରୋକିବା ଓ ପ୍ରସ୍ତୁତି ଉପରେ ଗୁରୁତ୍ୱ ଦେବା ପାଇଁ ।"
+      },
+      "why": {
+        "en": "Frequently asked in exams on important days.",
+        "od": "ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ଦିବସ ପ୍ରଶ୍ନରେ ପ୍ରାୟ ଆସେ ।"
+      },
+      "facts": [
+        {
+          "en": "The first such day was observed in 2020.",
+          "od": "ପ୍ରଥମ ଦିବସ ୨୦୨୦ରେ ପାଳିତ ହୋଇଥିଲା ।"
+        }
+      ],
+      "image": null,
+      "source": {
+        "title": "UN News",
+        "url": "https://news.un.org/en/story/2020/12/1080922"
+      },
+      "questions": [
+        {
+          "q": {
+            "en": "When is the International Day of Epidemic Preparedness observed?",
+            "od": "ଆନ୍ତର୍ଜାତୀୟ ମହାମାରୀ ପ୍ରସ୍ତୁତି ଦିବସ କେବେ ପାଳନ ହୁଏ ?"
+          },
+          "options": {
+            "en": [
+              "7 April",
+              "27 December",
+              "1 December",
+              "10 October"
+            ],
+            "od": [
+              "୭ ଏପ୍ରିଲ",
+              "୨୭ ଡିସେମ୍ବର",
+              "୧ ଡିସେମ୍ବର",
+              "୧୦ ଅକ୍ଟୋବର"
+            ]
+          },
+          "answer": 1,
+          "why": {
+            "en": "27 December.",
+            "od": "୨୭ ଡିସେମ୍ବର ।"
+          }
+        }
+      ]
     }
   ]
 }

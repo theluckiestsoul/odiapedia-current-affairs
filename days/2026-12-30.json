@@ -226,6 +226,64 @@
       ]
     },
     {
+      "scope": "odisha",
+      "category": "Polity",
+      "headline": {
+        "en": "President Murmu begins five-day Odisha visit with BPUT convocation",
+        "od": "ବିପିୟୁଟି ଦୀକ୍ଷାନ୍ତ ସହ ରାଷ୍ଟ୍ରପତି ମୁର୍ମୁଙ୍କ ପାଞ୍ଚ ଦିନିଆ ଓଡ଼ିଶା ଗସ୍ତ ଆରମ୍ଭ"
+      },
+      "what": {
+        "en": "President Droupadi Murmu began a five-day Odisha visit on 29 December, attending the 13th convocation of Biju Patnaik University of Technology in Raurkela. Her schedule includes Khallikote Unitary University's first convocation, the 25th Janjati National Sports Competition in Bhubaneswar, and flagging off a new Badampahar–Puri express.",
+        "od": "ରାଷ୍ଟ୍ରପତି ଦ୍ରୌପଦୀ ମୁର୍ମୁ ୨୯ ଡିସେମ୍ବରରେ ରାଉରକେଲାରେ ବିଜୁ ପଟ୍ଟନାୟକ ବୈଷୟିକ ବିଶ୍ୱବିଦ୍ୟାଳୟର ୧୩ତମ ଦୀକ୍ଷାନ୍ତ ଉତ୍ସବରେ ଯୋଗଦେଇ ପାଞ୍ଚ ଦିନିଆ ଓଡ଼ିଶା ଗସ୍ତ ଆରମ୍ଭ କଲେ । ଖଲ୍ଲିକୋଟ ଏକକ ବିଶ୍ୱବିଦ୍ୟାଳୟର ପ୍ରଥମ ଦୀକ୍ଷାନ୍ତ, ଭୁବନେଶ୍ୱରରେ ୨୫ତମ ଜନଜାତି ଜାତୀୟ କ୍ରୀଡ଼ା ପ୍ରତିଯୋଗିତା ଓ ନୂଆ ବାଦାମପାହାଡ଼-ପୁରୀ ଏକ୍ସପ୍ରେସକୁ ସବୁଜ ସଙ୍କେତ ତାଙ୍କ କାର୍ଯ୍ୟସୂଚୀରେ ଅଛି ।"
+      },
+      "why": {
+        "en": "The President is from Rairangpur, Mayurbhanj.",
+        "od": "ରାଷ୍ଟ୍ରପତି ମୟୂରଭଞ୍ଜର ରାଇରଙ୍ଗପୁରର ।"
+      },
+      "facts": [
+        {
+          "en": "Over 30,000 graduates were to receive degrees at the BPUT convocation.",
+          "od": "ବିପିୟୁଟି ଦୀକ୍ଷାନ୍ତରେ ୩୦,୦୦୦ରୁ ଅଧିକ ସ୍ନାତକ ଡିଗ୍ରୀ ପାଇବେ ।"
+        },
+        {
+          "en": "Badampahar station is redeveloped under the Amrit Bharat Station Scheme.",
+          "od": "ଅମୃତ ଭାରତ ଷ୍ଟେସନ ଯୋଜନାରେ ବାଦାମପାହାଡ଼ ଷ୍ଟେସନ ନବୀକରଣ ।"
+        }
+      ],
+      "image": null,
+      "source": {
+        "title": "OdishaBytes",
+        "url": "https://odishabytes.com/president-murmu-begins-5-day-odisha-tour-with-bput-convocation-rail-health-tribal-push-on-cards/"
+      },
+      "questions": [
+        {
+          "q": {
+            "en": "BPUT, whose 13th convocation the President attended, is located in",
+            "od": "ରାଷ୍ଟ୍ରପତି ଯୋଗଦେଇଥିବା ବିପିୟୁଟି କେଉଁଠି ଅବସ୍ଥିତ ?"
+          },
+          "options": {
+            "en": [
+              "Bhubaneswar",
+              "Raurkela",
+              "Brahmapur",
+              "Sambalpur"
+            ],
+            "od": [
+              "ଭୁବନେଶ୍ୱର",
+              "ରାଉରକେଲା",
+              "ବ୍ରହ୍ମପୁର",
+              "ସମ୍ବଲପୁର"
+            ]
+          },
+          "answer": 1,
+          "why": {
+            "en": "BPUT is in Raurkela.",
+            "od": "ବିପିୟୁଟି ରାଉରକେଲାରେ ।"
+          }
+        }
+      ]
+    },
+    {
       "scope": "national",
       "category": "Polity",
       "headline": {
