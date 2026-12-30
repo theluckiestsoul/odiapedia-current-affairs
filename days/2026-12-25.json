@@ -83,6 +83,60 @@
           }
         }
       ]
+    },
+    {
+      "scope": "national",
+      "category": "Economy",
+      "headline": {
+        "en": "India's seafood exports hit record ₹73,890 crore in 2025-26",
+        "od": "୨୦୨୫-୨୬ରେ ଭାରତର ସାମୁଦ୍ରିକ ଖାଦ୍ୟ ରପ୍ତାନି ରେକର୍ଡ ୭୩,୮୯୦ କୋଟି ଟଙ୍କା"
+      },
+      "what": {
+        "en": "India's seafood exports reached a record ₹73,890.46 crore (US$8.46 billion) in 2025-26, up 18.4%, with a volume of 19.72 lakh tonnes. Fish production rose 9% to 215.56 lakh tonnes.",
+        "od": "୨୦୨୫-୨୬ରେ ଭାରତର ସାମୁଦ୍ରିକ ଖାଦ୍ୟ ରପ୍ତାନି ୧୮.୪% ବଢ଼ି ରେକର୍ଡ ୭୩,୮୯୦.୪୬ କୋଟି ଟଙ୍କା (୮.୪୬ ବିଲିୟନ ଡଲାର) ହେଲା, ପରିମାଣ ୧୯.୭୨ ଲକ୍ଷ ଟନ । ମାଛ ଉତ୍ପାଦନ ୯% ବଢ଼ି ୨୧୫.୫୬ ଲକ୍ଷ ଟନ ହେଲା ।"
+      },
+      "why": {
+        "en": "Fisheries is a major source of livelihood and exports.",
+        "od": "ମତ୍ସ୍ୟ ଜୀବିକା ଓ ରପ୍ତାନିର ବଡ଼ ଉତ୍ସ ।"
+      },
+      "facts": [
+        {
+          "en": "Inland fish production was 169.44 lakh tonnes and marine 46.12 lakh tonnes.",
+          "od": "ଅନ୍ତର୍ଦେଶୀୟ ମାଛ ୧୬୯.୪୪ ଲକ୍ଷ ଟନ ଓ ସାମୁଦ୍ରିକ ୪୬.୧୨ ଲକ୍ଷ ଟନ ।"
+        }
+      ],
+      "image": null,
+      "source": {
+        "title": "DD India (PIB)",
+        "url": "https://ddindia.co.in/2026/12/indias-seafood-exports-hit-record-rs-73890-crore-in-fy26-fish-production-rises-to-215-56-lakh-tonnes/"
+      },
+      "questions": [
+        {
+          "q": {
+            "en": "India's fish production in 2025-26 was",
+            "od": "୨୦୨୫-୨୬ରେ ଭାରତର ମାଛ ଉତ୍ପାଦନ କେତେ ?"
+          },
+          "options": {
+            "en": [
+              "175.4 lakh tonnes",
+              "197.75 lakh tonnes",
+              "215.56 lakh tonnes",
+              "241 lakh tonnes"
+            ],
+            "od": [
+              "୧୭୫.୪ ଲକ୍ଷ ଟନ",
+              "୧୯୭.୭୫ ଲକ୍ଷ ଟନ",
+              "୨୧୫.୫୬ ଲକ୍ଷ ଟନ",
+              "୨୪୧ ଲକ୍ଷ ଟନ"
+            ]
+          },
+          "answer": 2,
+          "why": {
+            "en": "215.56 lakh tonnes, up 9%.",
+            "od": "୨୧୫.୫୬ ଲକ୍ଷ ଟନ, ୯% ବୃଦ୍ଧି ।"
+          }
+        }
+      ]
     }
   ]
 }

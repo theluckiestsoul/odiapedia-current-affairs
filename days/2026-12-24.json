@@ -2,6 +2,60 @@
   "day": "2026-12-24",
   "items": [
     {
+      "scope": "odisha",
+      "category": "Culture",
+      "headline": {
+        "en": "Bhadrak's Palua Ladu gets GI tag",
+        "od": "ଭଦ୍ରକର ପାଳୁଅ ଲଡୁକୁ ଜିଆଇ ଟ୍ୟାଗ"
+      },
+      "what": {
+        "en": "Bhadrak's traditional sweet Palua Ladu, made mainly from arrowroot (palua) powder, sugar or jaggery, ghee and cardamom, received a Geographical Indication tag on an application by the Bhadrak Misthanna Byabasai Mahasangha.",
+        "od": "ମୁଖ୍ୟତଃ ପାଳୁଅ ଗୁଣ୍ଡ, ଚିନି ବା ଗୁଡ଼, ଘିଅ ଓ ଅଳେଇଚରେ ତିଆରି ଭଦ୍ରକର ପାରମ୍ପରିକ ମିଠା ପାଳୁଅ ଲଡୁ ଭଦ୍ରକ ମିଷ୍ଟାନ୍ନ ବ୍ୟବସାୟୀ ମହାସଂଘର ଆବେଦନରେ ଭୌଗୋଳିକ ସୂଚକ (ଜିଆଇ) ଟ୍ୟାଗ ପାଇଲା ।"
+      },
+      "why": {
+        "en": "Protects the sweet's identity and helps local sweet makers.",
+        "od": "ମିଠାର ପରିଚୟ ସୁରକ୍ଷିତ କରେ ଓ ସ୍ଥାନୀୟ ମିଠା ବ୍ୟବସାୟୀଙ୍କୁ ସାହାଯ୍ୟ କରେ ।"
+      },
+      "facts": [
+        {
+          "en": "Other Odisha GI foods include Odisha Rasagola, Kendrapara Rasabali and Kandhamal Haldi.",
+          "od": "ଓଡ଼ିଶାର ଅନ୍ୟ ଜିଆଇ ଖାଦ୍ୟ: ଓଡ଼ିଶା ରସଗୋଲା, କେନ୍ଦ୍ରାପଡ଼ା ରସାବଳି, କନ୍ଧମାଳ ହଳଦୀ ।"
+        }
+      ],
+      "image": null,
+      "source": {
+        "title": "OdishaBytes",
+        "url": "https://odishabytes.com/odishas-culinary-map-grows-as-bhadrak-palua-ladu-earns-gi-tag/amp/"
+      },
+      "questions": [
+        {
+          "q": {
+            "en": "Palua Ladu, which got a GI tag, is from which Odisha district?",
+            "od": "ଜିଆଇ ଟ୍ୟାଗ ପାଇଥିବା ପାଳୁଅ ଲଡୁ କେଉଁ ଜିଲ୍ଲାର ?"
+          },
+          "options": {
+            "en": [
+              "Balasore",
+              "Bhadrak",
+              "Kendrapara",
+              "Jajpur"
+            ],
+            "od": [
+              "ବାଲେଶ୍ୱର",
+              "ଭଦ୍ରକ",
+              "କେନ୍ଦ୍ରାପଡ଼ା",
+              "ଯାଜପୁର"
+            ]
+          },
+          "answer": 1,
+          "why": {
+            "en": "Bhadrak.",
+            "od": "ଭଦ୍ରକ ।"
+          }
+        }
+      ]
+    },
+    {
       "scope": "national",
       "category": "Sports",
       "headline": {

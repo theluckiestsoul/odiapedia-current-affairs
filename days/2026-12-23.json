@@ -83,6 +83,64 @@
           }
         }
       ]
+    },
+    {
+      "scope": "national",
+      "category": "Defence",
+      "headline": {
+        "en": "India and Indonesia conclude 47th Coordinated Patrol (IND-INDO CORPAT)",
+        "od": "ଭାରତ-ଇଣ୍ଡୋନେସିଆର ୪୭ତମ ସମନ୍ୱିତ ପାଟ୍ରୋଲ (କରପାଟ) ସମାପ୍ତ"
+      },
+      "what": {
+        "en": "The 47th IND-INDO CORPAT ran from 15 to 21 December, with INS Kirch and Indonesia's KRI Imam Bonjol patrolling along the International Maritime Boundary Line. The closing ceremony was held at Sri Vijaya Puram on 22 December.",
+        "od": "୪୭ତମ ଭାରତ-ଇଣ୍ଡୋନେସିଆ କରପାଟ ୧୫ରୁ ୨୧ ଡିସେମ୍ବର ପର୍ଯ୍ୟନ୍ତ ଚାଲିଲା, ଯେଉଁଥିରେ ଆଇଏନଏସ କିର୍ଚ ଓ ଇଣ୍ଡୋନେସିଆର ଇମାମ ବୋଞ୍ଜୋଲ ଆନ୍ତର୍ଜାତୀୟ ସାମୁଦ୍ରିକ ସୀମାରେ ପାଟ୍ରୋଲ କଲେ । ୨୨ ଡିସେମ୍ବରରେ ଶ୍ରୀ ବିଜୟ ପୁରମରେ ସମାପନୀ ଉତ୍ସବ ହେଲା ।"
+      },
+      "why": {
+        "en": "Strengthens maritime security in the Indian Ocean.",
+        "od": "ଭାରତ ମହାସାଗରରେ ସାମୁଦ୍ରିକ ସୁରକ୍ଷା ମଜବୁତ କରେ ।"
+      },
+      "facts": [
+        {
+          "en": "CORPAT between India and Indonesia was institutionalised in 2002.",
+          "od": "ଭାରତ-ଇଣ୍ଡୋନେସିଆ କରପାଟ ୨୦୦୨ରେ ଆରମ୍ଭ ହୋଇଥିଲା ।"
+        },
+        {
+          "en": "The opening ceremony was at Sabang, Indonesia.",
+          "od": "ଉଦଘାଟନ ଇଣ୍ଡୋନେସିଆର ସାବାଙ୍ଗରେ ହେଲା ।"
+        }
+      ],
+      "image": null,
+      "source": {
+        "title": "Social News XYZ (IANS)",
+        "url": "https://www.socialnews.xyz/2026/12/23/india-indonesia-successfully-conclude-47th-corpat-reaffirm-maritime-ties/"
+      },
+      "questions": [
+        {
+          "q": {
+            "en": "Which Indian ship took part in the 47th IND-INDO CORPAT?",
+            "od": "୪୭ତମ ଭାରତ-ଇଣ୍ଡୋନେସିଆ କରପାଟରେ କେଉଁ ଭାରତୀୟ ଜାହାଜ ଅଂଶ ନେଲା ?"
+          },
+          "options": {
+            "en": [
+              "INS Vikrant",
+              "INS Kirch",
+              "INS Kolkata",
+              "INS Sumitra"
+            ],
+            "od": [
+              "ଆଇଏନଏସ ବିକ୍ରାନ୍ତ",
+              "ଆଇଏନଏସ କିର୍ଚ",
+              "ଆଇଏନଏସ କୋଲକାତା",
+              "ଆଇଏନଏସ ସୁମିତ୍ରା"
+            ]
+          },
+          "answer": 1,
+          "why": {
+            "en": "INS Kirch, a guided-missile corvette.",
+            "od": "ଆଇଏନଏସ କିର୍ଚ, ଏକ କର୍ଭେଟ ।"
+          }
+        }
+      ]
     }
   ]
 }
