@@ -145,6 +145,60 @@
           }
         }
       ]
+    },
+    {
+      "scope": "national",
+      "category": "Awards",
+      "headline": {
+        "en": "President confers PM Rashtriya Bal Puraskar on 22 children",
+        "od": "ରାଷ୍ଟ୍ରପତିଙ୍କ ଦ୍ୱାରା ୨୨ ଶିଶୁଙ୍କୁ ପ୍ରଧାନମନ୍ତ୍ରୀ ରାଷ୍ଟ୍ରୀୟ ବାଳ ପୁରସ୍କାର"
+      },
+      "what": {
+        "en": "On 26 December, Veer Baal Diwas, President Droupadi Murmu presented the Pradhan Mantri Rashtriya Bal Puraskar to 22 children in New Delhi, six of them for bravery (three posthumously). Odisha's Harsita Priyadarshani Mohanty, 14, was honoured in the environment category.",
+        "od": "୨୬ ଡିସେମ୍ବର ବୀର ବାଳ ଦିବସରେ ରାଷ୍ଟ୍ରପତି ଦ୍ରୌପଦୀ ମୁର୍ମୁ ନୂଆଦିଲ୍ଲୀରେ ୨୨ ଶିଶୁଙ୍କୁ ପ୍ରଧାନମନ୍ତ୍ରୀ ରାଷ୍ଟ୍ରୀୟ ବାଳ ପୁରସ୍କାର ପ୍ରଦାନ କଲେ, ସେଥିମଧ୍ୟରୁ ଛଅ ଜଣ ସାହସିକତା ପାଇଁ (ତିନି ଜଣ ମରଣୋତ୍ତର) । ଓଡ଼ିଶାର ୧୪ ବର୍ଷୀୟା ହର୍ଷିତା ପ୍ରିୟଦର୍ଶିନୀ ମହାନ୍ତି ପରିବେଶ ବର୍ଗରେ ସମ୍ମାନିତ ହେଲେ ।"
+      },
+      "why": {
+        "en": "India's highest civilian honour for children.",
+        "od": "ଶିଶୁଙ୍କ ପାଇଁ ଦେଶର ସର୍ବୋଚ୍ଚ ବେସାମରିକ ସମ୍ମାନ ।"
+      },
+      "facts": [
+        {
+          "en": "Veer Baal Diwas (26 Dec) honours the sons of Guru Gobind Singh.",
+          "od": "ବୀର ବାଳ ଦିବସ (୨୬ ଡିସେମ୍ବର) ଗୁରୁ ଗୋବିନ୍ଦ ସିଂହଙ୍କ ପୁତ୍ରମାନଙ୍କୁ ସମ୍ମାନ ଜଣାଏ ।"
+        }
+      ],
+      "image": null,
+      "source": {
+        "title": "Deccan Herald",
+        "url": "https://www.deccanherald.com/india/president-droupadi-murmu-confers-pradhan-mantri-rashtriya-bal-puraskar-on-22-children-4268091"
+      },
+      "questions": [
+        {
+          "q": {
+            "en": "How many children received the PM Rashtriya Bal Puraskar on 26 December 2026?",
+            "od": "୨୬ ଡିସେମ୍ବର ୨୦୨୬ରେ କେତେ ଶିଶୁ ପ୍ରଧାନମନ୍ତ୍ରୀ ରାଷ୍ଟ୍ରୀୟ ବାଳ ପୁରସ୍କାର ପାଇଲେ ?"
+          },
+          "options": {
+            "en": [
+              "17",
+              "20",
+              "22",
+              "25"
+            ],
+            "od": [
+              "୧୭",
+              "୨୦",
+              "୨୨",
+              "୨୫"
+            ]
+          },
+          "answer": 2,
+          "why": {
+            "en": "22 children were awarded.",
+            "od": "୨୨ ଶିଶୁ ପୁରସ୍କୃତ ହେଲେ ।"
+          }
+        }
+      ]
     }
   ]
 }

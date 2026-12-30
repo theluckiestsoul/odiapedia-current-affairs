@@ -1,8 +1,171 @@
-{"day":"2026-12-29","items":[
-{"scope":"national","category":"Rural Development","headline":{"en":"Over 26,000 km of rural roads targeted for completion in 2026-27","od":"୨୦୨୬-୨୭ରେ ୨୬,୦୦୦ କିମିରୁ ଅଧିକ ଗ୍ରାମୀଣ ରାସ୍ତା ସମ୍ପୂର୍ଣ୍ଣ କରିବା ଲକ୍ଷ୍ୟ"},
-"what":{"en":"The Centre reviewed rural road progress with states. ₹18,907 crore has been earmarked for 2026-27 to build 26,474 km of rural roads.","od":"କେନ୍ଦ୍ର ରାଜ୍ୟମାନଙ୍କ ସହ ଗ୍ରାମୀଣ ରାସ୍ତା ପ୍ରଗତି ସମୀକ୍ଷା କଲା । ୨୦୨୬-୨୭ ପାଇଁ ୨୬,୪୭୪ କିମି ଗ୍ରାମୀଣ ରାସ୍ତା ନିର୍ମାଣ ନିମନ୍ତେ ୧୮,୯୦୭ କୋଟି ଟଙ୍କା ଧାର୍ଯ୍ୟ ହୋଇଛି ।"},
-"why":{"en":"Rural roads connect villages to markets, schools and health centres.","od":"ଗ୍ରାମୀଣ ରାସ୍ତା ଗାଁକୁ ବଜାର, ବିଦ୍ୟାଳୟ ଓ ସ୍ୱାସ୍ଥ୍ୟ କେନ୍ଦ୍ର ସହ ଯୋଡ଼େ ।"},
-"facts":[{"en":"Pradhan Mantri Gram Sadak Yojana (PMGSY) was launched in 2000.","od":"ପ୍ରଧାନମନ୍ତ୍ରୀ ଗ୍ରାମ ସଡ଼କ ଯୋଜନା ୨୦୦୦ରେ ଆରମ୍ଭ ହୋଇଥିଲା ।"},{"en":"PMGSY is run by the Ministry of Rural Development.","od":"ଏହା ଗ୍ରାମ୍ୟ ଉନ୍ନୟନ ମନ୍ତ୍ରଣାଳୟ ଦ୍ୱାରା ପରିଚାଳିତ ।"}],
-"image":null,"source":{"title":"PIB","url":"https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2274391&reg=1&lang=1"},
-"questions":[{"q":{"en":"How many km of rural roads are targeted for 2026-27?","od":"୨୦୨୬-୨୭ ପାଇଁ କେତେ କିମି ଗ୍ରାମୀଣ ରାସ୍ତା ଲକ୍ଷ୍ୟ ରଖାଯାଇଛି ?"},"options":{"en":["18,907 km","26,474 km","36,000 km","12,500 km"],"od":["୧୮,୯୦୭ କିମି","୨୬,୪୭୪ କିମି","୩୬,୦୦୦ କିମି","୧୨,୫୦୦ କିମି"]},"answer":1,"why":{"en":"26,474 km with ₹18,907 crore.","od":"୧୮,୯୦୭ କୋଟି ଟଙ୍କାରେ ୨୬,୪୭୪ କିମି ।"}}]}
-]}
+{
+  "day": "2026-12-29",
+  "items": [
+    {
+      "scope": "national",
+      "category": "Rural Development",
+      "headline": {
+        "en": "Over 26,000 km of rural roads targeted for completion in 2026-27",
+        "od": "୨୦୨୬-୨୭ରେ ୨୬,୦୦୦ କିମିରୁ ଅଧିକ ଗ୍ରାମୀଣ ରାସ୍ତା ସମ୍ପୂର୍ଣ୍ଣ କରିବା ଲକ୍ଷ୍ୟ"
+      },
+      "what": {
+        "en": "The Centre reviewed rural road progress with states. ₹18,907 crore has been earmarked for 2026-27 to build 26,474 km of rural roads.",
+        "od": "କେନ୍ଦ୍ର ରାଜ୍ୟମାନଙ୍କ ସହ ଗ୍ରାମୀଣ ରାସ୍ତା ପ୍ରଗତି ସମୀକ୍ଷା କଲା । ୨୦୨୬-୨୭ ପାଇଁ ୨୬,୪୭୪ କିମି ଗ୍ରାମୀଣ ରାସ୍ତା ନିର୍ମାଣ ନିମନ୍ତେ ୧୮,୯୦୭ କୋଟି ଟଙ୍କା ଧାର୍ଯ୍ୟ ହୋଇଛି ।"
+      },
+      "why": {
+        "en": "Rural roads connect villages to markets, schools and health centres.",
+        "od": "ଗ୍ରାମୀଣ ରାସ୍ତା ଗାଁକୁ ବଜାର, ବିଦ୍ୟାଳୟ ଓ ସ୍ୱାସ୍ଥ୍ୟ କେନ୍ଦ୍ର ସହ ଯୋଡ଼େ ।"
+      },
+      "facts": [
+        {
+          "en": "Pradhan Mantri Gram Sadak Yojana (PMGSY) was launched in 2000.",
+          "od": "ପ୍ରଧାନମନ୍ତ୍ରୀ ଗ୍ରାମ ସଡ଼କ ଯୋଜନା ୨୦୦୦ରେ ଆରମ୍ଭ ହୋଇଥିଲା ।"
+        },
+        {
+          "en": "PMGSY is run by the Ministry of Rural Development.",
+          "od": "ଏହା ଗ୍ରାମ୍ୟ ଉନ୍ନୟନ ମନ୍ତ୍ରଣାଳୟ ଦ୍ୱାରା ପରିଚାଳିତ ।"
+        }
+      ],
+      "image": null,
+      "source": {
+        "title": "PIB",
+        "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2274391&reg=1&lang=1"
+      },
+      "questions": [
+        {
+          "q": {
+            "en": "How many km of rural roads are targeted for 2026-27?",
+            "od": "୨୦୨୬-୨୭ ପାଇଁ କେତେ କିମି ଗ୍ରାମୀଣ ରାସ୍ତା ଲକ୍ଷ୍ୟ ରଖାଯାଇଛି ?"
+          },
+          "options": {
+            "en": [
+              "18,907 km",
+              "26,474 km",
+              "36,000 km",
+              "12,500 km"
+            ],
+            "od": [
+              "୧୮,୯୦୭ କିମି",
+              "୨୬,୪୭୪ କିମି",
+              "୩୬,୦୦୦ କିମି",
+              "୧୨,୫୦୦ କିମି"
+            ]
+          },
+          "answer": 1,
+          "why": {
+            "en": "26,474 km with ₹18,907 crore.",
+            "od": "୧୮,୯୦୭ କୋଟି ଟଙ୍କାରେ ୨୬,୪୭୪ କିମି ।"
+          }
+        }
+      ]
+    },
+    {
+      "scope": "national",
+      "category": "Economy",
+      "headline": {
+        "en": "Parliament passes three GST amendment bills",
+        "od": "ସଂସଦରେ ତିନୋଟି ଜିଏସଟି ସଂଶୋଧନ ବିଲ ପାରିତ"
+      },
+      "what": {
+        "en": "Parliament passed the Central GST, Integrated GST and Union Territory GST (Amendment) Bills, 2026. They decriminalise some offences, raise the prosecution threshold to ₹5 crore, remove tax officers' arrest powers and set a ₹10,000 minimum for GST notices.",
+        "od": "ସଂସଦ କେନ୍ଦ୍ରୀୟ ଜିଏସଟି, ସମନ୍ୱିତ ଜିଏସଟି ଓ କେନ୍ଦ୍ରଶାସିତ ଅଞ୍ଚଳ ଜିଏସଟି (ସଂଶୋଧନ) ବିଲ ୨୦୨୬ ପାରିତ କଲା । ଏହା କିଛି ଅପରାଧକୁ ଅପରାଧମୁକ୍ତ କରେ, ମକଦ୍ଦମା ସୀମା ୫ କୋଟି ଟଙ୍କାକୁ ବଢ଼ାଏ, ଟିକସ ଅଧିକାରୀଙ୍କ ଗିରଫ କ୍ଷମତା ହଟାଏ ଏବଂ ଜିଏସଟି ନୋଟିସ ପାଇଁ ସର୍ବନିମ୍ନ ୧୦,୦୦୦ ଟଙ୍କା ଧାର୍ଯ୍ୟ କରେ ।"
+      },
+      "why": {
+        "en": "Meant to ease compliance for MSMEs, small businesses and consumers.",
+        "od": "ଏମଏସଏମଇ, ଛୋଟ ବ୍ୟବସାୟ ଓ ଗ୍ରାହକଙ୍କ ପାଇଁ ନିୟମ ପାଳନ ସହଜ କରିବା ଉଦ୍ଦେଶ୍ୟ ।"
+      },
+      "facts": [
+        {
+          "en": "Taxpayers who pay due tax and interest in time face a 5% charge instead of a penalty.",
+          "od": "ସମୟରେ ଟିକସ ଓ ସୁଧ ଦେଲେ ଜରିମାନା ବଦଳରେ ୫% ଶୁଳ୍କ ଲାଗିବ ।"
+        }
+      ],
+      "image": null,
+      "source": {
+        "title": "News On AIR",
+        "url": "https://newsonair.gov.in/parliament-passes-three-amended-gst-bills-to-benefit-msmes-and-consumers/"
+      },
+      "questions": [
+        {
+          "q": {
+            "en": "Under the GST amendment bills, the prosecution threshold is raised to",
+            "od": "ଜିଏସଟି ସଂଶୋଧନ ବିଲରେ ମକଦ୍ଦମା ସୀମା କେତେକୁ ବଢ଼ାଯାଇଛି ?"
+          },
+          "options": {
+            "en": [
+              "₹1 crore",
+              "₹2 crore",
+              "₹5 crore",
+              "₹10 crore"
+            ],
+            "od": [
+              "୧ କୋଟି",
+              "୨ କୋଟି",
+              "୫ କୋଟି",
+              "୧୦ କୋଟି"
+            ]
+          },
+          "answer": 2,
+          "why": {
+            "en": "It is raised to ₹5 crore.",
+            "od": "ଏହା ୫ କୋଟି ଟଙ୍କାକୁ ବଢ଼ିଲା ।"
+          }
+        }
+      ]
+    },
+    {
+      "scope": "world",
+      "category": "Sports",
+      "headline": {
+        "en": "Pranav V wins FIDE World Rapid Chess Championship",
+        "od": "ପ୍ରଣବ ଭି ଫିଡେ ବିଶ୍ୱ ର‍୍ୟାପିଡ ଚେସ ଚାମ୍ପିଅନ"
+      },
+      "what": {
+        "en": "Grandmaster Pranav Venkatesh, 20, won the 2026 FIDE World Rapid Championship in Istanbul on 28 December with an unbeaten 10/13, ahead of Magnus Carlsen. China's Lei Tingjie won the women's title.",
+        "od": "୨୦ ବର୍ଷୀୟ ଗ୍ରାଣ୍ଡମାଷ୍ଟର ପ୍ରଣବ ଭେଙ୍କଟେଶ ୨୮ ଡିସେମ୍ବରରେ ଇସ୍ତାମ୍ବୁଲରେ ଅପରାଜିତ ୧୦/୧୩ ସହ ୨୦୨୬ ଫିଡେ ବିଶ୍ୱ ର‍୍ୟାପିଡ ଚାମ୍ପିଅନସିପ ଜିତିଲେ, ମ୍ୟାଗନସ କାର୍ଲସନଙ୍କ ଆଗରେ । ମହିଳା ବିଭାଗରେ ଚୀନର ଲେଇ ଟିଙ୍ଗଜି ଜିତିଲେ ।"
+      },
+      "why": {
+        "en": "He is only the second Indian to win the open World Rapid title.",
+        "od": "ସେ ଓପନ ବିଶ୍ୱ ର‍୍ୟାପିଡ ଜିତିଥିବା ଦ୍ୱିତୀୟ ଭାରତୀୟ ।"
+      },
+      "facts": [
+        {
+          "en": "Viswanathan Anand was the first Indian World Rapid champion (last Indian win in 2017).",
+          "od": "ବିଶ୍ୱନାଥନ ଆନନ୍ଦ ପ୍ରଥମ ଭାରତୀୟ ବିଶ୍ୱ ର‍୍ୟାପିଡ ଚାମ୍ପିଅନ (ଶେଷ ଭାରତୀୟ ବିଜୟ ୨୦୧୭) ।"
+        }
+      ],
+      "image": null,
+      "source": {
+        "title": "Chess.com",
+        "url": "https://www.chess.com/news/view/pranav-lei-tingjie-win-2026-fide-world-rapid-chess-championships"
+      },
+      "questions": [
+        {
+          "q": {
+            "en": "Where was the 2026 FIDE World Rapid Championship held?",
+            "od": "୨୦୨୬ ଫିଡେ ବିଶ୍ୱ ର‍୍ୟାପିଡ ଚାମ୍ପିଅନସିପ କେଉଁଠି ହେଲା ?"
+          },
+          "options": {
+            "en": [
+              "Doha",
+              "Istanbul",
+              "Samarkand",
+              "New York"
+            ],
+            "od": [
+              "ଦୋହା",
+              "ଇସ୍ତାମ୍ବୁଲ",
+              "ସମରକନ୍ଦ",
+              "ନ୍ୟୁୟର୍କ"
+            ]
+          },
+          "answer": 1,
+          "why": {
+            "en": "It was held in Istanbul, Türkiye.",
+            "od": "ଏହା ତୁର୍କିର ଇସ୍ତାମ୍ବୁଲରେ ହେଲା ।"
+          }
+        }
+      ]
+    }
+  ]
+}
