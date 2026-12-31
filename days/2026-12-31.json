@@ -1,0 +1,470 @@
+{
+  "day": "2026-12-31",
+  "items": [
+    {
+      "scope": "odisha",
+      "category": "Polity",
+      "headline": {
+        "en": "Odisha Cabinet approves Mahanadi agreement with Chhattisgarh",
+        "od": "ଛତିଶଗଡ଼ ସହ ମହାନଦୀ ବୁଝାମଣାକୁ ଓଡ଼ିଶା କ୍ୟାବିନେଟର ଅନୁମୋଦନ"
+      },
+      "what": {
+        "en": "The Odisha Cabinet on 30 December approved the agreement with Chhattisgarh on the Mahanadi water dispute, reached on 28 December at a meeting chaired by Union Home Minister Amit Shah and based on a Central Water Commission report. The Chief Secretary will file an affidavit before the Mahanadi Water Disputes Tribunal by 31 December.",
+        "od": "ଓଡ଼ିଶା କ୍ୟାବିନେଟ ୩୦ ଡିସେମ୍ବରରେ ମହାନଦୀ ଜଳ ବିବାଦରେ ଛତିଶଗଡ଼ ସହ ବୁଝାମଣାକୁ ଅନୁମୋଦନ କଲା, ଯାହା ୨୮ ଡିସେମ୍ବରରେ କେନ୍ଦ୍ର ଗୃହମନ୍ତ୍ରୀ ଅମିତ ଶାହଙ୍କ ଅଧ୍ୟକ୍ଷତାରେ ବୈଠକରେ କେନ୍ଦ୍ରୀୟ ଜଳ ଆୟୋଗ ରିପୋର୍ଟ ଆଧାରରେ ହୋଇଥିଲା । ମୁଖ୍ୟ ଶାସନ ସଚିବ ୩୧ ଡିସେମ୍ବର ସୁଦ୍ଧା ମହାନଦୀ ଜଳ ବିବାଦ ଟ୍ରିବ୍ୟୁନାଲରେ ସତ୍ୟପାଠ ଦାଖଲ କରିବେ ।"
+      },
+      "why": {
+        "en": "Could settle one of Odisha's longest inter-state water disputes.",
+        "od": "ଓଡ଼ିଶାର ଦୀର୍ଘତମ ଆନ୍ତଃରାଜ୍ୟ ଜଳ ବିବାଦ ସମାଧାନ ହୋଇପାରେ ।"
+      },
+      "facts": [
+        {
+          "en": "The state says the agreement protects the legitimate rights of Odisha's people.",
+          "od": "ରାଜ୍ୟ କହୁଛି ବୁଝାମଣା ଓଡ଼ିଶାବାସୀଙ୍କ ନ୍ୟାଯ୍ୟ ଅଧିକାର ସୁରକ୍ଷିତ କରେ ।"
+        },
+        {
+          "en": "The tribunal was set up in 2018; its term ends on 27 January 2027.",
+          "od": "ଟ୍ରିବ୍ୟୁନାଲ ୨୦୧୮ରେ ଗଠିତ; କାର୍ଯ୍ୟକାଳ ୨୭ ଜାନୁଆରୀ ୨୦୨୭ରେ ଶେଷ ।"
+        }
+      ],
+      "image": null,
+      "source": {
+        "title": "OmmcomNews",
+        "url": "https://ommcomnews.com/odisha-news/odisha-cabinet-approves-mahanadi-agreement-cs-to-file-affidavit-before-tribunal-by-tomorrow/"
+      },
+      "questions": [
+        {
+          "q": {
+            "en": "The Odisha–Chhattisgarh Mahanadi agreement was reached at a meeting chaired by",
+            "od": "ଓଡ଼ିଶା-ଛତିଶଗଡ଼ ମହାନଦୀ ବୁଝାମଣା କାହାଙ୍କ ଅଧ୍ୟକ୍ଷତାରେ ବୈଠକରେ ହେଲା ?"
+          },
+          "options": {
+            "en": [
+              "PM Narendra Modi",
+              "Amit Shah",
+              "C R Patil",
+              "Nirmala Sitharaman"
+            ],
+            "od": [
+              "ପ୍ରଧାନମନ୍ତ୍ରୀ ନରେନ୍ଦ୍ର ମୋଦୀ",
+              "ଅମିତ ଶାହ",
+              "ସି ଆର ପାଟିଲ",
+              "ନିର୍ମଳା ସୀତାରମଣ"
+            ]
+          },
+          "answer": 1,
+          "why": {
+            "en": "Union Home Minister Amit Shah chaired it.",
+            "od": "କେନ୍ଦ୍ର ଗୃହମନ୍ତ୍ରୀ ଅମିତ ଶାହ ଅଧ୍ୟକ୍ଷତା କଲେ ।"
+          }
+        },
+        {
+          "q": {
+            "en": "Which body's report was the agreement based on?",
+            "od": "ବୁଝାମଣା କେଉଁ ସଂସ୍ଥାର ରିପୋର୍ଟ ଆଧାରିତ ?"
+          },
+          "options": {
+            "en": [
+              "NITI Aayog",
+              "Central Water Commission",
+              "National Water Development Agency",
+              "Finance Commission"
+            ],
+            "od": [
+              "ନୀତି ଆୟୋଗ",
+              "କେନ୍ଦ୍ରୀୟ ଜଳ ଆୟୋଗ",
+              "ଜାତୀୟ ଜଳ ବିକାଶ ସଂସ୍ଥା",
+              "ଅର୍ଥ ଆୟୋଗ"
+            ]
+          },
+          "answer": 1,
+          "why": {
+            "en": "The Central Water Commission.",
+            "od": "କେନ୍ଦ୍ରୀୟ ଜଳ ଆୟୋଗ ।"
+          }
+        }
+      ]
+    },
+    {
+      "scope": "odisha",
+      "category": "Education",
+      "headline": {
+        "en": "President attends first convocation of Khallikote Unitary University",
+        "od": "ଖଲ୍ଲିକୋଟ ଏକକ ବିଶ୍ୱବିଦ୍ୟାଳୟର ପ୍ରଥମ ଦୀକ୍ଷାନ୍ତରେ ରାଷ୍ଟ୍ରପତି"
+      },
+      "what": {
+        "en": "President Droupadi Murmu attended the first convocation of Khallikote Unitary University in Berhampur, Ganjam, on 30 December. She urged students to become job creators and suggested linking Berhampur Patta weavers with digital markets.",
+        "od": "ରାଷ୍ଟ୍ରପତି ଦ୍ରୌପଦୀ ମୁର୍ମୁ ୩୦ ଡିସେମ୍ବରରେ ଗଞ୍ଜାମର ବ୍ରହ୍ମପୁରରେ ଖଲ୍ଲିକୋଟ ଏକକ ବିଶ୍ୱବିଦ୍ୟାଳୟର ପ୍ରଥମ ଦୀକ୍ଷାନ୍ତରେ ଯୋଗଦେଲେ । ସେ ଛାତ୍ରଛାତ୍ରୀଙ୍କୁ ଚାକିରିଦାତା ହେବାକୁ କହିଲେ ଓ ବ୍ରହ୍ମପୁରୀ ପାଟ ବୁଣାକାରଙ୍କୁ ଡିଜିଟାଲ ବଜାର ସହ ଯୋଡ଼ିବାକୁ ପରାମର୍ଶ ଦେଲେ ।"
+      },
+      "why": {
+        "en": "Part of the President's five-day Odisha visit.",
+        "od": "ରାଷ୍ଟ୍ରପତିଙ୍କ ପାଞ୍ଚ ଦିନିଆ ଓଡ଼ିଶା ଗସ୍ତର ଅଂଶ ।"
+      },
+      "facts": [
+        {
+          "en": "Alumni of the old Khallikote college include former President V V Giri and Biswanath Das.",
+          "od": "ପୁରୁଣା ଖଲ୍ଲିକୋଟ କଲେଜର ପୂର୍ବତନ ଛାତ୍ର: ପୂର୍ବତନ ରାଷ୍ଟ୍ରପତି ଭି ଭି ଗିରି ଓ ବିଶ୍ୱନାଥ ଦାସ ।"
+        }
+      ],
+      "image": null,
+      "source": {
+        "title": "PIB",
+        "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357086&reg=48&lang=2"
+      },
+      "questions": [
+        {
+          "q": {
+            "en": "Khallikote Unitary University is located in",
+            "od": "ଖଲ୍ଲିକୋଟ ଏକକ ବିଶ୍ୱବିଦ୍ୟାଳୟ କେଉଁଠି ?"
+          },
+          "options": {
+            "en": [
+              "Khallikote",
+              "Berhampur",
+              "Chhatrapur",
+              "Aska"
+            ],
+            "od": [
+              "ଖଲ୍ଲିକୋଟ",
+              "ବ୍ରହ୍ମପୁର",
+              "ଛତ୍ରପୁର",
+              "ଆସ୍କା"
+            ]
+          },
+          "answer": 1,
+          "why": {
+            "en": "Berhampur, Ganjam.",
+            "od": "ଗଞ୍ଜାମର ବ୍ରହ୍ମପୁର ।"
+          }
+        }
+      ]
+    },
+    {
+      "scope": "national",
+      "category": "Appointments",
+      "headline": {
+        "en": "Pavan Kapoor takes charge as Foreign Secretary",
+        "od": "ପବନ କପୁର ବୈଦେଶିକ ସଚିବ ଭାବେ ଦାୟିତ୍ୱ ନେଲେ"
+      },
+      "what": {
+        "en": "Pavan Kapoor assumed charge as India's Foreign Secretary on 30 December, succeeding Vikram Misri. His service has been extended until 29 December 2028.",
+        "od": "ପବନ କପୁର ୩୦ ଡିସେମ୍ବରରେ ବିକ୍ରମ ମିଶ୍ରୀଙ୍କ ସ୍ଥାନରେ ଭାରତର ବୈଦେଶିକ ସଚିବ ଭାବେ ଦାୟିତ୍ୱ ନେଲେ । ତାଙ୍କ କାର୍ଯ୍ୟକାଳ ୨୯ ଡିସେମ୍ବର ୨୦୨୮ ପର୍ଯ୍ୟନ୍ତ ବଢ଼ାଯାଇଛି ।"
+      },
+      "why": {
+        "en": "The Foreign Secretary is the top diplomat in the Ministry of External Affairs.",
+        "od": "ବୈଦେଶିକ ସଚିବ ବିଦେଶ ମନ୍ତ୍ରଣାଳୟର ସର୍ବୋଚ୍ଚ କୂଟନୀତିଜ୍ଞ ।"
+      },
+      "facts": [
+        {
+          "en": "He was Deputy National Security Advisor (2024–26) and Ambassador to Russia (2021–24).",
+          "od": "ସେ ଉପ ଜାତୀୟ ସୁରକ୍ଷା ପରାମର୍ଶଦାତା (୨୦୨୪-୨୬) ଓ ରୁଷରେ ରାଷ୍ଟ୍ରଦୂତ (୨୦୨୧-୨୪) ଥିଲେ ।"
+        }
+      ],
+      "image": null,
+      "source": {
+        "title": "ETV Bharat",
+        "url": "https://www.etvbharat.com/en/bharat/seasoned-diplomat-pavan-kapoor-assumes-charge-as-new-foreign-secretary-enn26123002113"
+      },
+      "questions": [
+        {
+          "q": {
+            "en": "Who succeeded Vikram Misri as Foreign Secretary?",
+            "od": "ବିକ୍ରମ ମିଶ୍ରୀଙ୍କ ପରେ ବୈଦେଶିକ ସଚିବ କିଏ ହେଲେ ?"
+          },
+          "options": {
+            "en": [
+              "Pavan Kapoor",
+              "Vinay Kwatra",
+              "Ajit Doval",
+              "Harsh Shringla"
+            ],
+            "od": [
+              "ପବନ କପୁର",
+              "ବିନୟ କ୍ୱାତ୍ରା",
+              "ଅଜିତ ଡୋଭାଲ",
+              "ହର୍ଷ ଶ୍ରିଙ୍ଗଲା"
+            ]
+          },
+          "answer": 0,
+          "why": {
+            "en": "Pavan Kapoor.",
+            "od": "ପବନ କପୁର ।"
+          }
+        }
+      ]
+    },
+    {
+      "scope": "national",
+      "category": "Polity",
+      "headline": {
+        "en": "Winter Session of Parliament ends; Lok Sabha productivity over 141%",
+        "od": "ସଂସଦର ଶୀତକାଳୀନ ଅଧିବେଶନ ଶେଷ; ଲୋକସଭା ଉତ୍ପାଦକତା ୧୪୧%ରୁ ଅଧିକ"
+      },
+      "what": {
+        "en": "The Lok Sabha was adjourned sine die on 30 December, ending the Winter Session that began on 21 December. Speaker Om Birla reported productivity of over 141%; seven bills were passed, including the Railways, Anti-Doping and three GST amendment bills.",
+        "od": "୩୦ ଡିସେମ୍ବରରେ ଲୋକସଭା ଅନିର୍ଦ୍ଦିଷ୍ଟ କାଳ ପାଇଁ ମୁଲତବି ହେଲା, ୨୧ ଡିସେମ୍ବରରୁ ଆରମ୍ଭ ଶୀତକାଳୀନ ଅଧିବେଶନ ଶେଷ ହେଲା । ବାଚସ୍ପତି ଓମ ବିର୍ଲା ୧୪୧%ରୁ ଅଧିକ ଉତ୍ପାଦକତା ଜଣାଇଲେ; ରେଳବାଇ, ଆଣ୍ଟି-ଡୋପିଂ ଓ ତିନୋଟି ଜିଏସଟି ସଂଶୋଧନ ସମେତ ସାତଟି ବିଲ ପାରିତ ହେଲା ।"
+      },
+      "why": {
+        "en": "Session statistics are common exam questions.",
+        "od": "ଅଧିବେଶନ ତଥ୍ୟ ପରୀକ୍ଷାରେ ପ୍ରାୟ ଆସେ ।"
+      },
+      "facts": [
+        {
+          "en": "154 Private Members' Bills were introduced on 24 December, a Lok Sabha one-day record.",
+          "od": "୨୪ ଡିସେମ୍ବରରେ ୧୫୪ଟି ବେସରକାରୀ ସଦସ୍ୟ ବିଲ ଉପସ୍ଥାପିତ, ଲୋକସଭାର ଏକ ଦିନର ରେକର୍ଡ ।"
+        }
+      ],
+      "image": null,
+      "source": {
+        "title": "Open Magazine",
+        "url": "https://openthemagazine.com/politics/lok-sabha-winter-session-ends-with-141-productivity-seven-bills-passed"
+      },
+      "questions": [
+        {
+          "q": {
+            "en": "How many bills did the Lok Sabha pass in the 2026 Winter Session?",
+            "od": "୨୦୨୬ ଶୀତକାଳୀନ ଅଧିବେଶନରେ ଲୋକସଭା କେତୋଟି ବିଲ ପାରିତ କଲା ?"
+          },
+          "options": {
+            "en": [
+              "5",
+              "7",
+              "9",
+              "12"
+            ],
+            "od": [
+              "୫",
+              "୭",
+              "୯",
+              "୧୨"
+            ]
+          },
+          "answer": 1,
+          "why": {
+            "en": "Seven bills.",
+            "od": "ସାତଟି ବିଲ ।"
+          }
+        }
+      ]
+    },
+    {
+      "scope": "national",
+      "category": "Economy",
+      "headline": {
+        "en": "RBI Financial Stability Report: bank gross NPA at 1.6%",
+        "od": "ଆରବିଆଇ ଆର୍ଥିକ ସ୍ଥିରତା ରିପୋର୍ଟ: ବ୍ୟାଙ୍କ ମୋଟ ଏନପିଏ ୧.୬%"
+      },
+      "what": {
+        "en": "The RBI's December 2026 Financial Stability Report projects scheduled commercial banks' gross NPA ratio at 1.6% by March 2028 under the baseline, unchanged from September 2026. Banks' capital adequacy (CRAR) stood at 17.5% in September 2026.",
+        "od": "ଆରବିଆଇର ଡିସେମ୍ବର ୨୦୨୬ ଆର୍ଥିକ ସ୍ଥିରତା ରିପୋର୍ଟ ଅନୁସାରେ ମାର୍ଚ୍ଚ ୨୦୨୮ ସୁଦ୍ଧା ବାଣିଜ୍ୟିକ ବ୍ୟାଙ୍କର ମୋଟ ଏନପିଏ ଅନୁପାତ ୧.୬% ରହିବ, ସେପ୍ଟେମ୍ବର ୨୦୨୬ ପରି । ସେପ୍ଟେମ୍ବର ୨୦୨୬ରେ ବ୍ୟାଙ୍କର ପୁଞ୍ଜି ପର୍ଯ୍ୟାପ୍ତତା (ସିଆରଏଆର) ୧୭.୫% ଥିଲା ।"
+      },
+      "why": {
+        "en": "Shows the banking system is healthy.",
+        "od": "ବ୍ୟାଙ୍କିଂ ବ୍ୟବସ୍ଥା ସୁସ୍ଥ ଥିବା ଦର୍ଶାଏ ।"
+      },
+      "facts": [
+        {
+          "en": "The FSR is published twice a year (June and December).",
+          "od": "ଏଫଏସଆର ବର୍ଷକୁ ଦୁଇଥର (ଜୁନ ଓ ଡିସେମ୍ବର) ପ୍ରକାଶ ପାଏ ।"
+        },
+        {
+          "en": "The regulatory minimum CRAR is 9%.",
+          "od": "ସର୍ବନିମ୍ନ ସିଆରଏଆର ୯% ।"
+        }
+      ],
+      "image": null,
+      "source": {
+        "title": "Business Standard",
+        "url": "https://www.business-standard.com/finance/news/banks-gross-npa-ratio-may-remain-at-1-6-by-march-2028-rbi-126123001189_1.html"
+      },
+      "questions": [
+        {
+          "q": {
+            "en": "As per RBI's December 2026 FSR, banks' CRAR in September 2026 was",
+            "od": "ଆରବିଆଇ ଡିସେମ୍ବର ୨୦୨୬ ଏଫଏସଆର ଅନୁସାରେ ସେପ୍ଟେମ୍ବର ୨୦୨୬ରେ ବ୍ୟାଙ୍କ ସିଆରଏଆର କେତେ ?"
+          },
+          "options": {
+            "en": [
+              "9%",
+              "13.6%",
+              "15.6%",
+              "17.5%"
+            ],
+            "od": [
+              "୯%",
+              "୧୩.୬%",
+              "୧୫.୬%",
+              "୧୭.୫%"
+            ]
+          },
+          "answer": 3,
+          "why": {
+            "en": "17.5%.",
+            "od": "୧୭.୫% ।"
+          }
+        }
+      ]
+    },
+    {
+      "scope": "national",
+      "category": "Economy",
+      "headline": {
+        "en": "BHIM app completes 10 years",
+        "od": "ଭିମ ଆପର ୧୦ ବର୍ଷ ପୂର୍ଣ୍ଣ"
+      },
+      "what": {
+        "en": "The BHIM (Bharat Interface for Money) app, developed by NPCI and launched by PM Narendra Modi on 30 December 2016, completed 10 years. It recorded 29 crore transactions last month and rose to sixth among UPI apps by volume in November 2026.",
+        "od": "ଏନପିସିଆଇ ନିର୍ମିତ ଓ ପ୍ରଧାନମନ୍ତ୍ରୀ ନରେନ୍ଦ୍ର ମୋଦୀଙ୍କ ଦ୍ୱାରା ୩୦ ଡିସେମ୍ବର ୨୦୧୬ରେ ଲଞ୍ଚ ଭିମ (ଭାରତ ଇଣ୍ଟରଫେସ ଫର ମନି) ଆପ ୧୦ ବର୍ଷ ପୂର୍ଣ୍ଣ କଲା । ଗତ ମାସରେ ୨୯ କୋଟି କାରବାର ହେଲା ଓ ନଭେମ୍ବର ୨୦୨୬ରେ ଏହା ୟୁପିଆଇ ଆପ ମଧ୍ୟରେ ଷଷ୍ଠ ସ୍ଥାନକୁ ଉଠିଲା ।"
+      },
+      "why": {
+        "en": "UPI accounts for nearly 85% of India's digital payments.",
+        "od": "ଭାରତର ଡିଜିଟାଲ ପେମେଣ୍ଟର ପ୍ରାୟ ୮୫% ୟୁପିଆଇ ।"
+      },
+      "facts": [
+        {
+          "en": "BHIM crossed one crore downloads within ten days of launch.",
+          "od": "ଲଞ୍ଚର ଦଶ ଦିନରେ ଭିମ ଏକ କୋଟି ଡାଉନଲୋଡ ଟପିଥିଲା ।"
+        }
+      ],
+      "image": null,
+      "source": {
+        "title": "News On AIR",
+        "url": "https://newsonair.gov.in/bhim-app-completes-10-years-of-transforming-indias-digital-payments/"
+      },
+      "questions": [
+        {
+          "q": {
+            "en": "BHIM app was developed by",
+            "od": "ଭିମ ଆପ କିଏ ତିଆରି କରିଛି ?"
+          },
+          "options": {
+            "en": [
+              "RBI",
+              "NPCI",
+              "SBI",
+              "MeitY"
+            ],
+            "od": [
+              "ଆରବିଆଇ",
+              "ଏନପିସିଆଇ",
+              "ଏସବିଆଇ",
+              "ମେଇଟି"
+            ]
+          },
+          "answer": 1,
+          "why": {
+            "en": "National Payments Corporation of India.",
+            "od": "ଜାତୀୟ ପେମେଣ୍ଟ ନିଗମ (ଏନପିସିଆଇ) ।"
+          }
+        }
+      ]
+    },
+    {
+      "scope": "national",
+      "category": "Sports",
+      "headline": {
+        "en": "Former Test umpire S K Bansal dies at 86",
+        "od": "ପୂର୍ବତନ ଟେଷ୍ଟ ଅମ୍ପାୟାର ଏସ କେ ବଂଶଲଙ୍କ ୮୬ ବର୍ଷରେ ପରଲୋକ"
+      },
+      "what": {
+        "en": "Former international umpire Shyam Kumar Bansal died at 86. He officiated in 6 Tests and 30 ODIs; his last Test was India vs Australia at Eden Gardens in March 2001.",
+        "od": "ପୂର୍ବତନ ଆନ୍ତର୍ଜାତୀୟ ଅମ୍ପାୟାର ଶ୍ୟାମ କୁମାର ବଂଶଲ ୮୬ ବର୍ଷରେ ପରଲୋକ ଗଲେ । ସେ ୬ଟି ଟେଷ୍ଟ ଓ ୩୦ଟି ଏକଦିବସୀୟରେ ଅମ୍ପାୟାରିଂ କରିଥିଲେ; ଶେଷ ଟେଷ୍ଟ ମାର୍ଚ୍ଚ ୨୦୦୧ରେ ଇଡେନ ଗାର୍ଡେନ୍ସରେ ଭାରତ-ଅଷ୍ଟ୍ରେଲିଆ ।"
+      },
+      "why": {
+        "en": "He later served as BCCI umpire coach.",
+        "od": "ସେ ପରେ ବିସିସିଆଇ ଅମ୍ପାୟାର କୋଚ ଥିଲେ ।"
+      },
+      "facts": [
+        {
+          "en": "His last Test was the famous 2001 Kolkata Test.",
+          "od": "ତାଙ୍କ ଶେଷ ଟେଷ୍ଟ ୨୦୦୧ର ପ୍ରସିଦ୍ଧ କୋଲକାତା ଟେଷ୍ଟ ।"
+        }
+      ],
+      "image": null,
+      "source": {
+        "title": "IANS",
+        "url": "https://ianslive.in/former-international-umpire-sk-bansal-passes-away-at-86--20261230095234"
+      },
+      "questions": [
+        {
+          "q": {
+            "en": "S K Bansal, who died in December 2026, was a former",
+            "od": "ଡିସେମ୍ବର ୨୦୨୬ରେ ପରଲୋକ ଗତ ଏସ କେ ବଂଶଲ କ'ଣ ଥିଲେ ?"
+          },
+          "options": {
+            "en": [
+              "Hockey coach",
+              "Cricket umpire",
+              "Football referee",
+              "Chess arbiter"
+            ],
+            "od": [
+              "ହକି କୋଚ",
+              "କ୍ରିକେଟ ଅମ୍ପାୟାର",
+              "ଫୁଟବଲ ରେଫରି",
+              "ଚେସ ଆର୍ବିଟର"
+            ]
+          },
+          "answer": 1,
+          "why": {
+            "en": "An international cricket umpire.",
+            "od": "ଆନ୍ତର୍ଜାତୀୟ କ୍ରିକେଟ ଅମ୍ପାୟାର ।"
+          }
+        }
+      ]
+    },
+    {
+      "scope": "world",
+      "category": "Sports",
+      "headline": {
+        "en": "Carlsen and Zhu Jiner win 2026 World Blitz titles",
+        "od": "କାର୍ଲସନ ଓ ଝୁ ଜିନର ୨୦୨୬ ବିଶ୍ୱ ବ୍ଲିଜ ଚାମ୍ପିଅନ"
+      },
+      "what": {
+        "en": "Magnus Carlsen won the 2026 FIDE World Blitz Championship in Istanbul on 30 December, beating Türkiye's Ediz Gurel in the final, for his 22nd world title. China's Zhu Jiner won the women's title, beating 11-year-old Bodhana Sivanandan in the final.",
+        "od": "ମ୍ୟାଗନସ କାର୍ଲସନ ୩୦ ଡିସେମ୍ବରରେ ଇସ୍ତାମ୍ବୁଲରେ ଫାଇନାଲରେ ତୁର୍କିର ଏଡିଜ ଗୁରେଲଙ୍କୁ ହରାଇ ୨୦୨୬ ଫିଡେ ବିଶ୍ୱ ବ୍ଲିଜ ଜିତିଲେ, ଏହା ତାଙ୍କର ୨୨ତମ ବିଶ୍ୱ ଟାଇଟଲ । ମହିଳା ବିଭାଗରେ ଚୀନର ଝୁ ଜିନର ୧୧ ବର୍ଷୀୟା ବୋଧନା ଶିବାନନ୍ଦନଙ୍କୁ ଫାଇନାଲରେ ହରାଇଲେ ।"
+      },
+      "why": {
+        "en": "Completes the World Rapid and Blitz events, where India's Pranav V won the Rapid title.",
+        "od": "ବିଶ୍ୱ ର‍୍ୟାପିଡ ଓ ବ୍ଲିଜ ଶେଷ, ଯେଉଁଥିରେ ଭାରତର ପ୍ରଣବ ଭି ର‍୍ୟାପିଡ ଜିତିଥିଲେ ।"
+      },
+      "facts": [
+        {
+          "en": "It was Carlsen's 10th World Blitz title.",
+          "od": "ଏହା କାର୍ଲସନଙ୍କ ୧୦ମ ବିଶ୍ୱ ବ୍ଲିଜ ଟାଇଟଲ ।"
+        }
+      ],
+      "image": null,
+      "source": {
+        "title": "Chess.com",
+        "url": "https://www.chess.com/news/view/carlsen-zhu-win-2026-fide-world-blitz-chess-championships"
+      },
+      "questions": [
+        {
+          "q": {
+            "en": "Who won the women's title at the 2026 FIDE World Blitz Championship?",
+            "od": "୨୦୨୬ ଫିଡେ ବିଶ୍ୱ ବ୍ଲିଜରେ ମହିଳା ଟାଇଟଲ କିଏ ଜିତିଲେ ?"
+          },
+          "options": {
+            "en": [
+              "Lei Tingjie",
+              "Zhu Jiner",
+              "Bodhana Sivanandan",
+              "Koneru Humpy"
+            ],
+            "od": [
+              "ଲେଇ ଟିଙ୍ଗଜି",
+              "ଝୁ ଜିନର",
+              "ବୋଧନା ଶିବାନନ୍ଦନ",
+              "କୋନେରୁ ହମ୍ପି"
+            ]
+          },
+          "answer": 1,
+          "why": {
+            "en": "Zhu Jiner of China.",
+            "od": "ଚୀନର ଝୁ ଜିନର ।"
+          }
+        }
+      ]
+    }
+  ]
+}
