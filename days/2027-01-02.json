@@ -1,0 +1,491 @@
+{
+  "day": "2027-01-02",
+  "items": [
+    {
+      "scope": "odisha",
+      "category": "Governance",
+      "headline": {
+        "en": "CM Majhi unveils '27 for 27' action plan",
+        "od": "ମୁଖ୍ୟମନ୍ତ୍ରୀ ମାଝୀଙ୍କ '୨୭ ପାଇଁ ୨୭' କାର୍ଯ୍ୟଯୋଜନା"
+      },
+      "what": {
+        "en": "On 1 January, CM Mohan Charan Majhi issued a 27-point action agenda for 2027 towards a developed Odisha by 2036, covering single-day public services, women's safety, a drug-free Odisha, farmers' prosperity and completing 'Mission Power' by December 2027 so every village has roads, electricity and drinking water.",
+        "od": "୧ ଜାନୁଆରୀରେ ମୁଖ୍ୟମନ୍ତ୍ରୀ ମୋହନ ଚରଣ ମାଝୀ ୨୦୩୬ ସୁଦ୍ଧା ବିକଶିତ ଓଡ଼ିଶା ଲକ୍ଷ୍ୟରେ ୨୦୨୭ ପାଇଁ ୨୭-ସୂତ୍ରୀ କାର୍ଯ୍ୟସୂଚୀ ଜାରି କଲେ, ଯେଉଁଥିରେ ଗୋଟିଏ ଦିନରେ ସେବା, ମହିଳା ସୁରକ୍ଷା, ନିଶାମୁକ୍ତ ଓଡ଼ିଶା, କୃଷକ ସମୃଦ୍ଧି ଓ ଡିସେମ୍ବର ୨୦୨୭ ସୁଦ୍ଧା 'ମିଶନ ପାୱାର' ସମ୍ପୂର୍ଣ୍ଣ କରି ପ୍ରତି ଗାଁରେ ରାସ୍ତା, ବିଦ୍ୟୁତ ଓ ପାନୀୟ ଜଳ ଅଛି ।"
+      },
+      "why": {
+        "en": "Sets the state government's priorities for the year.",
+        "od": "ବର୍ଷ ପାଇଁ ରାଜ୍ୟ ସରକାରଙ୍କ ପ୍ରାଥମିକତା ସ୍ଥିର କରେ ।"
+      },
+      "facts": [
+        {
+          "en": "The long-term goal is 'Samruddha Odisha 2036'.",
+          "od": "ଦୀର୍ଘମିଆଦି ଲକ୍ଷ୍ୟ 'ସମୃଦ୍ଧ ଓଡ଼ିଶା ୨୦୩୬' ।"
+        }
+      ],
+      "image": null,
+      "source": {
+        "title": "OmmcomNews",
+        "url": "https://ommcomnews.com/odisha-news/cm-majhi-issues-27-point-action-plan-on-new-year-for-viksit-odisha-by-2036/"
+      },
+      "questions": [
+        {
+          "q": {
+            "en": "How many points are in Odisha CM's action plan for 2027?",
+            "od": "୨୦୨୭ ପାଇଁ ମୁଖ୍ୟମନ୍ତ୍ରୀଙ୍କ କାର୍ଯ୍ୟଯୋଜନାରେ କେତୋଟି ସୂତ୍ର ?"
+          },
+          "options": {
+            "en": [
+              "20",
+              "25",
+              "27",
+              "36"
+            ],
+            "od": [
+              "୨୦",
+              "୨୫",
+              "୨୭",
+              "୩୬"
+            ]
+          },
+          "answer": 2,
+          "why": {
+            "en": "27 points ('27 for 27').",
+            "od": "୨୭ଟି ସୂତ୍ର ।"
+          }
+        }
+      ]
+    },
+    {
+      "scope": "odisha",
+      "category": "Infrastructure",
+      "headline": {
+        "en": "President flags off Badampahad–Puri Express, opens redeveloped stations",
+        "od": "ବାଦାମପାହାଡ଼-ପୁରୀ ଏକ୍ସପ୍ରେସକୁ ରାଷ୍ଟ୍ରପତିଙ୍କ ସବୁଜ ସଙ୍କେତ"
+      },
+      "what": {
+        "en": "On 1 January, President Droupadi Murmu flagged off the Badampahad–Puri Express and inaugurated the redeveloped Badampahad and Rairangpur stations in Mayurbhanj, rebuilt under the Amrit Bharat Station Scheme.",
+        "od": "୧ ଜାନୁଆରୀରେ ରାଷ୍ଟ୍ରପତି ଦ୍ରୌପଦୀ ମୁର୍ମୁ ବାଦାମପାହାଡ଼-ପୁରୀ ଏକ୍ସପ୍ରେସକୁ ସବୁଜ ସଙ୍କେତ ଦେଲେ ଓ ଅମୃତ ଭାରତ ଷ୍ଟେସନ ଯୋଜନାରେ ନବୀକୃତ ମୟୂରଭଞ୍ଜର ବାଦାମପାହାଡ଼ ଓ ରାଇରଙ୍ଗପୁର ଷ୍ଟେସନ ଉଦଘାଟନ କଲେ ।"
+      },
+      "why": {
+        "en": "Gives the tribal-dominated region a direct rail link to Puri.",
+        "od": "ଜନଜାତି ଅଞ୍ଚଳକୁ ପୁରୀ ସହ ସିଧା ରେଳ ସଂଯୋଗ ।"
+      },
+      "facts": [
+        {
+          "en": "Both stations are in Mayurbhanj district.",
+          "od": "ଦୁଇ ଷ୍ଟେସନ ମୟୂରଭଞ୍ଜ ଜିଲ୍ଲାରେ ।"
+        }
+      ],
+      "image": null,
+      "source": {
+        "title": "Daily Excelsior (UNI)",
+        "url": "https://www.dailyexcelsior.com/odisha-president-murmu-flags-off-badampahad-puri-express/"
+      },
+      "questions": [
+        {
+          "q": {
+            "en": "Badampahad and Rairangpur stations were redeveloped under which scheme?",
+            "od": "ବାଦାମପାହାଡ଼ ଓ ରାଇରଙ୍ଗପୁର ଷ୍ଟେସନ କେଉଁ ଯୋଜନାରେ ନବୀକୃତ ?"
+          },
+          "options": {
+            "en": [
+              "Smart Cities Mission",
+              "Amrit Bharat Station Scheme",
+              "PRASAD",
+              "Sagarmala"
+            ],
+            "od": [
+              "ସ୍ମାର୍ଟ ସିଟି ମିଶନ",
+              "ଅମୃତ ଭାରତ ଷ୍ଟେସନ ଯୋଜନା",
+              "ପ୍ରସାଦ",
+              "ସାଗରମାଳା"
+            ]
+          },
+          "answer": 1,
+          "why": {
+            "en": "Amrit Bharat Station Scheme.",
+            "od": "ଅମୃତ ଭାରତ ଷ୍ଟେସନ ଯୋଜନା ।"
+          }
+        }
+      ]
+    },
+    {
+      "scope": "national",
+      "category": "Economy",
+      "headline": {
+        "en": "GST collections rise 24% to ₹2.16 lakh crore in December 2026",
+        "od": "ଡିସେମ୍ବର ୨୦୨୬ରେ ଜିଏସଟି ଆଦାୟ ୨୪% ବଢ଼ି ୨.୧୬ ଲକ୍ଷ କୋଟି"
+      },
+      "what": {
+        "en": "Gross GST collections in December 2026 were ₹2,16,363 crore, up 24% year-on-year. Net collections after refunds were ₹1,74,568 crore, up 19.9%.",
+        "od": "ଡିସେମ୍ବର ୨୦୨୬ରେ ମୋଟ ଜିଏସଟି ଆଦାୟ ୨,୧୬,୩୬୩ କୋଟି ଟଙ୍କା, ବର୍ଷକୁ ବର୍ଷ ୨୪% ବୃଦ୍ଧି । ଫେରସ୍ତ ପରେ ନିଟ ଆଦାୟ ୧,୭୪,୫୬୮ କୋଟି, ୧୯.୯% ବୃଦ୍ଧି ।"
+      },
+      "why": {
+        "en": "Indicates strong economic activity.",
+        "od": "ଦୃଢ଼ ଆର୍ଥିକ କାର୍ଯ୍ୟକଳାପ ଦର୍ଶାଏ ।"
+      },
+      "facts": [
+        {
+          "en": "GST from imports rose 38.3% to ₹71,887 crore.",
+          "od": "ଆମଦାନୀରୁ ଜିଏସଟି ୩୮.୩% ବଢ଼ି ୭୧,୮୮୭ କୋଟି ।"
+        }
+      ],
+      "image": null,
+      "source": {
+        "title": "Morung Express (PTI)",
+        "url": "https://www.morungexpress.com/gst-collections-surge-24-pc-to-rs-216-lakh-crore-in-dec"
+      },
+      "questions": [
+        {
+          "q": {
+            "en": "By how much did gross GST collections grow in December 2026?",
+            "od": "ଡିସେମ୍ବର ୨୦୨୬ରେ ମୋଟ ଜିଏସଟି ଆଦାୟ କେତେ ବଢ଼ିଲା ?"
+          },
+          "options": {
+            "en": [
+              "12%",
+              "19.9%",
+              "24%",
+              "38.3%"
+            ],
+            "od": [
+              "୧୨%",
+              "୧୯.୯%",
+              "୨୪%",
+              "୩୮.୩%"
+            ]
+          },
+          "answer": 2,
+          "why": {
+            "en": "24%.",
+            "od": "୨୪% ।"
+          }
+        }
+      ]
+    },
+    {
+      "scope": "national",
+      "category": "Polity",
+      "headline": {
+        "en": "President gives assent to National Anti-Doping (Amendment) Bill, 2026",
+        "od": "ଜାତୀୟ ଆଣ୍ଟି-ଡୋପିଂ (ସଂଶୋଧନ) ବିଲକୁ ରାଷ୍ଟ୍ରପତିଙ୍କ ସମ୍ମତି"
+      },
+      "what": {
+        "en": "President Droupadi Murmu gave assent to the National Anti-Doping (Amendment) Bill, 2026. Trafficking, selling or prescribing banned substances can bring up to 5 years' jail and a ₹2 lakh fine, rising to 10 years and ₹5 lakh if the athlete is under 18.",
+        "od": "ରାଷ୍ଟ୍ରପତି ଦ୍ରୌପଦୀ ମୁର୍ମୁ ଜାତୀୟ ଆଣ୍ଟି-ଡୋପିଂ (ସଂଶୋଧନ) ବିଲ ୨୦୨୬କୁ ସମ୍ମତି ଦେଲେ । ନିଷିଦ୍ଧ ପଦାର୍ଥ ଚାଲାଣ, ବିକ୍ରି ବା ପ୍ରେସକ୍ରାଇବ କଲେ ୫ ବର୍ଷ ଜେଲ ଓ ୨ ଲକ୍ଷ ଜରିମାନା, ଖେଳାଳି ୧୮ରୁ କମ ହେଲେ ୧୦ ବର୍ଷ ଓ ୫ ଲକ୍ଷ ।"
+      },
+      "why": {
+        "en": "Now an Act, it toughens action against doping.",
+        "od": "ଏବେ ଆଇନ, ଡୋପିଂ ବିରୋଧରେ କଡ଼ା କାର୍ଯ୍ୟାନୁଷ୍ଠାନ ।"
+      },
+      "facts": [
+        {
+          "en": "Doctors acting in good faith in emergencies are exempt.",
+          "od": "ଜରୁରୀ ଅବସ୍ଥାରେ ସଦିଚ୍ଛାରେ କାମ କରୁଥିବା ଡାକ୍ତର ଛାଡ଼ ।"
+        }
+      ],
+      "image": null,
+      "source": {
+        "title": "News On AIR",
+        "url": "https://newsonair.gov.in/wp-content/uploads/2027/01/kohiam-text-1920.pdf"
+      },
+      "questions": [
+        {
+          "q": {
+            "en": "Under the amended anti-doping law, the maximum jail term when the athlete is a minor is",
+            "od": "ସଂଶୋଧିତ ଆଣ୍ଟି-ଡୋପିଂ ଆଇନରେ ଖେଳାଳି ନାବାଳକ ହେଲେ ସର୍ବାଧିକ ଜେଲ ଦଣ୍ଡ"
+          },
+          "options": {
+            "en": [
+              "3 years",
+              "5 years",
+              "7 years",
+              "10 years"
+            ],
+            "od": [
+              "୩ ବର୍ଷ",
+              "୫ ବର୍ଷ",
+              "୭ ବର୍ଷ",
+              "୧୦ ବର୍ଷ"
+            ]
+          },
+          "answer": 3,
+          "why": {
+            "en": "Up to 10 years.",
+            "od": "୧୦ ବର୍ଷ ପର୍ଯ୍ୟନ୍ତ ।"
+          }
+        }
+      ]
+    },
+    {
+      "scope": "national",
+      "category": "Sports",
+      "headline": {
+        "en": "India qualifies for cricket at the 2028 Los Angeles Olympics",
+        "od": "୨୦୨୮ ଲସ ଏଞ୍ଜେଲସ ଅଲିମ୍ପିକ କ୍ରିକେଟ ପାଇଁ ଭାରତ ଯୋଗ୍ୟ"
+      },
+      "what": {
+        "en": "India, Great Britain, Australia and South Africa secured direct qualification for men's cricket at the 2028 Los Angeles Olympics, based on ICC men's T20I rankings as of 31 December 2026. Cricket returns to the Olympics after 128 years, in T20 format.",
+        "od": "୩୧ ଡିସେମ୍ବର ୨୦୨୬ର ଆଇସିସି ପୁରୁଷ ଟି୨୦ ର‍୍ୟାଙ୍କିଂ ଆଧାରରେ ଭାରତ, ଗ୍ରେଟ ବ୍ରିଟେନ, ଅଷ୍ଟ୍ରେଲିଆ ଓ ଦକ୍ଷିଣ ଆଫ୍ରିକା ୨୦୨୮ ଲସ ଏଞ୍ଜେଲସ ଅଲିମ୍ପିକ ପୁରୁଷ କ୍ରିକେଟ ପାଇଁ ସିଧା ଯୋଗ୍ୟତା ହାସଲ କଲେ । ୧୨୮ ବର୍ଷ ପରେ ଟି୨୦ ଫର୍ମାଟରେ କ୍ରିକେଟ ଅଲିମ୍ପିକକୁ ଫେରୁଛି ।"
+      },
+      "why": {
+        "en": "India will play Olympic cricket for the first time.",
+        "od": "ଭାରତ ପ୍ରଥମ ଥର ଅଲିମ୍ପିକ କ୍ରିକେଟ ଖେଳିବ ।"
+      },
+      "facts": [
+        {
+          "en": "Cricket was last played at the 1900 Paris Olympics.",
+          "od": "ଶେଷ ଥର ୧୯୦୦ ପ୍ୟାରିସ ଅଲିମ୍ପିକରେ କ୍ରିକେଟ ଖେଳାଯାଇଥିଲା ।"
+        }
+      ],
+      "image": null,
+      "source": {
+        "title": "News On AIR",
+        "url": "https://newsonair.gov.in/wp-content/uploads/2027/01/kohiam-text-1920.pdf"
+      },
+      "questions": [
+        {
+          "q": {
+            "en": "Cricket at the 2028 Olympics will be played in which format?",
+            "od": "୨୦୨୮ ଅଲିମ୍ପିକରେ କ୍ରିକେଟ କେଉଁ ଫର୍ମାଟରେ ?"
+          },
+          "options": {
+            "en": [
+              "Test",
+              "ODI",
+              "T20",
+              "T10"
+            ],
+            "od": [
+              "ଟେଷ୍ଟ",
+              "ଏକଦିବସୀୟ",
+              "ଟି୨୦",
+              "ଟି୧୦"
+            ]
+          },
+          "answer": 2,
+          "why": {
+            "en": "T20.",
+            "od": "ଟି୨୦ ।"
+          }
+        }
+      ]
+    },
+    {
+      "scope": "national",
+      "category": "Sports",
+      "headline": {
+        "en": "First World Girmitiya Games to be held in Kolkata",
+        "od": "କୋଲକାତାରେ ପ୍ରଥମ ବିଶ୍ୱ ଗିରମିଟିଆ ଗେମ୍ସ"
+      },
+      "what": {
+        "en": "The inaugural World Girmitiya Games will be held in Kolkata from 3 to 5 January 2027, with over 500 athletes from 12 countries. 'Girmitiya' refers to descendants of Indian indentured labourers of the colonial era.",
+        "od": "ପ୍ରଥମ ବିଶ୍ୱ ଗିରମିଟିଆ ଗେମ୍ସ ୩ରୁ ୫ ଜାନୁଆରୀ ୨୦୨୭ରେ କୋଲକାତାରେ ହେବ, ୧୨ ଦେଶର ୫୦୦ରୁ ଅଧିକ ଖେଳାଳି ଭାଗ ନେବେ । 'ଗିରମିଟିଆ' ଔପନିବେଶିକ ଯୁଗର ଭାରତୀୟ ଚୁକ୍ତିବଦ୍ଧ ଶ୍ରମିକଙ୍କ ବଂଶଧରଙ୍କୁ ବୁଝାଏ ।"
+      },
+      "why": {
+        "en": "Connects India with its diaspora.",
+        "od": "ପ୍ରବାସୀ ଭାରତୀୟଙ୍କ ସହ ସମ୍ପର୍କ ଦୃଢ଼ କରେ ।"
+      },
+      "facts": [
+        {
+          "en": "Announced by MEA spokesperson Randhir Jaiswal.",
+          "od": "ବିଦେଶ ମନ୍ତ୍ରଣାଳୟ ମୁଖପାତ୍ର ରଣଧୀର ଜୟସୱାଲ ଘୋଷଣା କଲେ ।"
+        }
+      ],
+      "image": null,
+      "source": {
+        "title": "News On AIR",
+        "url": "https://newsonair.gov.in/wp-content/uploads/2027/01/kohiam-text-1920.pdf"
+      },
+      "questions": [
+        {
+          "q": {
+            "en": "Where will the first World Girmitiya Games be held?",
+            "od": "ପ୍ରଥମ ବିଶ୍ୱ ଗିରମିଟିଆ ଗେମ୍ସ କେଉଁଠି ହେବ ?"
+          },
+          "options": {
+            "en": [
+              "New Delhi",
+              "Kolkata",
+              "Varanasi",
+              "Bhubaneswar"
+            ],
+            "od": [
+              "ନୂଆଦିଲ୍ଲୀ",
+              "କୋଲକାତା",
+              "ବାରାଣସୀ",
+              "ଭୁବନେଶ୍ୱର"
+            ]
+          },
+          "answer": 1,
+          "why": {
+            "en": "Kolkata.",
+            "od": "କୋଲକାତା ।"
+          }
+        }
+      ]
+    },
+    {
+      "scope": "national",
+      "category": "Infrastructure",
+      "headline": {
+        "en": "Railways target 24 new Amrit Bharat trains this year",
+        "od": "ଚଳିତ ବର୍ଷ ୨୪ଟି ନୂଆ ଅମୃତ ଭାରତ ଟ୍ରେନ ଲକ୍ଷ୍ୟ"
+      },
+      "what": {
+        "en": "Railway Minister Ashwini Vaishnaw said 24 new Amrit Bharat trains are planned this year, adding to 88 in service. The general-class fare is ₹344 for 1,000 km, and the reservation system will be revamped by 15 May to handle 1.5 lakh tickets per minute.",
+        "od": "ରେଳମନ୍ତ୍ରୀ ଅଶ୍ୱିନୀ ବୈଷ୍ଣବ କହିଲେ ଚଳିତ ବର୍ଷ ୨୪ଟି ନୂଆ ଅମୃତ ଭାରତ ଟ୍ରେନ ଯୋଜନା, ବର୍ତ୍ତମାନ ୮୮ଟି ଚାଲୁଛି । ସାଧାରଣ ଶ୍ରେଣୀ ଭଡ଼ା ୧,୦୦୦ କିମି ପାଇଁ ୩୪୪ ଟଙ୍କା, ଏବଂ ୧୫ ମେ ସୁଦ୍ଧା ସଂରକ୍ଷଣ ବ୍ୟବସ୍ଥା ମିନିଟକୁ ୧.୫ ଲକ୍ଷ ଟିକେଟ ପାଇଁ ନବୀକୃତ ହେବ ।"
+      },
+      "why": {
+        "en": "Affordable trains for common passengers.",
+        "od": "ସାଧାରଣ ଯାତ୍ରୀଙ୍କ ପାଇଁ ଶସ୍ତା ଟ୍ରେନ ।"
+      },
+      "facts": [
+        {
+          "en": "Each Amrit Bharat train has 11 general and 9 sleeper coaches.",
+          "od": "ପ୍ରତି ଅମୃତ ଭାରତ ଟ୍ରେନରେ ୧୧ ସାଧାରଣ ଓ ୯ ସ୍ଲିପର କୋଚ ।"
+        }
+      ],
+      "image": null,
+      "source": {
+        "title": "News On AIR",
+        "url": "https://newsonair.gov.in/wp-content/uploads/2027/01/kohiam-text-1920.pdf"
+      },
+      "questions": [
+        {
+          "q": {
+            "en": "How many Amrit Bharat trains are currently operational?",
+            "od": "ବର୍ତ୍ତମାନ କେତୋଟି ଅମୃତ ଭାରତ ଟ୍ରେନ ଚାଲୁଛି ?"
+          },
+          "options": {
+            "en": [
+              "24",
+              "48",
+              "88",
+              "112"
+            ],
+            "od": [
+              "୨୪",
+              "୪୮",
+              "୮୮",
+              "୧୧୨"
+            ]
+          },
+          "answer": 2,
+          "why": {
+            "en": "88.",
+            "od": "୮୮ ।"
+          }
+        }
+      ]
+    },
+    {
+      "scope": "national",
+      "category": "Appointments",
+      "headline": {
+        "en": "Sharat Chauhan takes over as Delhi Chief Secretary",
+        "od": "ଶରତ ଚୌହାନ ଦିଲ୍ଲୀ ମୁଖ୍ୟ ଶାସନ ସଚିବ"
+      },
+      "what": {
+        "en": "Dr Sharat Chauhan, a 1994-batch IAS officer of the AGMUT cadre, took over as Delhi Chief Secretary from 1 January 2027, succeeding Rajeev Verma.",
+        "od": "୧୯୯୪ ବ୍ୟାଚ ଏଜିଏମୟୁଟି କ୍ୟାଡରର ଆଇଏଏସ ଡ. ଶରତ ଚୌହାନ ୧ ଜାନୁଆରୀ ୨୦୨୭ରୁ ରାଜୀବ ବର୍ମାଙ୍କ ସ୍ଥାନରେ ଦିଲ୍ଲୀ ମୁଖ୍ୟ ଶାସନ ସଚିବ ହେଲେ ।"
+      },
+      "why": {
+        "en": "Top bureaucratic post in Delhi.",
+        "od": "ଦିଲ୍ଲୀର ସର୍ବୋଚ୍ଚ ପ୍ରଶାସନିକ ପଦ ।"
+      },
+      "facts": [
+        {
+          "en": "AGMUT stands for Arunachal Pradesh-Goa-Mizoram and Union Territories.",
+          "od": "ଏଜିଏମୟୁଟି = ଅରୁଣାଚଳ-ଗୋଆ-ମିଜୋରାମ ଓ କେନ୍ଦ୍ରଶାସିତ ଅଞ୍ଚଳ ।"
+        }
+      ],
+      "image": null,
+      "source": {
+        "title": "APAC News Network",
+        "url": "https://apacnewsnetwork.com/2026/12/delhi-gets-a-new-chief-secretary-ias-dr-sharat-chauhan-to-take-charge-from-january-1-2027/"
+      },
+      "questions": [
+        {
+          "q": {
+            "en": "Who became Delhi Chief Secretary on 1 January 2027?",
+            "od": "୧ ଜାନୁଆରୀ ୨୦୨୭ରେ ଦିଲ୍ଲୀ ମୁଖ୍ୟ ଶାସନ ସଚିବ କିଏ ହେଲେ ?"
+          },
+          "options": {
+            "en": [
+              "Rajeev Verma",
+              "Sharat Chauhan",
+              "Naresh Kumar",
+              "Dharmendra"
+            ],
+            "od": [
+              "ରାଜୀବ ବର୍ମା",
+              "ଶରତ ଚୌହାନ",
+              "ନରେଶ କୁମାର",
+              "ଧର୍ମେନ୍ଦ୍ର"
+            ]
+          },
+          "answer": 1,
+          "why": {
+            "en": "Sharat Chauhan.",
+            "od": "ଶରତ ଚୌହାନ ।"
+          }
+        }
+      ]
+    },
+    {
+      "scope": "world",
+      "category": "International",
+      "headline": {
+        "en": "Lithuania takes over EU Council presidency",
+        "od": "ଲିଥୁଆନିଆ ୟୁରୋପୀୟ ସଂଘ ପରିଷଦ ଅଧ୍ୟକ୍ଷତା ନେଲା"
+      },
+      "what": {
+        "en": "Lithuania took over the rotating presidency of the Council of the European Union from Ireland on 1 January 2027, for six months until the end of June.",
+        "od": "ଲିଥୁଆନିଆ ୧ ଜାନୁଆରୀ ୨୦୨୭ରେ ଆୟରଲ୍ୟାଣ୍ଡଠାରୁ ୟୁରୋପୀୟ ସଂଘ ପରିଷଦର ଘୂର୍ଣ୍ଣାୟମାନ ଅଧ୍ୟକ୍ଷତା ଛଅ ମାସ ପାଇଁ ଜୁନ ଶେଷ ପର୍ଯ୍ୟନ୍ତ ନେଲା ।"
+      },
+      "why": {
+        "en": "The presidency sets the EU Council's agenda for six months.",
+        "od": "ଅଧ୍ୟକ୍ଷତା ଛଅ ମାସ ପାଇଁ ପରିଷଦର ଏଜେଣ୍ଡା ସ୍ଥିର କରେ ।"
+      },
+      "facts": [
+        {
+          "en": "The EU Council presidency rotates every six months.",
+          "od": "ଏହି ଅଧ୍ୟକ୍ଷତା ପ୍ରତି ଛଅ ମାସରେ ବଦଳେ ।"
+        }
+      ],
+      "image": null,
+      "source": {
+        "title": "Novinite",
+        "url": "https://www.novinite.com/view_news.php?id=242278"
+      },
+      "questions": [
+        {
+          "q": {
+            "en": "Which country holds the EU Council presidency from January 2027?",
+            "od": "ଜାନୁଆରୀ ୨୦୨୭ରୁ ୟୁରୋପୀୟ ସଂଘ ପରିଷଦ ଅଧ୍ୟକ୍ଷତା କାହା ପାଖରେ ?"
+          },
+          "options": {
+            "en": [
+              "Ireland",
+              "Lithuania",
+              "Greece",
+              "Poland"
+            ],
+            "od": [
+              "ଆୟରଲ୍ୟାଣ୍ଡ",
+              "ଲିଥୁଆନିଆ",
+              "ଗ୍ରୀସ",
+              "ପୋଲାଣ୍ଡ"
+            ]
+          },
+          "answer": 1,
+          "why": {
+            "en": "Lithuania, taking over from Ireland.",
+            "od": "ଆୟରଲ୍ୟାଣ୍ଡଠାରୁ ଲିଥୁଆନିଆ ।"
+          }
+        }
+      ]
+    }
+  ]
+}
